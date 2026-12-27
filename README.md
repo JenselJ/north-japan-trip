@@ -1,7 +1,7 @@
 # north-japan-trip
 
-Planning repo for a winter trip to northern Japan — **30 January to 13 February 2027**, seven
-of us. It exists so that everyone's suggestions land in one place instead of scattering across
+Planning repo for a winter trip to northern Japan — **30 January to 13 February 2027**: six of
+us through Tohoku, seven for Hakodate and the first night at Lake Tōya, then five. It exists so that everyone's suggestions land in one place instead of scattering across
 chat threads.
 
 `locations.geojson` is the source of truth: every place we're considering is a point feature

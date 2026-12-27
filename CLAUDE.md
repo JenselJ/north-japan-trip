@@ -1,10 +1,49 @@
 # north-japan-trip — conventions
 
-Winter Japan trip, **30 Jan – 13 Feb 2027**, 7 travellers.
+Winter Japan trip, **30 Jan – 13 Feb 2027**. Group size changes along the way:
+
+| Leg | Dates | People |
+|---|---|---|
+| Osaka (30 Jan), then Tohoku: Niigata → Sendai → Hanamaki → Aomori | 30 Jan – 7 Feb | 6 |
+| Hakodate + first night at Lake Tōya | 7 – 9 Feb | 7 |
+| Rest of Lake Tōya + Sapporo | 9 – 14 Feb | 5 |
+
+Size every group booking (tables, counter seats, omakase, tours) to the headcount for that leg.
 
 `locations.geojson` is the single source of truth for places. `index.html` renders it as a
 Leaflet map. **Never hardcode a place into the HTML** — the map reads the GeoJSON at runtime,
 so adding a place means editing only `locations.geojson`.
+
+## What the group likes — use this to pick places
+
+Stated by the group (27 Dec 2026). Apply it to every suggestion, sweep and guide.
+
+**Lean into**
+- **Food, above everything.** Name **specific shops**, not just "try X in this region", and
+  only ones that are genuinely excellent. Back that up with evidence: Tabelog 百名店 /
+  high Tabelog score, long-running "originator" shops, strong local reputation. Say what
+  the evidence is.
+- **A cheap omakase somewhere on the trip, preferably not raw-fish-centred.** Look for
+  omakase/chef's-choice formats built on yakitori, tempura, kushiage/kushikatsu, wagyu/
+  yakiniku, teppanyaki, oden, or kappō/kaiseki-lite. Note the price per head.
+- **Anime.** The group loves it, so anime spots are worth real time, not a quick stop.
+- **Activities over sightseeing.** Doing something beats looking at something.
+- **Round1 and anything sports/activity-based** (Spo-Cha, bowling, batting cages, arcades,
+  bouldering, trampoline parks, karting and so on).
+- **One really good hike** if the area has one. It's winter, so say whether it's doable
+  without snow gear and whether the trail is open.
+- **Onsen: tourist-friendly spa complexes** (spa-world / super-sentō style, easy for
+  first-timers) over traditional or local-only baths. Check tattoo policy.
+
+**Go easy on**
+- **Drinking.** Fine, not a focus; a couple of people drink a little. A brewery or sake stop
+  is OK occasionally but shouldn't headline a day.
+- **Shrines and temples: maximum 2 for the whole trip.** Don't suggest more without
+  flagging which existing one it would replace.
+
+**Avoid**
+- **Skiing and snow activities.** None at all (no ski resorts, snow parks, snowshoeing,
+  sledding).
 
 ## What must never be committed
 
