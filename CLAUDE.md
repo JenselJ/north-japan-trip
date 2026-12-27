@@ -39,6 +39,22 @@ booking treated as compromised.
 | `README.md` | Human-facing overview + live map URL. |
 | `guides/*.md` | Per-area written lists (e.g. `guides/niigata.md`): what we found, why, and a link for every item. Pins in a guide must match `locations.geojson`. |
 
+## Where we're staying — use it when picking places
+
+Every night of the trip has an `Accommodation` pin in `locations.geojson` (gold-ringed on
+the map). Its `dates` field says which nights, e.g. `Nights 4–5 · Tue 2 Feb → Thu 4 Feb`.
+
+- **Judge "nearby" from that night's stay**, not from the city centre or the station.
+  When suggesting a place, state its distance or travel time from the stay we're in that
+  day, and prefer things near it or on the route to the next stay.
+- Morning/evening plans: the stay we wake up in and the one we sleep in may differ on
+  travel days. Check both.
+- Booking or cancellation changes: update the pin in the same commit. Names, addresses,
+  dates, prices and cancellation deadlines are fine to commit. **Confirmation codes, PINs
+  and phone numbers never are.**
+- Private rentals (Airbnb) get no `name_ja`, so their Google Maps link is a plain pin at
+  the verified coordinates. Their `url` is the listing page, since there is no official site.
+
 ## Basemap
 
 The map defaults to **Esri World Street Map**, with plain OSM offered as a `日本語`
@@ -59,7 +75,7 @@ fields rather than omitting the key.
 | `id` | string | Slug, `city-name`, e.g. `niigata-ponshukan`. Unique across the file. |
 | `name` | string | English/romaji name. |
 | `name_ja` | string | Japanese name. `""` if genuinely unknown. |
-| `category` | string | Exactly one of the six below. |
+| `category` | string | Exactly one of the seven below. |
 | `city` | string | English city name, e.g. `Morioka`. |
 | `cost` | string | Free text, e.g. `¥500`, `TBC`. |
 | `access` | string | How to get there from the nearest station. |
@@ -96,8 +112,10 @@ A category must be **exactly** one of these strings (they key the marker colours
 - `Unique / rare`
 - `Festivals & events`
 - `Round1`
+- `Accommodation` — **only** for places we are actually booked to sleep. Not for
+  hotels we're merely considering, and not for onsen ryokan visited for a day bath.
 
-Adding a seventh category means also adding its colour to `CATEGORY_COLOURS` in `index.html`.
+Adding an eighth category means also adding its colour to `CATEGORY_COLOURS` in `index.html`.
 Note `sentō` and `Unique / rare` carry non-ASCII and spaced-slash spellings — copy them verbatim.
 
 ## Rules for adding a place

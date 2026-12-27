@@ -82,6 +82,7 @@
 // The category list here must stay in sync with CLAUDE.md.
 // ---------------------------------------------------------------------------
 var CATEGORY_COLOURS = {
+  "Accommodation":      "#1f2a44",
   "Food & drink":       "#e6550d",
   "Anime":              "#7b6bd6",
   "Onsen & sentō":      "#2b8cbe",
@@ -119,7 +120,18 @@ function esc(v) {
 
 function colourFor(cat) { return CATEGORY_COLOURS[cat] || FALLBACK_COLOUR; }
 
+// Where we sleep each night: bigger, gold-ringed, and drawn above every other
+// pin so "what's near the house?" is answerable at a glance.
+var STAY = "Accommodation";
+map.createPane("stays").style.zIndex = 450;   // above the default overlayPane (400)
+
 function markerFor(feature, latlng) {
+  if (feature.properties.category === STAY) {
+    return L.circleMarker(latlng, {
+      pane: "stays", radius: 11, color: "#ffd43b", weight: 4, opacity: 1,
+      fillColor: CATEGORY_COLOURS[STAY], fillOpacity: 1
+    });
+  }
   return L.circleMarker(latlng, {
     radius: 8, color: "#fff", weight: 2, opacity: 1,
     fillColor: colourFor(feature.properties.category), fillOpacity: 0.95
@@ -140,7 +152,9 @@ function markerFor(feature, latlng) {
 // and per-venue URLs need restaurant IDs there is no free API for.
 function gmapsUrl(p, coords) {
   if (!coords || coords.length < 2) return "";
-  var q = p.name_ja || p.name || "";
+  // Private rentals (Airbnb houses) have no Google listing to find by name, so
+  // without a name_ja they get a plain pin at the verified coordinates.
+  var q = p.name_ja || (p.category === STAY ? "" : p.name) || "";
   var at = "/@" + coords[1] + "," + coords[0] + ",17z";
   return q
     ? "https://www.google.com/maps/search/" + encodeURIComponent(q) + at
@@ -220,7 +234,8 @@ fetch("locations.geojson", { cache: "no-store" })
       var rows = Object.keys(CATEGORY_COLOURS).map(function (c) {
         var n = layers[c] ? layers[c].getLayers().length : 0;
         var dim = n ? "" : ' style="opacity:.4"';
-        return '<div class="row"' + dim + '><i style="background:' + CATEGORY_COLOURS[c] +
+        var ring = c === STAY ? ";border-color:#ffd43b" : "";
+        return '<div class="row"' + dim + '><i style="background:' + CATEGORY_COLOURS[c] + ring +
                '"></i><span>' + c + "</span></div>";
       }).join("");
       div.innerHTML = "<h4>Category</h4>" + rows;
