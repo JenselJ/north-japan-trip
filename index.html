@@ -163,8 +163,18 @@ function popupFor(p, coords) {
   if (p.notes) html += '<div class="pop-notes">' + esc(p.notes) + "</div>";
 
   var gm = gmapsUrl(p, coords);
-  if (gm) html += '<div class="pop-link"><a href="' + esc(gm) +
-                  '" target="_blank" rel="noopener noreferrer">Open in Google Maps &#8599;</a></div>';
+  // Only http(s) source links are rendered, so a bad value can't inject a
+  // javascript: URL into the popup.
+  var info = /^https?:\/\//i.test(p.url || "") ? p.url : "";
+  if (gm || info) {
+    html += '<div class="pop-link">';
+    if (info) html += '<a href="' + esc(info) +
+                      '" target="_blank" rel="noopener noreferrer">More info &#8599;</a>';
+    if (info && gm) html += ' &middot; ';
+    if (gm) html += '<a href="' + esc(gm) +
+                    '" target="_blank" rel="noopener noreferrer">Open in Google Maps &#8599;</a>';
+    html += '</div>';
+  }
   return html;
 }
 

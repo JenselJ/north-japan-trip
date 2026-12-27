@@ -37,6 +37,7 @@ booking treated as compromised.
 | `index.html` | Leaflet map, Leaflet via CDN, no build step. Reads `locations.geojson`. |
 | `.gitignore` | Keeps `bookings.private.md` untracked. |
 | `README.md` | Human-facing overview + live map URL. |
+| `guides/*.md` | Per-area written lists (e.g. `guides/niigata.md`): what we found, why, and a link for every item. Pins in a guide must match `locations.geojson`. |
 
 ## Basemap
 
@@ -50,7 +51,7 @@ zoom 16 over Furumachi, not just at region zoom.
 ## Property schema
 
 Every feature is a GeoJSON `Point`. `geometry.coordinates` is **`[longitude, latitude]`** —
-that order, not lat/lon. All 12 properties below are required; use `""` for unknown text
+that order, not lat/lon. All 13 properties below are required; use `""` for unknown text
 fields rather than omitting the key.
 
 | Property | Type | Notes |
@@ -66,7 +67,23 @@ fields rather than omitting the key.
 | `stars` | number | `0` or `1`. `1` = must-do; renders a ★ in the popup. |
 | `dates` | string | Which trip day(s) this is pencilled in for. `""` if unscheduled. |
 | `notes` | string | Anything else worth knowing. |
+| `url` | string | Source link for the place — see "Everything gets a link" below. Rendered as "More info" in the popup; must start `http://` or `https://`. |
 | `added` | string | ISO date `YYYY-MM-DD` the entry was added. |
+
+## Everything gets a link
+
+Standing request from the trip organiser: **every place, suggestion or fact handed over must
+come with a link** — in `locations.geojson`, in the `guides/` lists, and in chat answers.
+
+- New features must have a non-empty `url`. Older features added before 2026-12-27 may
+  still have `""`; fill them in when you touch them.
+- Prefer, in order: the venue's official site → the prefecture/city tourism site
+  (e.g. `niigata-kankou.or.jp`, `nvcb.or.jp`, `enjoyniigata.com`) → a reputable guide
+  (`japan.travel`, `tohokukanko.jp`, `gltjp.com`). Avoid Tabelog keyword searches and
+  booking/affiliate pages.
+- The link must be for **that** branch — same chain trap as coordinates.
+- Check it loads (HTTP 200) and is about the right place before saving.
+- The popup's Google Maps link is generated automatically; it does not count as the `url`.
 
 ## Categories — fixed list
 
@@ -95,8 +112,8 @@ Note `sentō` and `Unique / rare` carry non-ASCII and spaced-slash spellings —
    Never add a feature whose `id` is already present.
 3. **Keep features sorted by `city`, then `category`**, so diffs stay readable.
 4. **Validate before committing:** the file must be valid JSON, ids unique, every `category`
-   in the fixed list, and every coordinate inside Japan's bounding box
-   (lon 122–154, lat 24–46).
+   in the fixed list, every coordinate inside Japan's bounding box
+   (lon 122–154, lat 24–46), and every new feature has an `http(s)` `url`.
 5. **Commit and push after any edit**, one place per commit where practical:
    ```
    git commit -m "add <name> (<city>)"
