@@ -21,7 +21,7 @@
         "booking": "Tour: reserve on the official calendar (opens 1 month ahead), Japanese only, no pre-schoolers. Shop closed Sat/Sun/holidays",
         "stars": 0,
         "dates": "",
-        "notes": "Aga-machi's own brewery: ~180 years of dry 'dentō karakuchi' sake from local water and rice. Tour includes a tasting. Weekday-only shop means Mon 1 Feb or Tue 2 Feb.",
+        "notes": "Aga-machi's own brewery: ~180 years of dry 'dentō karakuchi' sake from local water and rice. Tour includes a tasting. The weekday-only shop works on the Tue 2 Feb drive to Sendai (1 min from Tsugawa IC).",
         "url": "https://niigata-kankou.or.jp/spot/detail_7039.html",
         "added": "2026-12-27"
       }
@@ -44,9 +44,9 @@
         "cost": "¥500 adult",
         "access": "~15 min drive from Tsugawa IC (Ban-etsu Expwy)",
         "booking": "Not required — walk in",
-        "stars": 1,
+        "stars": 0,
         "dates": "",
-        "notes": "Town-run day onsen close to our Aga base. Rust-red iron water, a roofed outdoor bath for watching snow fall, and one unmixed source tub at 59.4 °C (the prefecture's own reviewer lasted two seconds). Hours about 10:00–20:00, last entry 19:00–19:30 (sources differ); closed Tuesdays, so NOT Tue 2 Feb.",
+        "notes": "Town-run day onsen in Aga-machi, on the Ban-etsu route to Sendai. Rust-red iron water, a roofed outdoor bath, and one unmixed source tub at 59.4 °C. BUT closed Tuesdays, which is our drive day, so realistically a skip. Local bath; Jonnobi-kan is the tourist-friendly pick.",
         "url": "https://niigata-kankou.or.jp/spot/detail_41337.html",
         "added": "2026-12-27"
       }
@@ -71,7 +71,7 @@
         "booking": "Phone Aga no Sato first — no winter timetable published online. Groups book ahead",
         "stars": 1,
         "dates": "",
-        "notes": "Boatman-guided ~40-min cruise through the Agano gorge; the prefecture sells the winter run as a 'snow-viewing boat' like an ink-wash painting. Boats weekdays 9:00–14:00, weekends 9:00–15:00; cancelled in bad weather. The roadside station has local food and a shop (closed only 1 Jan).",
+        "notes": "Boatman-guided ~40-min cruise through the Agano gorge, sold in winter as a 'snow-viewing boat'. At the Aga no Sato roadside station right beside the Ban-etsu route, so it fits the Tue 2 Feb drive to Sendai (weekday boats 9:00–14:00, cancelled in bad weather). Lunch stop at the roadside station (closed only 1 Jan).",
         "url": "https://niigata-kankou.or.jp/spot/detail_9899.html",
         "added": "2026-12-27"
       }
@@ -96,7 +96,7 @@
         "booking": "Shop: walk in. Factory tour: phone 3+ days ahead",
         "stars": 0,
         "dates": "",
-        "notes": "Factory shop of Niigata's cult drinking-yogurt brand; a cheese shop (Fromage Cellar) opened on the grounds in March 2026. 9:00–17:00. Pairs with the Hyōko swans on the drive to Aga. Also sold at CoCoLo, Niigata Stn.",
+        "notes": "Factory shop of Niigata's cult drinking-yogurt brand; a cheese shop (Fromage Cellar) opened on the grounds in March 2026. 9:00–17:00. Pairs with the Hyōko swans on the Tue 2 Feb drive to Sendai. Also sold at CoCoLo, Niigata Stn.",
         "url": "https://enjoyniigata.com/en/spot/44172",
         "added": "2026-12-27"
       }
@@ -121,7 +121,7 @@
         "booking": "Not required",
         "stars": 1,
         "dates": "",
-        "notes": "Thousands of wild swans winter here (early Oct – late Mar). The 'swan man' feeds them daily at 9:00, 11:00 and 15:00, and you can buy feed and join in. Japan's first successful wild-swan feeding (1954). Time the Niigata→Aga drive to hit a feeding.",
+        "notes": "Thousands of wild swans winter here (early Oct – late Mar). The 'swan man' feeds them daily at 9:00, 11:00 and 15:00, and you can buy feed and join in. Japan's first successful wild-swan feeding (1954). Just off the Ban-etsu Expwy, so it's a first stop on the Tue 2 Feb drive to Sendai: aim for the 9:00 or 11:00 feeding.",
         "url": "https://niigata-kankou.or.jp/blog/detail_376.html",
         "added": "2026-12-27"
       }
@@ -1581,31 +1581,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          138.9317962,
-          37.1084492
-        ]
-      },
-      "properties": {
-        "id": "minamiuonuma-uonuma-no-sato",
-        "name": "Hakkaisan Uonuma no Sato (snow-room sake)",
-        "name_ja": "八海山 魚沼の里 (八海山雪室)",
-        "category": "Food & drink",
-        "city": "Minamiuonuma",
-        "cost": "Free entry; check tour/tasting fees",
-        "access": "~10 min taxi from Itsukamachi Stn (Jōetsu Line)",
-        "booking": "Check tour times on the day",
-        "stars": 0,
-        "dates": "",
-        "notes": "Hakkaisan brewery's village: a ~1,000-tonne snow room ageing sake for 3 years, plus snow-aged coffee, soba and a café. ~10:00–17:00. Only worth it if 30 Jan is spent travelling up the Jōetsu line from Tokyo.",
-        "url": "https://enjoyniigata.com/en/spot/13729",
-        "added": "2026-12-27"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           141.138916,
           39.701927
         ]
@@ -2094,7 +2069,7 @@
         "cost": "Free",
         "access": "Furumachi-dori 6; bus from Niigata Stn to Furumachi, short walk",
         "booking": "Not required — drawing lessons are walk-in",
-        "stars": 0,
+        "stars": 1,
         "dates": "",
         "notes": "Free sister venue to the Manga Animation Museum. Free beginner manga-drawing lessons daily, no booking. 11:00–19:00, closed Wednesdays. One street from the Dokaben statues; folds into the Furumachi evening.",
         "url": "https://house.nmam.jp/",
@@ -2394,10 +2369,60 @@
         "cost": "English tour ¥550, Japanese tour ¥200 (official site); tasting included",
         "access": "~15 min walk from Niigata Stn Bandai Exit, or 7 min bus to Nuttari Hakusan + 3 min walk",
         "booking": "Reservation required. English tours Mon–Fri 14:00 only",
+        "stars": 0,
+        "dates": "",
+        "notes": "Brewery walkable from the station: ~30-min tour, then a tasting of 10+ sakes plus non-alcoholic amazake for anyone not drinking. English tours are weekdays only, so Mon 1 Feb.",
+        "url": "https://imayotsukasa.co.jp/en/brewery-en/",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.059143,
+          37.914761
+        ]
+      },
+      "properties": {
+        "id": "niigata-nerima-toricho",
+        "name": "Nerima Torichō Niigata (yakitori course)",
+        "name_ja": "練馬 鳥長 新潟",
+        "category": "Food & drink",
+        "city": "Niigata",
+        "cost": "~¥6,000–8,000pp (Tabelog; jidori course reported at ¥5,500 + drinks)",
+        "access": "~5 min walk from Niigata Stn (Matsuya Bldg 2F, Higashi-ōdōri 2-1-7)",
+        "booking": "Reservation only — book the counter for 6. Seatings: Sat 17:00/20:00, Sun 17:00–18:00, Tue–Fri 18:00–19:00. Closed Mondays",
         "stars": 1,
         "dates": "",
-        "notes": "Brewery walkable from the station: ~30-min tour, then a tasting of 10+ sakes plus non-alcoholic amazake for anyone not drinking. The English-tour slot means Mon 1 Feb or Tue 2 Feb (30–31 Jan is a weekend).",
-        "url": "https://imayotsukasa.co.jp/en/brewery-en/",
+        "notes": "The trip's non-raw-fish 'omakase': a chef-paced chicken course of skewers, tataki and sides on a 9-seat counter. Branch of Tokyo's hard-to-book Nerima Torichō. Evidence: Tabelog 3.73 and yakitori 百名店 every year 2023–2026. Only realistic slot is Sun 31 Jan (closed Mondays, and we leave for Sendai on Tue 2 Feb).",
+        "url": "https://tabelog.com/niigata/A1501/A150101/15020003/",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.8316581,
+          37.7601141
+        ]
+      },
+      "properties": {
+        "id": "niigata-jonnobikan",
+        "name": "Jonnobi-kan (sauna & natural onsen)",
+        "name_ja": "サウナと天然温泉 じょんのび館 (福寿温泉)",
+        "category": "Onsen & sentō",
+        "city": "Niigata",
+        "cost": "¥880 adult; towel set ¥250; loungewear ~¥200",
+        "access": "Nishikan-ku, ~45–60 min drive west of central Niigata; 10 min from the Kakuda-yama trailhead",
+        "booking": "Not required. Tattoos: allowed with conditions — check before going",
+        "stars": 0,
+        "dates": "",
+        "notes": "Big day-spa with two bath halls, steam and dry saunas (incl. a 'forest sauna' with outdoor chairs), loungewear and a restaurant. Evidence: #1 in Nifty Onsen's 2026 Niigata user vote (5th overall). Tattoos allowed with conditions. 10:00–22:00; closed 1st and 3rd Wednesdays (Dec–Jan: 3rd Wed only). Alternative to Sakura no Yu, and closer to the Kakuda-yama trailhead.",
+        "url": "https://niigata-kankou.or.jp/spot/detail_11596.html",
         "added": "2026-12-27"
       }
     },
@@ -2467,12 +2492,37 @@
         "category": "Unique / rare",
         "city": "Niigata",
         "cost": "TBC — check official site",
-        "access": "~20 min taxi from Niigata Stn or 10 min from Niitsu Stn (Kōnan-ku); on the way from Niigata toward Aga",
+        "access": "~20 min taxi from Niigata Stn or 10 min from Niitsu Stn (Kōnan-ku); roughly on the way out to the Ban-etsu Expwy",
         "booking": "Not required",
-        "stars": 1,
+        "stars": 0,
         "dates": "",
         "notes": "Former mansion of one of Niigata's great landowning families: a 65-room house with ~6,000 antiques and a big garden that winter visitors describe as quiet and striking under snow. Some rooms are heated.",
         "url": "https://www.japan.travel/en/spot/257/",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.8204808,
+          37.7940338
+        ]
+      },
+      "properties": {
+        "id": "niigata-kakuda-yama-hike",
+        "name": "Kakuda-yama hike (lighthouse route)",
+        "name_ja": "角田山 灯台コース",
+        "category": "Unique / rare",
+        "city": "Niigata",
+        "cost": "Free",
+        "access": "Trailhead by Kakuda-misaki lighthouse on the coast, Nishikan-ku; ~45–60 min drive from central Niigata",
+        "booking": "Not required. Check recent reports (YAMAP) the day before for snow/ice",
+        "stars": 0,
+        "dates": "",
+        "notes": "Niigata City's favourite hike: 482 m peak climbed straight up from the Sea of Japan shore, sea views most of the way. Official: 2.8 km, ~120 min up / 90 min down, beginner level. CAVEAT: official season is Apr–Nov; a Dec 2026 report found ~5 cm of snow near the top, so early Feb may need microspikes. No 'hike' category on the map yet, so filed under Unique / rare. Finish at Sakura no Yu or Jonnobi-kan.",
+        "url": "https://niigata-kankou.or.jp/spot/detail_9685.html",
         "added": "2026-12-27"
       }
     },
@@ -3171,7 +3221,7 @@
         "booking": "Not required — walk in. Check tattoo policy",
         "stars": 0,
         "dates": "",
-        "notes": "Emerald-green sulphur water, a genuinely unusual colour. 10:00–21:30 (last entry 20:30); closed Tuesdays and the 3rd Wednesday, so NOT Tue 2 Feb. Free spring-fed foot bath and sake-tasting shops in the onsen town.",
+        "notes": "Emerald-green sulphur water, a genuinely unusual colour. 10:00–21:30 (last entry 20:30); closed Tuesdays and the 3rd Wednesday, so it can't be a stop on the Tue 2 Feb drive. Local public bath; Jonnobi-kan is the more tourist-friendly pick.",
         "url": "https://niigata-kankou.or.jp/spot/detail_11321.html",
         "added": "2026-12-27"
       }
@@ -3806,6 +3856,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          138.9129512,
+          37.6752841
+        ]
+      },
+      "properties": {
+        "id": "tsubame-hangzhou-hanten",
+        "name": "Hangzhou Hanten (Tsubame seabura ramen)",
+        "name_ja": "杭州飯店",
+        "category": "Food & drink",
+        "city": "Tsubame",
+        "cost": "~¥1,000",
+        "access": "~10 min walk from JR Nishi-Tsubame Stn",
+        "booking": "Not required — expect a queue. Closed Mondays",
+        "stars": 0,
+        "dates": "",
+        "notes": "The originator of Tsubame-Sanjō 'seabura' ramen: thick noodles in niboshi-shoyu soup under a layer of pork back fat. Evidence: Tabelog ramen EAST 百名店 2026, rating ~3.74. Pairs with the Tojiro knife factory nearby.",
+        "url": "https://tabelog.com/niigata/A1501/A150102/15000002/",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           138.877777,
           37.683445
         ]
@@ -3831,23 +3906,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          138.6874805,
-          36.9620957
+          138.8259714,
+          37.6774949
         ]
       },
       "properties": {
-        "id": "tsunan-sky-lanterns",
-        "name": "Tsunan sky lanterns + winter fireworks",
-        "name_ja": "津南ランタンと夜空を彩る光の共演 (ニュー・グリーンピア津南)",
-        "category": "Festivals & events",
-        "city": "Tsunan",
-        "cost": "¥3,000 per lantern (2026–27 listing; last season ¥2,000)",
-        "access": "At the New Greenpia Tsunan resort, far south of the prefecture near the Nagano border",
-        "booking": "Book at the hotel front desk by 16:00 on the day; weather-dependent",
-        "stars": 0,
-        "dates": "Sat 30 Jan 2027 is a fireworks night — only if the unbooked first night is spent down south",
-        "notes": "Write a wish on a paper lantern and release it over the snowfields; daily 19 Dec – 31 Mar, launch 17:15 until 31 Jan. Fireworks on selected nights, including 30 Jan. Hours from Niigata City, so only an arrival-route option. Pinned to the resort hotel building.",
-        "url": "https://niigata-kankou.or.jp/event/detail_43561.html",
+        "id": "yahiko-sakura-no-yu",
+        "name": "Sakura no Yu (Yahiko spa)",
+        "name_ja": "弥彦桜井郷温泉 さくらの湯",
+        "category": "Onsen & sentō",
+        "city": "Yahiko",
+        "cost": "~¥1,100–1,150 adult; hot-stone beds +¥500 (wear and towel included)",
+        "access": "Yahiko village, ~50 min drive SW of central Niigata; ~15 min from the Kakuda-yama trailhead",
+        "booking": "Not required. Tattoo policy not published — ask first. Some listings say closed Tuesdays",
+        "stars": 1,
+        "dates": "",
+        "notes": "Best spa-world-style option near Niigata: big open-air bath, sleeping baths, pot baths, herb bath, sauna, five kinds of hot-stone beds (岩盤浴), private rest rooms, and you pick your own yukata. Evidence: #1 overall and #1 for reviews in Nifty Onsen's 2026 Niigata ranking. ~10:00–22:00 (last entry ~21:15). Natural end to the Kakuda-yama hike on Mon 1 Feb.",
+        "url": "https://niigata-kankou.or.jp/spot/detail_11601.html",
         "added": "2026-12-27"
       }
     },

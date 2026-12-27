@@ -1,93 +1,112 @@
 # Niigata — things to do
 
-Our Niigata leg runs from **Sat 30 Jan to Tue 2 Feb 2027**. We're based in **Aga-machi**
-(inland, about an hour east of Niigata City toward Aizu) for 31 Jan – 2 Feb, so this list
-covers Niigata City, the drive out to Aga, Aga itself, and a few longer detours.
+**Sun 31 Jan → Tue 2 Feb 2027, six of us.** We stay in a house in **Futaba-chō, central
+Niigata City** (nights 2–3), about 1 km from Furumachi. We arrive from Osaka on the 31st and
+drive to Sendai on Tue 2 Feb along the Ban-etsu Expressway, which runs past Agano and
+Aga-machi.
 
-Everything here is also a pin on the map (`locations.geojson`), except the items under
-"Not pinned". ★ = must-do. Every item has a link; check it before you go, because hours change.
+Picked for what the group asked for: **food first (specific, proven shops), anime,
+activities over sightseeing, a tourist-friendly spa, one good hike, light on drinking, and
+no snow sports.** Distances are straight-line from the house. ★ = must-do. Everything here
+is also a map pin. Check every link before going; hours change.
 
-**Day-of-week traps:** 30–31 Jan is a weekend. Mon 1 Feb is our only full weekday before the
-drive day. Several places are **closed on Tuesdays**, so not on Tue 2 Feb.
-
----
-
-## Niigata City
-
-### New finds
-
-| | Place | Why it's here |
-|---|---|---|
-| ★ | [Imayotsukasa Sake Brewery](https://imayotsukasa.co.jp/en/brewery-en/) | A sake brewery you can walk to from the station. Short tour, then a tasting of 10+ sakes, with non-alcoholic amazake for anyone not drinking. English tours are **Mon–Fri 14:00 only, booking required**, so Mon 1 Feb or Tue 2 Feb. |
-| ★ | [Northern Culture Museum](https://www.japan.travel/en/spot/257/) | A 65-room mansion that belonged to one of Niigata's richest landowning families, full of antiques. Winter visitors say the garden under snow is the best part. It's on the way from Niigata toward Aga, so it costs us little extra driving. |
-| | [Befco Bakauke Observation Room](https://www.gltjp.com/en/directory/item/14217/) | Free 125 m viewing deck on the 31st floor of Toki Messe, the tallest building on the Sea of Japan coast. Open until 22:00, so it works as a cheap after-dinner stop. |
-| | [Niigata City Manga House](https://house.nmam.jp/) | Free, in Furumachi, with **free walk-in manga-drawing lessons every day**. A fun 30 minutes for the anime fans. Closed Wednesdays. |
-| | [Shinji Mizushima Manga Street](https://artsandculture.google.com/story/gwVhyURsBuagJA) | Bronze statues of characters from *Dokaben*, a classic baseball manga by a Niigata-born artist. One street from the Manga House, so it's a photo stop on the Furumachi night out. |
-
-### Already on the map
-
-| | Place | Note |
-|---|---|---|
-| ★ | [NIIGATA Pageant of Lights](https://niigata-kankou.or.jp/event/detail_1858.html) | **Corrected:** this season runs **until 14 Feb 2027**, not 31 Jan, so any evening in Niigata works. Lit 17:00–24:10, near the station's south exit. |
-| ★ | [Ponshukan Niigata Station](https://www.ponshukan.com/niigata/) | Token-operated sake tasting wall with ~100 breweries. |
-| ★ | [Pia Bandai](https://www.bandai-nigiwai.jp/) | Seafood market. Winter brings nodoguro, snow crab and buri. |
-| ★ | [Furumachi izakaya district](https://niigata-kankou.or.jp/feature/furumachi/) | The group food-and-drink night. |
-| ★ | [Niigata Manga Animation Museum](https://museum.nmam.jp/h30johokan_english/) | **Corrected:** a general Niigata manga/anime museum, not a Takahashi/Akatsuka one. Has a Lum game and an Akatsuka game, plus voice-acting and how-anime-is-made corners. |
-| ★ | [Round1 Stadium Niigata](https://www.round1.co.jp/shop/tenpo/niigata-niigata.html) | The only Round1 in the prefecture. |
-| | [Tonkatsu Taro](https://www.tonkatsutaro.com/) | Birthplace of tare-katsudon. |
-| | [Sankichiya](https://www.gltjp.com/ja/directory/item/11527/) | Light Niigata shoyu ramen (no official site; guide page). |
-| | [Suzakaya](https://suzakaya-ekimae.owst.jp/) | Hegi soba, a seaweed-bound soba served on a wooden tray. |
-| | [Mikazuki](https://www.mikazuki-italian.com/) | "Italian": thick fried noodles under meat sauce, ~¥400. |
-| | [Sekitori](https://sekitori-shop.com/abouts/) | Curry-salt fried half-chicken. Main shop is **closed Mondays**, 16:30–20:30. |
-| | [Inakaya](https://inakayaniigata.owst.jp/) | Wappa-meshi, rice steamed in a cedar box. |
+**Day-of-week traps:** Mon 1 Feb is our only full weekday. Nerima Torichō, Sekitori and
+Hangzhou Hanten are **closed Mondays**. Kanose Akayu and Tsukioka's bath are **closed
+Tuesdays**.
 
 ---
 
-## The drive out: Niigata → Aga (Agano / Shibata)
+## A rough shape for the three days
 
-| | Place | Why it's here |
+| Day | Suggestion |
+|---|---|
+| **Sun 31 Jan** (arrive) | Furumachi afternoon: Manga House drawing lesson + Dokaben statues → **Nerima Torichō course dinner** (17:00–18:00 seating) → Pageant of Lights. |
+| **Mon 1 Feb** | Morning **Kakuda-yama hike** (if the trail is clear) → **Sakura no Yu spa** → evening **Round1** or Pia Bandai / Furumachi food crawl. |
+| **Tue 2 Feb** (drive to Sendai) | **Hyōko swans** (9:00 or 11:00 feeding) → Yasuda Yogurt → **Agano River boat** + roadside-station lunch → on to Sendai. |
+
+---
+
+## Food (the main event)
+
+### The omakase: non-raw-fish, mid-price
+
+| | Place | Why |
 |---|---|---|
-| ★ | [Lake Hyōko swans](https://niigata-kankou.or.jp/blog/detail_376.html) | Thousands of wild swans spend the winter here. A local "swan man" feeds them **daily at 9:00, 11:00 and 15:00**, and you can buy feed (~¥100) and join in. It's just off the expressway on our way to Aga. Probably the most memorable winter-only thing in this list. |
-| | [Yasuda Yogurt Y&Y Garden](https://enjoyniigata.com/en/spot/44172) | Factory shop for Niigata's cult drinking yogurt, with a new cheese shop on the grounds. About ten minutes from the swans; an easy snack stop. |
-| | [Tsukioka Onsen "Bijin no Izumi"](https://niigata-kankou.or.jp/spot/detail_11321.html) | Public bath with **emerald-green** sulphur water, ¥600. The onsen town also has a free foot bath and sake-tasting shops. Closed Tuesdays. |
+| ★ | [Nerima Torichō Niigata](https://tabelog.com/niigata/A1501/A150101/15020003/) | **Yakitori course**: the chef paces out jidori skewers, tataki and sides at a 9-seat counter, so six of us fit. **~¥6,000–8,000 per head.** Branch of a hard-to-book Tokyo shop. **Evidence:** Tabelog 3.73, yakitori 百名店 four years running (2023–26). Reservation only, closed Mondays, so **Sun 31 Jan** is the slot. 2.4 km. |
 
-## Aga-machi (our base, 31 Jan – 2 Feb)
+I first found Torisawa, another yakitori omakase near the station. Tabelog now marks it
+**closed**, so it's not included.
 
-| | Place | Why it's here |
+### Specific shops for Niigata's signature dishes
+
+| | Dish → shop | Evidence | From the house |
+|---|---|---|---|
+| | Tare-katsudon → [Tonkatsu Taro](https://www.tonkatsutaro.com/) | The shop that invented it | 1.0 km |
+| | Niigata light shoyu ramen → [Sankichiya](https://www.gltjp.com/ja/directory/item/11527/) | Long-running main shop; its station-south branch rates 3.64 on Tabelog | 1.0 km |
+| | Wappa-meshi → [Inakaya](https://inakayaniigata.owst.jp/) | The originating shop | 0.8 km |
+| | Hanmi-age fried chicken → [Sekitori](https://sekitori-shop.com/abouts/) | Main shop of the local institution. **Closed Mon**, 16:30–20:30 | 1.6 km |
+| | Hegi soba → [Suzakaya](https://suzakaya-ekimae.owst.jp/) | Station branch of the hegi-soba house | 2.5 km |
+| | Niigata "Italian" → [Mikazuki](https://www.mikazuki-italian.com/) | The chain that created it; ~¥400 | 2.1 km |
+| | Tsubame back-fat ramen → [Hangzhou Hanten](https://tabelog.com/niigata/A1501/A150102/15000002/) | The originator; **Tabelog ramen 百名店 2026**, ~3.74. Closed Mon. 30 km, so only with the Tojiro detour | 30 km |
+| ★ | Winter seafood → [Pia Bandai](https://www.bandai-nigiwai.jp/) | Market plus restaurants: nodoguro, snow crab, buri | 2.2 km |
+| ★ | Izakaya night → [Furumachi](https://niigata-kankou.or.jp/feature/furumachi/) | The old dining quarter, a 15-min walk from the house | 1.0 km |
+| | Drinking yogurt → [Yasuda Yogurt](https://enjoyniigata.com/en/spot/44172) | The cult brand's factory shop (Tue drive) | 24 km |
+
+## Anime
+
+| | Place | Why |
 |---|---|---|
-| ★ | [Kanose Onsen Akayu](https://niigata-kankou.or.jp/spot/detail_41337.html) | Cheap (¥500) town-run onsen near our base. Rust-red iron water, a covered outdoor bath for watching the snow, and **one tub at 59.4 °C** as a group dare (the prefecture's own writer lasted two seconds). Closed Tuesdays. |
-| ★ | [Agano River snow-viewing boat](https://niigata-kankou.or.jp/spot/detail_9899.html) | Boatman-guided cruise through the snowy Agano gorge, sold as a winter "snow-viewing boat". **I couldn't confirm the winter timetable online, so phone the roadside station before going.** The station ([Michi-no-eki Aga no Sato](https://niigata-kankou.or.jp/spot/detail_9889.html)) is also a decent lunch stop. |
-| | [Kirinzan Sake Brewery](https://niigata-kankou.or.jp/spot/detail_7039.html) | Aga's own brewery, known for dry sake for ~180 years. The shop is weekdays only (Mon 1 Feb). The tour is Japanese-only and has to be booked through the brewery's calendar, which opens a month ahead. |
+| ★ | [Niigata City Manga House](https://house.nmam.jp/) | Free, with **free walk-in manga-drawing lessons every day**: anime plus something to actually do. Closed Wednesdays. 1.1 km. |
+| ★ | [Niigata Manga Animation Museum](https://museum.nmam.jp/h30johokan_english/) | Interactive museum of Niigata-linked manga/anime: voice-acting and anime-making corners, Lum and Akatsuka games, rotating shows. 1.9 km. |
+| | [Shinji Mizushima Manga Street](https://artsandculture.google.com/story/gwVhyURsBuagJA) | Bronze *Dokaben* statues, a minute from the Manga House. |
 
-## Detours (only if the route suits)
+## Activities
 
-| | Place | Why it's here |
+| | Place | Why |
 |---|---|---|
-| | [Tsunan sky lanterns + fireworks](https://niigata-kankou.or.jp/event/detail_43561.html) | Write a wish on a paper lantern and release it over the snowfields. **Sat 30 Jan is a fireworks night.** It's far south near the Nagano border, so it only works if our unbooked first night is spent down that way on the way up from Tokyo. ¥3,000 per lantern, book at the hotel desk by 16:00. |
-| | [Hakkaisan Uonuma no Sato](https://enjoyniigata.com/en/spot/13729) | The Hakkaisan brewery's village, with a 1,000-tonne snow room ageing sake, snow-aged coffee and soba. Same deal: only if 30 Jan means travelling up the Jōetsu line. |
-| | [Tojiro Open Factory](https://niigata-kankou.or.jp/spot/detail_41481.html) | Watch knives being forged with no glass between you and the sparks, then buy one. Tsubame-Sanjō is Japan's blade town. Free; guided tours need booking a day ahead. |
-| | [Sennenzake Kikkawa](https://enjoyniigata.com/en/spot/10001) | An old merchant house in Murakami with hundreds of salmon hanging from the rafters. Winter is hanging season. North of Niigata, the opposite way from Aga, so it's a dedicated day trip. |
+| ★ | [Round1 Stadium Niigata](https://www.round1.co.jp/shop/tenpo/niigata-niigata.html) | Spo-Cha, bowling, karaoke, ~330 machines. The only Round1 in the prefecture. 4.7 km. |
+| ★ | [Lake Hyōko swans](https://niigata-kankou.or.jp/blog/detail_376.html) | Join the daily swan feeding (9:00 / 11:00 / 15:00, ~¥100 feed), with thousands of wild swans. On the Tue drive. |
+| ★ | [Agano River boat](https://niigata-kankou.or.jp/spot/detail_9899.html) | ~40-min guided boat trip through the snowy gorge, on the Tue drive. **Phone first**: no winter timetable online. |
+| | [Tojiro Open Factory](https://niigata-kankou.or.jp/spot/detail_41481.html) | Watch knives being forged, no glass in the way. Free; guided tour needs booking a day ahead. Pairs with Hangzhou Hanten (not on a Monday). |
 
-## Not pinned
+I couldn't find bouldering, batting cages or karting in Niigata City aimed at visitors.
+Round1 is the activity hub here.
 
-- [Shōgun-sugi](https://niigata-kankou.or.jp/spot/9882): a national-monument cedar in Aga-machi
-  with a 19 m trunk girth, said to be the biggest in Japan. Its location isn't mapped precisely
-  in OpenStreetMap, so it has no pin until someone confirms the spot. Winter access unknown.
-- [Tsugawa guided town walk](https://niigata-kankou.or.jp/spot/detail_41478.html): a local guide
-  around Aga's old river-port town.
+## The hike + spa day
+
+| | Place | Why |
+|---|---|---|
+| | [Kakuda-yama, lighthouse route](https://niigata-kankou.or.jp/spot/detail_9685.html) | Niigata's favourite hike: 482 m straight up from the Sea of Japan shore, with sea views most of the way. 2.8 km, ~2 h up / 1.5 h down, beginner level. **Honest caveat:** the official season is Apr–Nov, and a Dec 2026 report found ~5 cm of snow near the top. Early Feb may mean microspikes, or turning back at the 5th station. Check YAMAP the day before. |
+| ★ | [Sakura no Yu, Yahiko](https://niigata-kankou.or.jp/spot/detail_11601.html) | The closest Niigata gets to a spa world: big open-air bath, sleeping baths, pot baths, sauna, **five kinds of hot-stone beds**, private rest rooms, and you pick your own yukata. **#1 overall and #1 for reviews** in [Nifty Onsen's 2026 Niigata ranking](https://onsen.nifty.com/rank/year/hokuriku-koshinetsu/niigata/). ~¥1,150 + ¥500 for stone beds. Tattoo policy not published, so ask. Some listings say closed Tuesdays, so go Monday. ~15 min from the trailhead. |
+| | [Jonnobi-kan](https://niigata-kankou.or.jp/spot/detail_11596.html) | Backup spa: two bath halls, a "forest sauna" with outdoor chairs, loungewear, restaurant. #1 in the same ranking's user vote (5th overall). ¥880. Tattoos allowed "with conditions". Closer to the trailhead. |
+
+Kakuda-yama is a pleasant local hike rather than a spectacular one, and February isn't its
+season. If the group wants one *really* good hike on the trip, it may be better placed later.
+
+## If there's time
+
+| | Place | Why it's lower down |
+|---|---|---|
+| | [Northern Culture Museum](https://www.japan.travel/en/spot/257/) | Beautiful landowner's mansion with a snowy garden, but it's sightseeing. 15 km. |
+| | [Befco observation deck](https://www.gltjp.com/en/directory/item/14217/) | Free 125 m city view until 22:00. Quick, 2 km. |
+| | [Pageant of Lights](https://niigata-kankou.or.jp/event/detail_1858.html) | ~160,000 lights near the station, until 14 Feb; any evening. |
+| | [Imayotsukasa Sake Brewery](https://imayotsukasa.co.jp/en/brewery-en/) / [Ponshukan](https://www.ponshukan.com/niigata/) / [Kirinzan](https://niigata-kankou.or.jp/spot/detail_7039.html) | For the couple who drink. Ponshukan's token tasting wall is the most fun of the three. Imayotsukasa's English tour is Mon 14:00. Kirinzan is on the Tue drive. |
+| | [Kanose Akayu](https://niigata-kankou.or.jp/spot/detail_41337.html) / [Tsukioka "Bijin no Izumi"](https://niigata-kankou.or.jp/spot/detail_11321.html) | Interesting local baths (59 °C tub; emerald water), but not spa-style, and both are **closed Tuesday**. |
+| | [Sennenzake Kikkawa](https://enjoyniigata.com/en/spot/10001) | Hundreds of hanging salmon in Murakami; a 50 km day trip north. |
 
 ## Looked at and ruled out
 
 | Thing | Why not |
 |---|---|
-| [Tōkamachi Snow Festival](https://niigata-kankou.or.jp/spot/detail_3599.html) | 19–21 Feb 2027, after we've left Niigata. |
-| [Uonuma International Snowball Fight](https://en.japantravel.com/niigata/koide-international-snowball-fight/52523) | Reported as 14 Feb 2027. |
-| [Ojiya balloon festival](https://niigata-kankou.or.jp/event/2025) and the [other winter light events](https://niigata-kankou.or.jp/feature/winter_fireworks) | All late Feb / March. |
-| [Kiyotsu Gorge Tunnel](https://www.gltjp.com/en/directory/item/15192/) | Usually closed for snow from mid-January into late February or March. |
-| [Furumachi geigi (geisha) shows](https://www.nvcb.or.jp/feature/niigata_furumachi_geigi) | The Saito Villa performance is listed as suspended or unclear. Worth emailing the city tourism bureau if anyone's keen. |
-| [Yahiko ropeway](https://enjoyniigata.com/en/spot/7484) | Winter running/maintenance dates not published. |
-| [Teradomari fish market](https://enjoyniigata.com/en/spot/5823) | Great winter crab, but a long drive the wrong way, and Pia Bandai covers the seafood. |
-| [GALA Yuzawa](https://tokyocheapo.com/entertainment/snow-sports/ski-daytrip-tokyo-to-gala-yuzawa/) | Ski resort with its own Shinkansen station. Only relevant if we want a snow day on the way up from Tokyo. |
+| Torisawa (yakitori omakase) | Closed permanently (Tabelog). |
+| [Tsunan sky lanterns](https://niigata-kankou.or.jp/event/detail_43561.html), [Hakkaisan Uonuma no Sato](https://enjoyniigata.com/en/spot/13729) | Only made sense arriving from Tokyo on 30 Jan; we're in Osaka that night. |
+| [Shōgun-sugi](https://niigata-kankou.or.jp/spot/9882) | Giant cedar, but it's in temple grounds. Not worth one of our two shrine/temple slots. |
+| [GALA Yuzawa](https://tokyocheapo.com/entertainment/snow-sports/ski-daytrip-tokyo-to-gala-yuzawa/), snow festivals | No snow activities; also [Tōkamachi](https://niigata-kankou.or.jp/spot/detail_3599.html) (19–21 Feb), [snowball fight](https://en.japantravel.com/niigata/koide-international-snowball-fight/52523) (14 Feb), [other winter events](https://niigata-kankou.or.jp/feature/winter_fireworks) (late Feb). |
+| [Kiyotsu Gorge](https://www.gltjp.com/en/directory/item/15192/) | Sightseeing, far, and usually snow-closed then. |
+| [Furumachi geigi show](https://www.nvcb.or.jp/feature/niigata_furumachi_geigi) | Listed as suspended. |
+| [Yahiko](https://enjoyniigata.com/en/spot/7484) | Shrine (temple budget) and winter ropeway dates unknown. |
+| [Teradomari fish market](https://enjoyniigata.com/en/spot/5823) | Long drive; Pia Bandai covers it. |
 
-*Compiled 27 Dec 2026 from the prefecture tourism site (niigata-kankou.or.jp), city tourism
-pages and venue sites. Coordinates geocoded via OpenStreetMap/GSI, not guessed.*
+*Compiled 27 Dec 2026 from venue sites, the prefecture tourism site (niigata-kankou.or.jp)
+and Tabelog. Tabelog pages were checked in a real browser because they block scripts.
+Coordinates geocoded via OpenStreetMap/GSI, never guessed.*
