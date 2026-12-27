@@ -206,6 +206,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.750885,
+          40.817055
+        ]
+      },
+      "properties": {
+        "id": "aomori-stay-chuo-house",
+        "name": "Airbnb house — Chūō",
+        "name_ja": "",
+        "category": "Accommodation",
+        "city": "Aomori",
+        "cost": "AUD 899.15 total · ~AUD 150 pp / ~AUD 75 pp per night",
+        "access": "Listing: ~10 min bus to Aomori Stn; free parking",
+        "booking": "Booked (Airbnb). Full refund until 22 Jan 15:00 JST",
+        "stars": 0,
+        "dates": "Nights 7–8 · Fri 5 Feb → Sun 7 Feb · in 15:00, out 10:00",
+        "notes": "STAY · 6 people. 95 m² house, sleeps 8. Chūō 3-chōme 20-23.",
+        "url": "https://www.airbnb.com.au/rooms/1644444997490550837",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.7374207,
           40.8256031
         ]
@@ -524,6 +549,31 @@
         "notes": "Well-regarded brewery in the old port district — tasting + Mutsu Hassen bottles. [EAST]. COORD APPROXIMATE: the brewery is absent from OSM, so this pin is the GSI district point for 大字湊町 — the actual kura is somewhere in that district; confirm the street address before navigating.",
         "url": "",
         "added": "2026-08-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.710266,
+          41.764523
+        ]
+      },
+      "properties": {
+        "id": "hakodate-hatagoya-motomachi",
+        "name": "Hatagoya Motomachi (Airbnb)",
+        "name_ja": "",
+        "category": "Accommodation",
+        "city": "Hakodate",
+        "cost": "AUD 601.55 total · ~AUD 86 pp",
+        "access": "Motomachi slopes; 1 parking space",
+        "booking": "Booked (Airbnb). Full refund until 2 Feb 16:00 JST, then non-refundable",
+        "stars": 0,
+        "dates": "Night 9 · Sun 7 Feb → Mon 8 Feb · in 16:00, out 11:00",
+        "notes": "STAY · 7 people (booking says 9). 5-bedroom, 3-floor house, sleeps 12. Motomachi 13-3.",
+        "url": "https://www.airbnb.com.au/rooms/1510718117851333265",
+        "added": "2026-12-27"
       }
     },
     {
@@ -1074,6 +1124,31 @@
         "notes": "Snowy cliff-cape view reached via Hakodate's vintage streetcars. Confirm the cape road isn't snow-closed on the day.",
         "url": "",
         "added": "2026-08-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.0671749,
+          39.4551132
+        ]
+      },
+      "properties": {
+        "id": "hanamaki-kashoen",
+        "name": "Kashoen (ryokan)",
+        "name_ja": "佳松園",
+        "category": "Accommodation",
+        "city": "Hanamaki",
+        "cost": "¥206,800 total (~AUD 1,968) · ~AUD 328 pp, dinner & breakfast incl. + ¥150 pp onsen tax",
+        "access": "Hanamaki Onsen resort area",
+        "booking": "Booked (Booking.com), not yet paid. Free cancellation until 3 days before arrival (~31 Jan)",
+        "stars": 0,
+        "dates": "Night 6 · Thu 4 Feb → Fri 5 Feb · in 15:00–19:00, out 11:00",
+        "notes": "STAY · 6 people (booking still says 7, so reduce it), 2 Japanese-style rooms. Yumoto 1-125-2.",
+        "url": "https://www.hanamakionsen.co.jp/kashoen/",
+        "added": "2026-12-27"
       }
     },
     {
@@ -1956,6 +2031,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.037231,
+          37.928055
+        ]
+      },
+      "properties": {
+        "id": "niigata-stay-futaba-house",
+        "name": "Airbnb house — Futaba-chō",
+        "name_ja": "",
+        "category": "Accommodation",
+        "city": "Niigata",
+        "cost": "AUD 770.42 total (paid) · ~AUD 128 pp / ~AUD 64 pp per night",
+        "access": "Listing: 1 min walk to the sea; free parking",
+        "booking": "Booked (Airbnb), paid. Non-refundable",
+        "stars": 0,
+        "dates": "Nights 2–3 · Sun 31 Jan → Tue 2 Feb · in 15:00, out 10:00",
+        "notes": "STAY · 6 people. 4-bedroom house. Futaba-chō 1-chōme 828-11, Chūō-ku.",
+        "url": "https://www.airbnb.com.au/rooms/1753233391889228695",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.0531746,
           37.916071
         ]
@@ -2624,6 +2724,81 @@
         "notes": "Taishō-era gas-lamp onsen town, Spirited Away vibes in snow. Spectacular but far — better as an overnight than a day trip.",
         "url": "",
         "added": "2026-08-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5328906,
+          34.6977711
+        ]
+      },
+      "properties": {
+        "id": "osaka-hotel-keihan-kyobashi-grande",
+        "name": "Hotel Keihan Kyobashi Grande",
+        "name_ja": "ホテル京阪 京橋 グランデ",
+        "category": "Accommodation",
+        "city": "Osaka",
+        "cost": "¥43,302 total (~AUD 410) · ~AUD 68 pp",
+        "access": "Directly connected to Kyobashi Stn",
+        "booking": "Booked (Booking.com), not yet paid. Free cancellation until 3 days before arrival (~26 Jan)",
+        "stars": 0,
+        "dates": "Night 1 · Sat 30 Jan → Sun 31 Jan · in 15:00, out 11:00",
+        "notes": "STAY · 6 people, 3 compact twin rooms, no meals. Higashinoda-cho 2-1-38, Miyakojima-ku.",
+        "url": "https://www.hotelkeihan.co.jp/kyobashi/",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.3611908,
+          43.0424614
+        ]
+      },
+      "properties": {
+        "id": "sapporo-hotel-wheat-wacca",
+        "name": "Hotel Wheat Wacca apartment (Airbnb)",
+        "name_ja": "",
+        "category": "Accommodation",
+        "city": "Sapporo",
+        "cost": "AUD 794.07 total · ~AUD 159 pp / ~AUD 79 pp per night",
+        "access": "Listing: 10 min walk to the subway; 3 free parking spaces (first come)",
+        "booking": "Booked (Airbnb). Full refund until 6 Feb 16:00 JST",
+        "stars": 0,
+        "dates": "Nights 13–14 · Thu 11 Feb → Sat 13 Feb · in 16:00, out 10:00",
+        "notes": "STAY · 5 people. 2LDK serviced apartment with projector, sleeps 7. Suishachō 7-7-36, Toyohira-ku.",
+        "url": "https://www.airbnb.com.au/rooms/1385997904793273083",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.852173,
+          38.273861
+        ]
+      },
+      "properties": {
+        "id": "sendai-stay-hachiman-house",
+        "name": "Airbnb house — Hachiman (Hotel Shukuba)",
+        "name_ja": "",
+        "category": "Accommodation",
+        "city": "Sendai",
+        "cost": "AUD 827.49 total · ~AUD 138 pp / ~AUD 69 pp per night",
+        "access": "Listing: convenience store 1 min walk; parking for 2 cars",
+        "booking": "Booked (Airbnb). Full refund until 28 Jan 16:00 JST",
+        "stars": 0,
+        "dates": "Nights 4–5 · Tue 2 Feb → Thu 4 Feb · in 16:00, out 10:00",
+        "notes": "STAY · 6 people. 116 m² private house, sleeps up to 11. Hachiman 2-chōme 15-12, Aoba-ku.",
+        "url": "https://www.airbnb.com.au/rooms/1733695699852167158",
+        "added": "2026-12-27"
       }
     },
     {
@@ -3324,6 +3499,31 @@
         "notes": "Best Lake Tōya panorama — caldera, Nakajima, Yōtei; blue-hour photo stop.",
         "url": "",
         "added": "2026-08-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.8215468,
+          42.5628219
+        ]
+      },
+      "properties": {
+        "id": "toyako-onsen-kamonoya-toya-inn",
+        "name": "Kamonoya Toya INN",
+        "name_ja": "かものや洞爺INN",
+        "category": "Accommodation",
+        "city": "Toyako Onsen",
+        "cost": "¥201,665 total paid (~AUD 1,978 incl. refundable-option fee) · ~AUD 94 pp night 1, ~AUD 132 pp nights 2–3",
+        "access": "Toyako Onsen town, short walk to the lake",
+        "booking": "Booked (Booking.com), paid, fully refundable until 3 Feb 23:59 JST",
+        "stars": 0,
+        "dates": "Nights 10–12 · Mon 8 Feb → Thu 11 Feb · in 16:00, out 10:00",
+        "notes": "STAY · 7 people night 1, then 5 (booking says 8). Whole house. Toyako Onsen 124-26.",
+        "url": "https://www.booking.com/hotel/jp/kamonoya-toya-inn.html",
+        "added": "2026-12-27"
       }
     },
     {
