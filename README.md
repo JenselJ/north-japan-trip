@@ -22,5 +22,8 @@ python3 -m http.server 8899
 
 then open <http://localhost:8899/>.
 
+Written lists per area, with the reasoning and a link for every item, live in `guides/`.
+Start with [`guides/niigata.md`](guides/niigata.md).
+
 Conventions for adding places — the property schema, the fixed category list, and the
 rule that coordinates must always be looked up rather than guessed — are in `CLAUDE.md`.

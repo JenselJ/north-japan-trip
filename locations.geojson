@@ -6,6 +6,131 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.460528,
+          37.6806551
+        ]
+      },
+      "properties": {
+        "id": "aga-machi-kirinzan-brewery",
+        "name": "Kirinzan Sake Brewery",
+        "name_ja": "麒麟山酒造",
+        "category": "Food & drink",
+        "city": "Aga-machi",
+        "cost": "Tour TBC; shop pay per item",
+        "access": "~5 min drive from JR Tsugawa Stn, 1 min from Tsugawa IC",
+        "booking": "Tour: reserve on the official calendar (opens 1 month ahead), Japanese only, no pre-schoolers. Shop closed Sat/Sun/holidays",
+        "stars": 0,
+        "dates": "",
+        "notes": "Aga-machi's own brewery: ~180 years of dry 'dentō karakuchi' sake from local water and rice. Tour includes a tasting. Weekday-only shop means Mon 1 Feb or Tue 2 Feb.",
+        "url": "https://niigata-kankou.or.jp/spot/detail_7039.html",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.4649646,
+          37.7084417
+        ]
+      },
+      "properties": {
+        "id": "aga-machi-kanose-akayu",
+        "name": "Kanose Onsen Akayu",
+        "name_ja": "かのせ温泉 赤湯 (杖忘れの湯)",
+        "category": "Onsen & sentō",
+        "city": "Aga-machi",
+        "cost": "¥500 adult",
+        "access": "~15 min drive from Tsugawa IC (Ban-etsu Expwy)",
+        "booking": "Not required — walk in",
+        "stars": 1,
+        "dates": "",
+        "notes": "Town-run day onsen close to our Aga base. Rust-red iron water, a roofed outdoor bath for watching snow fall, and one unmixed source tub at 59.4 °C (the prefecture's own reviewer lasted two seconds). Hours about 10:00–20:00, last entry 19:00–19:30 (sources differ); closed Tuesdays, so NOT Tue 2 Feb.",
+        "url": "https://niigata-kankou.or.jp/spot/detail_41337.html",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.3062983,
+          37.7377581
+        ]
+      },
+      "properties": {
+        "id": "aga-machi-agano-river-boat",
+        "name": "Agano River Line snow-viewing boat",
+        "name_ja": "阿賀野川ライン遊覧船 (道の駅 阿賀の里)",
+        "category": "Unique / rare",
+        "city": "Aga-machi",
+        "cost": "~¥2,000 adult (jet-boat course); confirm winter fare",
+        "access": "Boards at Michi-no-eki Aga no Sato; ~10 min drive from Mikawa IC",
+        "booking": "Phone Aga no Sato first — no winter timetable published online. Groups book ahead",
+        "stars": 1,
+        "dates": "",
+        "notes": "Boatman-guided ~40-min cruise through the Agano gorge; the prefecture sells the winter run as a 'snow-viewing boat' like an ink-wash painting. Boats weekdays 9:00–14:00, weekends 9:00–15:00; cancelled in bad weather. The roadside station has local food and a shop (closed only 1 Jan).",
+        "url": "https://niigata-kankou.or.jp/spot/detail_9899.html",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.2280937,
+          37.7785638
+        ]
+      },
+      "properties": {
+        "id": "agano-yasuda-yogurt",
+        "name": "Yasuda Yogurt Y&Y Garden",
+        "name_ja": "ヤスダヨーグルト Y&Y GARDEN",
+        "category": "Food & drink",
+        "city": "Agano",
+        "cost": "Pay per item",
+        "access": "Yasuda, Agano; ~5 min from Yasuda IC (Ban-etsu Expwy)",
+        "booking": "Shop: walk in. Factory tour: phone 3+ days ahead",
+        "stars": 0,
+        "dates": "",
+        "notes": "Factory shop of Niigata's cult drinking-yogurt brand; a cheese shop (Fromage Cellar) opened on the grounds in March 2026. 9:00–17:00. Pairs with the Hyōko swans on the drive to Aga. Also sold at CoCoLo, Niigata Stn.",
+        "url": "https://enjoyniigata.com/en/spot/44172",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.2385767,
+          37.8391482
+        ]
+      },
+      "properties": {
+        "id": "agano-hyoko-swans",
+        "name": "Lake Hyōko swans",
+        "name_ja": "瓢湖 (瓢湖水きん公園)",
+        "category": "Unique / rare",
+        "city": "Agano",
+        "cost": "Free; bird feed ~¥100",
+        "access": "Suibara, Agano; just off the Ban-etsu Expwy between Niigata and Aga-machi",
+        "booking": "Not required",
+        "stars": 1,
+        "dates": "",
+        "notes": "Thousands of wild swans winter here (early Oct – late Mar). The 'swan man' feeds them daily at 9:00, 11:00 and 15:00, and you can buy feed and join in. Japan's first successful wild-swan feeding (1954). Time the Niigata→Aga drive to hit a feeding.",
+        "url": "https://niigata-kankou.or.jp/blog/detail_376.html",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.9137587,
           37.3669586
         ]
@@ -1381,6 +1506,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          138.9317962,
+          37.1084492
+        ]
+      },
+      "properties": {
+        "id": "minamiuonuma-uonuma-no-sato",
+        "name": "Hakkaisan Uonuma no Sato (snow-room sake)",
+        "name_ja": "八海山 魚沼の里 (八海山雪室)",
+        "category": "Food & drink",
+        "city": "Minamiuonuma",
+        "cost": "Free entry; check tour/tasting fees",
+        "access": "~10 min taxi from Itsukamachi Stn (Jōetsu Line)",
+        "booking": "Check tour times on the day",
+        "stars": 0,
+        "dates": "",
+        "notes": "Hakkaisan brewery's village: a ~1,000-tonne snow room ageing sake for 3 years, plus snow-aged coffee, soba and a café. ~10:00–17:00. Only worth it if 30 Jan is spent travelling up the Jōetsu line from Tokyo.",
+        "url": "https://enjoyniigata.com/en/spot/13729",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           141.138916,
           39.701927
         ]
@@ -1756,6 +1906,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.4786902,
+          38.2243094
+        ]
+      },
+      "properties": {
+        "id": "murakami-sennenzake-kikkawa",
+        "name": "Sennenzake Kikkawa (hanging salmon)",
+        "name_ja": "千年鮭 きっかわ",
+        "category": "Unique / rare",
+        "city": "Murakami",
+        "cost": "Free to look; salmon products for sale",
+        "access": "~20 min walk from JR Murakami Stn",
+        "booking": "Not required",
+        "stars": 0,
+        "dates": "",
+        "notes": "Hundreds of salted salmon hanging from the rafters of an old merchant house, part of Murakami's centuries-old salmon culture. Winter is hanging season. 9:00–17:30. Day trip north of Niigata, the opposite way from Aga.",
+        "url": "https://enjoyniigata.com/en/spot/10001",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.716093,
           38.743466
         ]
@@ -1799,6 +1974,56 @@
         "notes": "Officially the 'Niigata Manga Animation Museum' (新潟市マンガ・アニメ情報館), Bandai City BP2 1F. Permanent exhibits cover Niigata-linked creators generally — Rumiko Takahashi and Fujio Akatsuka get one interactive game each (Catch Lum; Akatsuka character toss), plus how-anime-is-made and voice-acting corners, and rotating special shows. NOT Gundam-focused. Separate from the free Manga House in Furumachi.",
         "url": "https://museum.nmam.jp/h30johokan_english/",
         "added": "2026-08-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.044841,
+          37.92061
+        ]
+      },
+      "properties": {
+        "id": "niigata-manga-house",
+        "name": "Niigata City Manga House",
+        "name_ja": "新潟市マンガの家",
+        "category": "Anime",
+        "city": "Niigata",
+        "cost": "Free",
+        "access": "Furumachi-dori 6; bus from Niigata Stn to Furumachi, short walk",
+        "booking": "Not required — drawing lessons are walk-in",
+        "stars": 0,
+        "dates": "",
+        "notes": "Free sister venue to the Manga Animation Museum. Free beginner manga-drawing lessons daily, no booking. 11:00–19:00, closed Wednesdays. One street from the Dokaben statues; folds into the Furumachi evening.",
+        "url": "https://house.nmam.jp/",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.0438477,
+          37.9197232
+        ]
+      },
+      "properties": {
+        "id": "niigata-dokaben-statues",
+        "name": "Shinji Mizushima Manga Street (Dokaben statues)",
+        "name_ja": "水島新司まんがストリート (ドカベン像)",
+        "category": "Anime",
+        "city": "Niigata",
+        "cost": "Free",
+        "access": "Furumachi, a minute from the Manga House",
+        "booking": "Not required",
+        "stars": 0,
+        "dates": "",
+        "notes": "Bronze statues of characters from Niigata-born Shinji Mizushima's baseball manga Dokaben, set up in 2002. Quick photo stop. Pinned to the Dokaben statue itself.",
+        "url": "https://artsandculture.google.com/story/gwVhyURsBuagJA",
+        "added": "2026-12-27"
       }
     },
     {
@@ -2056,6 +2281,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.0718488,
+          37.9159729
+        ]
+      },
+      "properties": {
+        "id": "niigata-imayotsukasa",
+        "name": "Imayotsukasa Sake Brewery",
+        "name_ja": "今代司酒造",
+        "category": "Food & drink",
+        "city": "Niigata",
+        "cost": "English tour ¥550, Japanese tour ¥200 (official site); tasting included",
+        "access": "~15 min walk from Niigata Stn Bandai Exit, or 7 min bus to Nuttari Hakusan + 3 min walk",
+        "booking": "Reservation required. English tours Mon–Fri 14:00 only",
+        "stars": 1,
+        "dates": "",
+        "notes": "Brewery walkable from the station: ~30-min tour, then a tasting of 10+ sakes plus non-alcoholic amazake for anyone not drinking. The English-tour slot means Mon 1 Feb or Tue 2 Feb (30–31 Jan is a weekend).",
+        "url": "https://imayotsukasa.co.jp/en/brewery-en/",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.018311,
           37.888382
         ]
@@ -2074,6 +2324,56 @@
         "notes": "Only R1 in the prefecture — Spo-Cha, bowling, karaoke, ~330 machines. Check Sun/Mon closing times. Fits Jan 31 / Feb 1.",
         "url": "https://www.round1.co.jp/shop/tenpo/niigata-niigata.html",
         "added": "2026-08-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.0600135,
+          37.9262099
+        ]
+      },
+      "properties": {
+        "id": "niigata-befco-observatory",
+        "name": "Befco Bakauke Observation Room (Toki Messe)",
+        "name_ja": "Befcoばかうけ展望室 (朱鷺メッセ31階)",
+        "category": "Unique / rare",
+        "city": "Niigata",
+        "cost": "Free",
+        "access": "~20 min walk from Niigata Stn Bandai Exit; buses from the station stop at Toki Messe",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "",
+        "notes": "31st floor, 125 m — the tallest building on the Sea of Japan coast. Open 8:00–22:00 (last entry 21:30), so it works as a free after-dark city view. Pin is the Toki Messe building.",
+        "url": "https://www.gltjp.com/en/directory/item/14217/",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.1520675,
+          37.8295379
+        ]
+      },
+      "properties": {
+        "id": "niigata-northern-culture-museum",
+        "name": "Northern Culture Museum",
+        "name_ja": "北方文化博物館",
+        "category": "Unique / rare",
+        "city": "Niigata",
+        "cost": "TBC — check official site",
+        "access": "~20 min taxi from Niigata Stn or 10 min from Niitsu Stn (Kōnan-ku); on the way from Niigata toward Aga",
+        "booking": "Not required",
+        "stars": 1,
+        "dates": "",
+        "notes": "Former mansion of one of Niigata's great landowning families: a 65-room house with ~6,000 antiques and a big garden that winter visitors describe as quiet and striking under snow. Some rooms are heated.",
+        "url": "https://www.japan.travel/en/spot/257/",
+        "added": "2026-12-27"
       }
     },
     {
@@ -2681,6 +2981,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.3099404,
+          37.8776706
+        ]
+      },
+      "properties": {
+        "id": "shibata-tsukioka-bijin-no-izumi",
+        "name": "Tsukioka Onsen 'Bijin no Izumi' public bath",
+        "name_ja": "月岡温泉 共同浴場「美人の泉」",
+        "category": "Onsen & sentō",
+        "city": "Shibata",
+        "cost": "¥600 adult",
+        "access": "Tsukioka Onsen town; 5 min bus from JR Tsukioka Stn, ~30 min from Yasuda IC",
+        "booking": "Not required — walk in. Check tattoo policy",
+        "stars": 0,
+        "dates": "",
+        "notes": "Emerald-green sulphur water, a genuinely unusual colour. 10:00–21:30 (last entry 20:30); closed Tuesdays and the 3rd Wednesday, so NOT Tue 2 Feb. Free spring-fed foot bath and sake-tasting shops in the onsen town.",
+        "url": "https://niigata-kankou.or.jp/spot/detail_11321.html",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.8606616,
           37.3336291
         ]
@@ -3274,6 +3599,56 @@
         "notes": "58 open-air sculptures ringing the shore; snowy lakefront dusk/after-fireworks stroll. Pin is 「湖渡る風」 on the onsen lakefront — the path continues around the whole lake.",
         "url": "",
         "added": "2026-08-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.877777,
+          37.683445
+        ]
+      },
+      "properties": {
+        "id": "tsubame-tojiro-open-factory",
+        "name": "Tojiro Open Factory & Knife Gallery",
+        "name_ja": "藤次郎 オープンファクトリー / ナイフギャラリー",
+        "category": "Unique / rare",
+        "city": "Tsubame",
+        "cost": "Free to visit; knives for sale",
+        "access": "~10 min walk from JR Yoshida Stn; ~20 min drive from Tsubame-Sanjō Shinkansen Stn",
+        "booking": "Self-guided: walk in. Guided tour: book by the day before (groups of 8+ go via Tsubame tourism assoc.)",
+        "stars": 0,
+        "dates": "",
+        "notes": "Watch knives being forged with no glass between you and the craftsmen. Tsubame-Sanjō is Japan's blade and metalwork capital; the gallery sells Tojiro knives. ~10:00–17:00, closed public holidays. Southwest of Niigata, off the Aga route; easiest if we arrive via the Tsubame-Sanjō Shinkansen stop.",
+        "url": "https://niigata-kankou.or.jp/spot/detail_41481.html",
+        "added": "2026-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.6874805,
+          36.9620957
+        ]
+      },
+      "properties": {
+        "id": "tsunan-sky-lanterns",
+        "name": "Tsunan sky lanterns + winter fireworks",
+        "name_ja": "津南ランタンと夜空を彩る光の共演 (ニュー・グリーンピア津南)",
+        "category": "Festivals & events",
+        "city": "Tsunan",
+        "cost": "¥3,000 per lantern (2026–27 listing; last season ¥2,000)",
+        "access": "At the New Greenpia Tsunan resort, far south of the prefecture near the Nagano border",
+        "booking": "Book at the hotel front desk by 16:00 on the day; weather-dependent",
+        "stars": 0,
+        "dates": "Sat 30 Jan 2027 is a fireworks night — only if the unbooked first night is spent down south",
+        "notes": "Write a wish on a paper lantern and release it over the snowfields; daily 19 Dec – 31 Mar, launch 17:15 until 31 Jan. Fireworks on selected nights, including 30 Jan. Hours from Niigata City, so only an arrival-route option. Pinned to the resort hotel building.",
+        "url": "https://niigata-kankou.or.jp/event/detail_43561.html",
+        "added": "2026-12-27"
       }
     },
     {
