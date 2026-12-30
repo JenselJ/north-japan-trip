@@ -142,13 +142,28 @@ come with a link** — in `locations.geojson`, in the `guides/` lists, and in ch
 
 - New features must have a non-empty `url`. Older features added before 2026-12-27 may
   still have `""`; fill them in when you touch them.
-- Prefer, in order: the venue's official site → the prefecture/city tourism site
-  (e.g. `niigata-kankou.or.jp`, `nvcb.or.jp`, `enjoyniigata.com`) → a reputable guide
-  (`japan.travel`, `tohokukanko.jp`, `gltjp.com`). Avoid Tabelog keyword searches and
-  booking/affiliate pages.
+- **No Tabelog links, anywhere** (stated by the organiser, 30 Dec 2026) — not in `url`,
+  not in guides, not in chat. Tabelog scores and 百名店 awards are still fine to *cite as
+  evidence in text*; just don't link to Tabelog.
+- **Guides and chat: link the exact place on Google Maps.** Every place named in a
+  `guides/*.md` table or a chat answer gets a Google Maps link to *that* venue, built the
+  same way as the popup link (`gmapsUrl` in `index.html`): the Japanese name plus the
+  verified coordinates, so it can't open another branch —
+  `https://www.google.com/maps/search/<name_ja URL-encoded>/@<lat>,<lon>,17z`.
+  A `https://maps.app.goo.gl/…` share link or a `query_place_id` link is also fine if
+  you have one for the exact place. Add the official site as a second link if useful.
+- **`locations.geojson` `url`**, in order: the venue's official site → a Google Maps
+  exact-place link (format above) → the prefecture/city tourism site (e.g.
+  `niigata-kankou.or.jp`, `nvcb.or.jp`, `enjoyniigata.com`) → a reputable guide
+  (`japan.travel`, `tohokukanko.jp`, `gltjp.com`). Never Tabelog or booking/affiliate
+  pages.
+- **Prefer places with a proper Google Maps listing** (a real place card at the right
+  spot). A venue Google can't find is harder for the group to navigate to and harder to
+  verify, so rank it below an equally good one that has a listing.
 - The link must be for **that** branch — same chain trap as coordinates.
 - Check it loads (HTTP 200) and is about the right place before saving.
-- The popup's Google Maps link is generated automatically; it does not count as the `url`.
+- Existing Tabelog links in the repo predate this rule; replace them with Google Maps
+  exact-place links (or the official site) when you touch those entries.
 
 ## Categories — fixed list
 
