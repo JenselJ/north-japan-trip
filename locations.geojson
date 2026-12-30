@@ -246,33 +246,8 @@
         "booking": "Walk-in",
         "stars": 0,
         "dates": "",
-        "notes": "Aomori-city anime/manga/goods flagship, in the 古川 block with the nokke-don + miso-curry-milk cluster. Hours [weekday]12:00–18:00 / [Sat/Sun/hol]11:00–18:00. Flying Witch is set in Hirosaki (seichō tie-in). [AOMORI]",
-        "url": "",
-        "added": "2026-08-20"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          140.7409729,
-          40.8297262
-        ]
-      },
-      "properties": {
-        "id": "aomori-bay-illumination",
-        "name": "Aomori Bay illumination (Aspam / A-Factory front)",
-        "name_ja": "青森ベイエリア イルミネーション（アスパム前）",
-        "category": "Festivals & events",
-        "city": "Aomori",
-        "cost": "Free",
-        "access": "Aomori Bay waterfront, Aspam 安方1-1-40, 1 min from Aomori Stn",
-        "booking": "Walk-in",
-        "stars": 0,
-        "dates": "",
-        "notes": "Evening bay-side lights around the Aspam triangle tower + A-Factory / bay bridge — easy after-dinner stroll. Area pin anchored on Aspam. [AOMORI]",
-        "url": "",
+        "notes": "Aomori-city anime/manga/goods store, in the 古川 block with Ōnishi + the nokke-don market. Official hours 11:00–19:00 daily. 1.8 km from the house.",
+        "url": "https://www.animate.co.jp/shop/aomori/",
         "added": "2026-08-20"
       }
     },
@@ -292,12 +267,12 @@
         "category": "Food & drink",
         "city": "Aomori",
         "cost": "~¥1,500–2,000 (12-ticket sheet ¥2,200; single ¥190)",
-        "access": "Central Aomori, 5–6 min walk from Aomori Stn (古川1-11-16)",
-        "booking": "Walk-in — great for 7, everyone builds their own",
+        "access": "青森魚菜センター, 古川1-11-16; 5–6 min walk from Aomori Stn. 1.5 km from the house",
+        "booking": "Walk-in — everyone builds their own",
         "stars": 1,
-        "dates": "Nokke-don 7:00–16:00; market closed Tuesdays (Feb 6 Sat open)",
-        "notes": "Build-your-own kaisendon — buy meal tickets, swap for rice, top it stall by stall. Lunch-oriented; arrive early or use as a Feb 6 breakfast. [AOMORI] arrival stop.",
-        "url": "",
+        "dates": "Sun 7 Feb breakfast (or Sat 6 Feb)",
+        "notes": "The original build-your-own kaisendon: buy a ticket sheet, swap for rice, top it stall by stall (~30 stalls). 7:00–16:00, closed Tuesdays. Prices since May 2025: 12-ticket sheet ¥2,200, single ticket ¥190. Raw-fish-heavy, so pair with the cooked-food days.",
+        "url": "https://nokkedon.jp/",
         "added": "2026-08-20"
       }
     },
@@ -321,8 +296,8 @@
         "booking": "Walk-in",
         "stars": 0,
         "dates": "",
-        "notes": "Glass-walled waterfront cidery — tasting machines for Aomori hard cider + food hall & apple sweets. Clusters with Nebuta WA·RASSE + Hakkōda-maru. [AOMORI]",
-        "url": "",
+        "notes": "Glass-walled waterfront cidery and food hall by the station: cider tasting machines, apple sweets. Shops 10:00–19:00, restaurants 11:00–18:00. Clusters with Wa Rasse + Hakkōda-maru. Tourist pick, no ranking evidence. 2.1 km from the house.",
+        "url": "https://afactory-abc.com/",
         "added": "2026-08-20"
       }
     },
@@ -342,12 +317,12 @@
         "category": "Food & drink",
         "city": "Aomori",
         "cost": "~¥1,000",
-        "access": "Central Aomori (古川), walk from Aomori Stn",
-        "booking": "Walk-in; small — may split",
+        "access": "古川1-15-6 大西クリエイトビル1F, walk from Aomori Stn. 1.5 km from the house",
+        "booking": "Walk-in; 32 seats; cash only",
         "stars": 1,
-        "dates": "",
-        "notes": "Aomori's cult bowl — miso + curry powder + milk + butter, invented at \"Aji no Sapporo\" (est. 1968). Ōnishi is the best-known flagship; ~5 shops citywide serve it. Pin is Ōnishi, not the 新町 分店. [AOMORI]",
-        "url": "",
+        "dates": "Sat 6 Feb lunch (Aomori-day option)",
+        "notes": "Aomori's cult miso-curry-milk ramen. Evidence: Tabelog 3.61 (1,469 reviews); opened 1991 by an ex-cook of the original Aji no Sapporo, the best-known shop for the dish. Hours disagree between sources (Tabelog 10:00–15:00, closed Wed & Sun; others 11:00–18:00) — all agree Saturday is open, so go for Sat lunch, not Sunday. Tabelog: https://tabelog.com/en/aomori/A0201/A020101/2000616/",
+        "url": "https://www.gltjp.com/en/directory/item/17337/",
         "added": "2026-08-20"
       }
     },
@@ -367,13 +342,263 @@
         "category": "Food & drink",
         "city": "Aomori",
         "cost": "~¥900",
-        "access": "Aomori city — pin is the 青森駅前店 branch, ~200 m / 3 min from Aomori Stn",
+        "access": "Lavina station building P1F, 柳川1-2-3, by Aomori Stn. 2.1 km from the house",
+        "booking": "Walk-in; 11 counter seats, cash only",
+        "stars": 0,
+        "dates": "",
+        "notes": "Aomori niboshi ramen chain; this is the station branch. 7:00–21:00, closed Wednesdays. Handy fallback near the station, but Hirakoya (百名店) is the better-evidenced niboshi bowl.",
+        "url": "https://naga-chu.com/ekimae/",
+        "added": "2026-08-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.759827,
+          40.823528
+        ]
+      },
+      "properties": {
+        "id": "aomori-sumibi-yakiniku-daijun",
+        "name": "Sumibi Yakiniku Daijun (charcoal yakiniku)",
+        "name_ja": "炭火焼肉 だいじゅん",
+        "category": "Food & drink",
+        "city": "Aomori",
+        "cost": "~¥6,000–8,000 pp (Tabelog budget); reviews say more if you go big",
+        "access": "堤町2-22-32; 1.0 km from the house (~13 min walk)",
+        "booking": "Phone to book — reviews say essential. Cancellation fee per person if numbers drop",
+        "stars": 1,
+        "dates": "Sat 6 Feb dinner",
+        "notes": "Best-rated restaurant we found that isn't seafood. Evidence: Tabelog 3.72, 百名店 Yakiniku/Grill EAST 2024, 2025, 2026. Thick-cut tongue, skirt, offal over charcoal. 17:00–23:00, closed Mon (and 3rd Mon–Tue). No set course listed — ask for おまかせ when booking. 30 seats incl. tatami, fits 6.",
+        "url": "https://tabelog.com/en/aomori/A0201/A020101/2007966/",
+        "added": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.667511,
+          40.832222
+        ]
+      },
+      "properties": {
+        "id": "aomori-hirakoya",
+        "name": "Chūka Soba Hirakoya (niboshi ramen)",
+        "name_ja": "中華そば ひらこ屋",
+        "category": "Food & drink",
+        "city": "Aomori",
+        "cost": "~¥1,000",
+        "access": "新城山田588-16, west Aomori; 7.2 km from the house (~15 min by van), on the way to Goshogawara/Hirosaki",
+        "booking": "Walk-in; 25 seats, parking",
+        "stars": 1,
+        "dates": "Sat 6 Feb breakfast (opens 8:00)",
+        "notes": "The niboshi ramen pick. Evidence: Tabelog 3.70 (990 reviews); Ramen EAST 百名店 2024 and 2026 — the only Aomori-City ramen shop on the 2026 list. 8:00–15:30, closed Tuesdays. Sister shop Kiboshi is closer to the house.",
+        "url": "https://tabelog.com/en/aomori/A0201/A020101/2000625/",
+        "added": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.741425,
+          40.805508
+        ]
+      },
+      "properties": {
+        "id": "aomori-hirakoya-kiboshi",
+        "name": "Hirakoya Kiboshi (niboshi ramen, open late)",
+        "name_ja": "中華そば ひらこ屋 きぼし",
+        "category": "Food & drink",
+        "city": "Aomori",
+        "cost": "~¥1,000",
+        "access": "青葉1-5-35; 1.5 km from the house, 20 parking spaces",
+        "booking": "Walk-in; 31 seats incl. tatami tables",
+        "stars": 0,
+        "dates": "Fri 5 Feb late dinner fallback",
+        "notes": "Hirakoya's sister shop. Tabelog 3.60 (475 reviews); also does a miso-curry-milk bowl. 10:30–21:00, closed Tuesdays — the late, close-by option on arrival night.",
+        "url": "https://tabelog.com/en/aomori/A0201/A020101/2010447/",
+        "added": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.735916,
+          40.82793
+        ]
+      },
+      "properties": {
+        "id": "aomori-osanai-shokudo",
+        "name": "Oshokuji-dokoro Osanai (scallop sets)",
+        "name_ja": "お食事処おさない",
+        "category": "Food & drink",
+        "city": "Aomori",
+        "cost": "~¥2,000–3,000",
+        "access": "新町1-1-17, by Aomori Stn; 1.7 km from the house. No parking",
+        "booking": "Walk-in; 44 table seats",
+        "stars": 1,
+        "dates": "Sat 6 Feb or Sun 7 Feb (opens 10:30)",
+        "notes": "70-year-old shokudō for live Mutsu Bay scallops: grilled-scallop set, butter-grilled, and the miso shell-grill (kaiyaki miso) — mostly cooked, not raw. Evidence: Tabelog 3.51 (1,661 reviews); 食堂 百名店 2024, 定食 百名店 2021. Wed–Sun 10:30–14:00 & 16:30–20:00, closed Mon–Tue.",
+        "url": "https://www.walkerplus.com/article/207257/",
+        "added": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.737946,
+          40.825516
+        ]
+      },
+      "properties": {
+        "id": "aomori-rokubee",
+        "name": "Rokubee (Tsugaru izakaya)",
+        "name_ja": "六兵衛",
+        "category": "Food & drink",
+        "city": "Aomori",
+        "cost": "~¥2,000–3,000",
+        "access": "古川1-17-2 (basement); 1.4 km from the house",
+        "booking": "Book ahead for 6; 20 seats",
+        "stars": 0,
+        "dates": "Fri 5 Feb dinner alternative",
+        "notes": "Budget local izakaya: miso kaiyaki, squid-leg fritters (igamenchi), ginger-miso oden, local fish. Tabelog 3.57. Tue–Sat 17:00–22:00.",
+        "url": "https://tabelog.com/en/aomori/A0201/A020101/2000495/",
+        "added": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.738663,
+          40.826603
+        ]
+      },
+      "properties": {
+        "id": "aomori-strauss",
+        "name": "Wiener Konditorei Strauss",
+        "name_ja": "ウィーン菓子 シュトラウス",
+        "category": "Food & drink",
+        "city": "Aomori",
+        "cost": "~¥1,000–2,000",
+        "access": "新町1-13-21; 1.5 km from the house",
+        "booking": "Walk-in; small café",
+        "stars": 0,
+        "dates": "Sat 6 Feb afternoon (Aomori-day option)",
+        "notes": "Viennese cakes (Sachertorte) from the café of 甘精堂, a confectioner founded in 1893. Evidence: Tabelog 3.68; Sweets EAST 百名店 six times, most recently 2026. 10:30–17:00, closed Mondays.",
+        "url": "https://tabelog.com/en/aomori/A0201/A020101/2000092/",
+        "added": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.75351,
+          40.826698
+        ]
+      },
+      "properties": {
+        "id": "aomori-nebuta-no-kuni-takaku",
+        "name": "Nebuta no Kuni Takaku (Tsugaru shamisen dinner)",
+        "name_ja": "ねぶたの國 たか久",
+        "category": "Food & drink",
+        "city": "Aomori",
+        "cost": "~¥4,000–5,000 pp with food (TBC)",
+        "access": "本町5-6-11; 1.1 km from the house (~15 min walk)",
+        "booking": "Reservation required (same-day OK); sit down 18:00–19:00 for the show",
+        "stars": 1,
+        "dates": "Fri 5 Feb dinner",
+        "notes": "Live Tsugaru shamisen and Nebuta festival music every night, 19:00 for ~40 min, with an Aomori menu (ginger-miso oden, kaiyaki, local fish). An activity as much as a meal. Tabelog 3.46 — the food is solid, not the draw. Private rooms; Mon–Sat 17:00–22:00 (closed Sun per listings).",
+        "url": "https://tabelog.com/en/aomori/A0201/A020101/2000321/",
+        "added": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.7418707,
+          40.7974468
+        ]
+      },
+      "properties": {
+        "id": "aomori-gokurakuyu",
+        "name": "Gokuraku-yu Aomori (super-sentō)",
+        "name_ja": "極楽湯 青森店",
+        "category": "Onsen & sentō",
+        "city": "Aomori",
+        "cost": "¥530 adult (same at weekends)",
+        "access": "On the ring road (東大野2-4-21); 2.3 km from the house (~8 min drive), parking",
+        "booking": "Walk-in",
+        "stars": 1,
+        "dates": "Fri 5 Feb late, or Sun 7 Feb 6:00 before checkout",
+        "notes": "The nearest thing to a spa complex in Aomori: chain super-sentō on natural hot-spring water, carbonated bath, open-air baths, tower sauna. Easy for first-timers. 6:00–01:00 (last entry 00:20). Tattoos not allowed (chain policy). The site posted a notice that the men's sauna is suspended — check before going. 0.7 km from Round1.",
+        "url": "https://www.gokurakuyu.ne.jp/tempo/aomori/",
+        "added": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.8614511,
+          40.8918478
+        ]
+      },
+      "properties": {
+        "id": "aomori-yusa-asamushi",
+        "name": "Yu-sa Asamushi bay-view bath",
+        "name_ja": "道の駅 ゆ〜さ浅虫",
+        "category": "Onsen & sentō",
+        "city": "Aomori",
+        "cost": "¥360 (towels extra)",
+        "access": "Roadside station in Asamushi Onsen; ~25 min drive E of the house, next to the aquarium",
         "booking": "Walk-in",
         "stars": 0,
         "dates": "",
-        "notes": "Aomori's everyday signature — heavy sardine-broth (niboshi) shoyu. Counterpoint to the miso-curry-milk novelty. Four branches in the city; this pin is 青森駅前店 (the central one). Others: 西バイパス本店, 中央店, 東バイパス店. [AOMORI]",
-        "url": "",
-        "added": "2026-08-20"
+        "notes": "5th-floor public bath looking over Mutsu Bay. 7:00–21:00 (last entry 20:30), daily. Indoor baths only and simple, not a spa complex, but cheap and scenic. Tattoo policy not published.",
+        "url": "https://www.tohokukanko.jp/attractions/detail_1003128.html",
+        "added": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.7484444,
+          40.7987888
+        ]
+      },
+      "properties": {
+        "id": "aomori-round1",
+        "name": "Round1 Aomori",
+        "name_ja": "ラウンドワン青森店",
+        "category": "Round1",
+        "city": "Aomori",
+        "cost": "Pay per game (prices TBC)",
+        "access": "浜田3-1-1 (Dream Town ALi); 2.0 km from the house (~7 min drive), free parking",
+        "booking": "Walk-in",
+        "stars": 1,
+        "dates": "Fri 5 Feb or Sat 6 Feb night",
+        "notes": "Bowling, arcade, billiards, darts, table tennis. No Spo-Cha here —the next Spo-Cha is Round1 Hakodate on 7–8 Feb. Listed as open through the night Fri and 24h Sat (third-party listing; Round1's own page doesn't show hours).",
+        "url": "https://www.round1.co.jp/shop/tenpo/aomori-aomori.html",
+        "added": "2026-12-30"
       }
     },
     {
@@ -391,13 +616,13 @@
         "name_ja": "浅虫水族館",
         "category": "Unique / rare",
         "city": "Aomori",
-        "cost": "~¥1,050 (buy online)",
-        "access": "青森市浅虫字馬場山1-25, on the bay ~20 min E of Aomori",
+        "cost": "¥1,200 adult",
+        "access": "青森市浅虫字馬場山1-25, on the bay; ~25 min drive E of the house",
         "booking": "Walk-in",
         "stars": 0,
         "dates": "",
-        "notes": "Coastal aquarium with dolphin shows — natural last stop before Aomori; clusters with the Asamushi ryokan option (Nanbuya Kaisenkaku). [AOMORI].",
-        "url": "",
+        "notes": "Coastal aquarium with an indoor dolphin show (~15–20 min). 9:00–17:00, last entry 16:30. Winter show times are only on the aquarium's event calendar — check nearer the date. Pairs with the Yu-sa Asamushi bath next door.",
+        "url": "https://asamushi-aqua.com/userguide/fee",
         "added": "2026-08-20"
       }
     },
@@ -416,13 +641,13 @@
         "name_ja": "ねぶたの家 ワ・ラッセ",
         "category": "Unique / rare",
         "city": "Aomori",
-        "cost": "~¥620 (confirm)",
-        "access": "青森市安方1-1-1, 1 min from JR Aomori Stn",
+        "cost": "¥620 adult",
+        "access": "安方1-1-1, 1 min from JR Aomori Stn. 2.1 km from the house",
         "booking": "Walk-in",
         "stars": 1,
-        "dates": "",
-        "notes": "Giant illuminated Nebuta festival floats indoors year-round + taiko/haneto demos. Open into the evening — best Aomori-city arrival-night hit. [AOMORI].",
-        "url": "",
+        "dates": "Sat 6 Feb (Aomori-day option) or Sun 7 Feb morning",
+        "notes": "Giant illuminated Nebuta floats indoors, plus a hands-on session: join in haneto dancing with live festival music and taiko, daily 11:10 / 13:10 / 15:10 / 17:10 (20 min each, included). 9:00–18:00 Sep–Apr. Outside, the 'Aomori Lantern & Paper Pageant' lights the west plaza and station bus pool 16:00–21:00 (Dec–mid Mar, free).",
+        "url": "https://www.nebuta.jp/warasse/foreign/english.html",
         "added": "2026-08-20"
       }
     },
@@ -441,13 +666,13 @@
         "name_ja": "八甲田ロープウェー（樹氷）",
         "category": "Unique / rare",
         "city": "Aomori",
-        "cost": "Ropeway round-trip ~¥2,000 (confirm); guided snowshoe tours extra",
+        "cost": "¥2,500 return (adult, since Aug 2026)",
         "access": "山麓駅, 荒川寒水沢1-12; ~1 hr S of central Aomori by van",
-        "booking": "Walk-in for the ropeway; reserve snowshoe tours",
-        "stars": 1,
-        "dates": "Peak white juhyō Feb–Mar",
-        "notes": "Aomori-todomatsu firs frozen into \"snow monsters\"; 15-min cable car to 1,324 m. Sightseeing, NOT skiing. Jan–Feb crowds — waits up to ~150 min; runs every 20 min; suspends in bad weather (verify morning-of). Clusters with Sukayu on Rte 103. Pin = 山麓 (base) station; the 山頂公園 summit station is 2.4 km SE. [AOMORI]",
-        "url": "",
+        "booking": "Walk-in",
+        "stars": 0,
+        "dates": "",
+        "notes": "Snow monsters (frozen firs) seen from the gondola: viewing only, not skiing. Winter 9:00, last up 15:40, every 15–20 min. Stops in winds ≥25 m/s, which is common (it was shut all day on 30 Dec 2026) and Jan–Feb queues can be long. ~1 hr each way. Sightseeing rather than an activity, so low priority. Pin = base station.",
+        "url": "https://hakkoda-ropeway.jp/fare_time/",
         "added": "2026-08-20"
       }
     },
@@ -466,14 +691,64 @@
         "name_ja": "青森県立美術館",
         "category": "Unique / rare",
         "city": "Aomori",
-        "cost": "~¥510 permanent (confirm; specials extra)",
+        "cost": "¥700 adult (collection exhibition)",
         "access": "安田字近野185, next to Sannai-Maruyama; ~15 min by van",
         "booking": "Walk-in; buy online for specials",
         "stars": 0,
-        "dates": "Confirm winter Monday closures",
-        "notes": "Home of Nara Yoshitomo's work + the giant outdoor \"Aomori-ken\" dog. Clusters with the Sannai-Maruyama Jōmon site. [AOMORI]",
-        "url": "",
+        "dates": "",
+        "notes": "Nara Yoshitomo's work; 9:30–17:00 (last entry 16:30). The outdoor 'Aomori-ken' dog passage is closed in winter. On during our visit: collection show 'Lake Towada' and a Shiga Lieko exhibition. Long renovation closure starts Sep 2027 (after us). Sightseeing, so only if there's spare time.",
+        "url": "https://www.aomori-museum.jp/visit/?target=opening",
         "added": "2026-08-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.7363852,
+          40.83159
+        ]
+      },
+      "properties": {
+        "id": "aomori-hakkoda-maru",
+        "name": "Hakkōda-maru memorial ferry",
+        "name_ja": "青函連絡船メモリアルシップ 八甲田丸",
+        "category": "Unique / rare",
+        "city": "Aomori",
+        "cost": "¥510 adult",
+        "access": "柳川1-112-15, 5 min walk from Aomori Stn; 2.2 km from the house",
+        "booking": "Walk-in",
+        "stars": 0,
+        "dates": "Sat 6 Feb (Aomori-day option)",
+        "notes": "Walk through a retired Seikan train ferry: bridge, engine room, train deck with real rolling stock. Winter 9:00–17:00, closed Mondays Nov–Mar. Funnel deck closed in winter. Next to Wa Rasse.",
+        "url": "https://www.tohokukanko.jp/attractions/detail_1465.html",
+        "added": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.448583,
+          40.809895
+        ]
+      },
+      "properties": {
+        "id": "goshogawara-stove-train",
+        "name": "Tsugaru Railway Stove Train",
+        "name_ja": "津軽鉄道 ストーブ列車",
+        "category": "Unique / rare",
+        "city": "Goshogawara",
+        "cost": "Fare ¥1,870 one way to Tsugaru-Nakasato + ¥1,000 stove ticket; cash only",
+        "access": "Departs Tsugaru-Goshogawara Stn (next to JR Goshogawara); ~50 min drive W of the house",
+        "booking": "No reservations — first come first served; arrive early",
+        "stars": 1,
+        "dates": "Sat 6 Feb, 9:35 departure",
+        "notes": "Old carriages heated by pot-bellied coal stoves; staff grill dried squid on the stove and you eat it on board. Runs daily 1 Dec 2026 – 31 Mar 2027. Out of Goshogawara 9:35 / 12:00 / 14:40 (~44 min); back from Tsugaru-Nakasato 10:46 / 13:37 / 15:54. Weather can cancel it. Pin = Tsugaru-Goshogawara station.",
+        "url": "https://tsutetsu.com/lp",
+        "added": "2026-12-30"
       }
     },
     {
@@ -1231,24 +1506,49 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          140.4636605,
-          40.6079291
+          140.460367,
+          40.6040352
         ]
       },
       "properties": {
-        "id": "hirosaki-castle-snow-lantern",
-        "name": "Hirosaki Castle Snow Lantern Festival",
-        "name_ja": "弘前城雪燈籠まつり",
-        "category": "Festivals & events",
+        "id": "hirosaki-fujita-garden",
+        "name": "Fujita Memorial Garden tea room (Flying Witch café)",
+        "name_ja": "藤田記念庭園 大正浪漫喫茶室",
+        "category": "Anime",
         "city": "Hirosaki",
-        "cost": "Free",
-        "access": "Hirosaki Park (下白銀町1); ~45–50 min W of Aomori by van, or bus ~15 min from Hirosaki Stn",
+        "cost": "Café ~¥1,000; garden fee extra",
+        "access": "Next to Hirosaki Park (Ōtemon side)",
         "booking": "Walk-in",
         "stars": 1,
-        "dates": "Early–mid Feb; 2025 & 2026 both Feb 6–11; 2027 not posted — confirm. Feb 6 Sat likely opening",
-        "notes": "One of the Michinoku Five Great Snow Festivals — ~150 snow lanterns + ~300 candle-lit mini-kamakura ringing the pond below the keep, lit at dusk; big snow sculpture + slides. Flying Witch seichō town. Pin = the castle keep inside Hirosaki Park; the festival spreads across the park.",
-        "url": "",
-        "added": "2026-08-20"
+        "dates": "Sat 6 Feb afternoon",
+        "notes": "Flying Witch is set in Hirosaki; this Taishō-era Western house is the model for Café Conclusione, and it serves apple pie as in the show. Combine with Hirosaki Park scenes (castle keep temporarily moved for repairs) and the dusk light-up. No official 2027 collab confirmed.",
+        "url": "https://www.tohokukanko.jp/features/detail_87.html",
+        "added": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.4821187,
+          40.5973602
+        ]
+      },
+      "properties": {
+        "id": "hirosaki-animate",
+        "name": "animate Hirosaki",
+        "name_ja": "アニメイト弘前",
+        "category": "Anime",
+        "city": "Hirosaki",
+        "cost": "Free",
+        "access": "Hiroro building 4F, 駅前町9-20, by JR Hirosaki Stn",
+        "booking": "Walk-in",
+        "stars": 0,
+        "dates": "",
+        "notes": "Second animate, by Hirosaki Station, if passing.",
+        "url": "https://www.animate.co.jp/shop/hirosaki/",
+        "added": "2026-12-30"
       }
     },
     {
@@ -1270,10 +1570,85 @@
         "access": "Hirosaki Park / Otemon (追手門) area",
         "booking": "Walk-in",
         "stars": 0,
-        "dates": "~Dec – late Feb; reliably on regardless of Snow Lantern dates",
-        "notes": "Winter light-up of Hirosaki Park's Western-style heritage buildings + street trees. Runs alongside the Snow Lantern Festival window. Pin = Otemon, the park's south main gate, 457 m S of the castle keep.",
-        "url": "",
+        "dates": "Sat 6 Feb at dusk (on 1 Dec 2026 – 28 Feb 2027)",
+        "notes": "Free winter light-up of Hirosaki Park's Western-style buildings and street trees, plus the 'winter cherry blossom' light-up on the outer moat by Ōtemon (sunset–21:30). Most venues lit sunset–22:00. Pin = Ōtemon. The Snow Lantern Festival is 10–14 Feb 2027 — after we leave.",
+        "url": "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_winter_electricalfantasy",
         "added": "2026-08-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.46994,
+          40.602596
+        ]
+      },
+      "properties": {
+        "id": "hirosaki-restaurant-yamazaki",
+        "name": "Restaurant Yamazaki (apple French course)",
+        "name_ja": "レストラン山崎",
+        "category": "Food & drink",
+        "city": "Hirosaki",
+        "cost": "Lunch course ¥3,780 pp; dinner courses ¥5,500 / ¥7,560",
+        "access": "親方町41, central Hirosaki; 5 min walk from the park. ~45–50 min drive from the house",
+        "booking": "Reserve a table for 6 (Tabelog / phone)",
+        "stars": 1,
+        "dates": "Sat 6 Feb lunch (11:30–15:00)",
+        "notes": "Our omakase: a fixed chef's course, not raw fish, built on Tsugaru produce — the signature is chilled apple soup; the ¥7,560 'Miracle Apple' course is the most popular. Evidence: Tabelog 3.67; French EAST 百名店 2021 and 2025; 30 years running. Closed Mon, no dinner Wed.",
+        "url": "https://tabelog.com/en/aomori/A0202/A020201/2000326/",
+        "added": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.495209,
+          40.619423
+        ]
+      },
+      "properties": {
+        "id": "hirosaki-takahashi-chuka-soba",
+        "name": "Takahashi Chūka Soba-ten (niboshi ramen)",
+        "name_ja": "たかはし中華そば店",
+        "category": "Food & drink",
+        "city": "Hirosaki",
+        "cost": "~¥1,000",
+        "access": "撫牛子1-3-6, north Hirosaki; ~40 min drive from the house, parking",
+        "booking": "Walk-in; 30 seats incl. raised tables for 6",
+        "stars": 0,
+        "dates": "Sat 6 Feb lunch alternative",
+        "notes": "Alternative to Yamazaki for a cheaper Hirosaki lunch. Evidence: Tabelog 3.68; Ramen EAST 百名店 2017, 2018, 2026. Open Sat–Tue 11:00–15:45, closed Wed–Fri.",
+        "url": "https://tabelog.com/en/aomori/A0202/A020201/2000196/",
+        "added": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.4698776,
+          40.6113338
+        ]
+      },
+      "properties": {
+        "id": "hirosaki-neputa-mura",
+        "name": "Tsugaru-han Neputa Mura",
+        "name_ja": "津軽藩ねぷた村",
+        "category": "Unique / rare",
+        "city": "Hirosaki",
+        "cost": "~¥600 adult (TBC); workshops extra",
+        "access": "亀甲町61, north side of Hirosaki Park",
+        "booking": "Walk-in",
+        "stars": 1,
+        "dates": "Sat 6 Feb afternoon",
+        "notes": "The hands-on stop in Hirosaki: unamplified Tsugaru shamisen shows several times a day (last ~16:00 in winter), a giant neputa float, and paint-your-own workshops (goldfish lanterns, kites). Winter 9:00–17:00, open year-round (hours from aggregator sites).",
+        "url": "https://www.tohokukanko.jp/attractions/detail_1008363.html",
+        "added": "2026-12-30"
       }
     },
     {
