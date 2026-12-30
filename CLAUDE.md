@@ -26,6 +26,16 @@ Stated by the group (27 Dec 2026). Apply it to every suggestion, sweep and guide
 - **A cheap omakase somewhere on the trip, preferably not raw-fish-centred.** Look for
   omakase/chef's-choice formats built on yakitori, tempura, kushiage/kushikatsu, wagyu/
   yakiniku, teppanyaki, oden, or kappō/kaiseki-lite. Note the price per head.
+- **"Best ever" watch-list — always be hunting for these, in every city we pass through**
+  (added 30 Dec 2026). Each must be **affordable**: state the price per head, and prefer
+  lunch sets or casual counters over special-occasion prices. Flag a standout candidate
+  whenever a sweep turns one up, even if it's not the area being researched.
+  - **Cheesecake** — the best cheesecake shop we can find (bakery, café or dessert specialist).
+  - **Pudding (purin)** — a famous purin shop or café.
+  - **Yakiniku** — genuinely top-tier but affordable (lunch sets, standing/solo-style
+    shops, local wagyu at non-luxury prices).
+  - **Eel (unagi)** — a standout unagi-ju/hitsumabushi shop; note lunch price.
+  - **Omakase that isn't raw-fish-focused** — see the cheap-omakase point above.
 - **Anime.** The group loves it, so anime spots are worth real time, not a quick stop.
 - **Activities over sightseeing.** Doing something beats looking at something.
 - **Round1 and anything sports/activity-based** (Spo-Cha, bowling, batting cages, arcades,
