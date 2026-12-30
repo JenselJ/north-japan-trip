@@ -180,6 +180,13 @@ function popupFor(p, coords) {
   // Only http(s) source links are rendered, so a bad value can't inject a
   // javascript: URL into the popup.
   var info = /^https?:\/\//i.test(p.url || "") ? p.url : "";
+  // A url that is itself a Google Maps listing (?cid=, /maps/place/, share link)
+  // is the exact place card, so it replaces the name-search link above and isn't
+  // shown twice. Other urls (Airbnb listings, event pages) stay as "More info".
+  if (/^https:\/\/(www\.google\.com\/maps|maps\.google\.com|maps\.app\.goo\.gl|goo\.gl\/maps)/i.test(info)) {
+    gm = info;
+    info = "";
+  }
   if (gm || info) {
     html += '<div class="pop-link">';
     if (info) html += '<a href="' + esc(info) +

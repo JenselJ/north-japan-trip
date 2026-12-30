@@ -102,7 +102,8 @@ the map). Its `dates` field says which nights, e.g. `Nights 4–5 · Tue 2 Feb �
   dates, prices and cancellation deadlines are fine to commit. **Confirmation codes, PINs
   and phone numbers never are.**
 - Private rentals (Airbnb) get no `name_ja`, so their Google Maps link is a plain pin at
-  the verified coordinates. Their `url` is the listing page, since there is no official site.
+  the verified coordinates. Their `url` is the listing page, since they have no Google
+  Maps listing. They're the main exception to the Maps-listing rule below.
 
 ## Basemap
 
@@ -132,7 +133,7 @@ fields rather than omitting the key.
 | `stars` | number | `0` or `1`. `1` = must-do; renders a ★ in the popup. |
 | `dates` | string | Which trip day(s) this is pencilled in for. `""` if unscheduled. |
 | `notes` | string | Anything else worth knowing. |
-| `url` | string | Source link for the place — see "Everything gets a link" below. Rendered as "More info" in the popup; must start `http://` or `https://`. |
+| `url` | string | Google Maps listing link for the place (`https://www.google.com/maps?cid=…`), as described in "Everything gets a link" below. A Google Maps `url` becomes the popup's "Open in Google Maps" link. Anything else (the fallbacks) renders as "More info" next to an auto-built Maps link. Must start `http://` or `https://`. |
 | `added` | string | ISO date `YYYY-MM-DD` the entry was added. |
 
 ## Everything gets a link
@@ -145,25 +146,36 @@ come with a link** — in `locations.geojson`, in the `guides/` lists, and in ch
 - **No Tabelog links, anywhere** (stated by the organiser, 30 Dec 2026) — not in `url`,
   not in guides, not in chat. Tabelog scores and 百名店 awards are still fine to *cite as
   evidence in text*; just don't link to Tabelog.
-- **Guides and chat: link the exact place on Google Maps.** Every place named in a
-  `guides/*.md` table or a chat answer gets a Google Maps link to *that* venue, built the
-  same way as the popup link (`gmapsUrl` in `index.html`): the Japanese name plus the
-  verified coordinates, so it can't open another branch —
-  `https://www.google.com/maps/search/<name_ja URL-encoded>/@<lat>,<lon>,17z`.
-  A `https://maps.app.goo.gl/…` share link or a `query_place_id` link is also fine if
-  you have one for the exact place. Add the official site as a second link if useful.
-- **`locations.geojson` `url`**, in order: the venue's official site → a Google Maps
-  exact-place link (format above) → the prefecture/city tourism site (e.g.
-  `niigata-kankou.or.jp`, `nvcb.or.jp`, `enjoyniigata.com`) → a reputable guide
-  (`japan.travel`, `tohokukanko.jp`, `gltjp.com`). Never Tabelog or booking/affiliate
-  pages.
-- **Prefer places with a proper Google Maps listing** (a real place card at the right
-  spot). A venue Google can't find is harder for the group to navigate to and harder to
-  verify, so rank it below an equally good one that has a listing.
-- The link must be for **that** branch — same chain trap as coordinates.
-- Check it loads (HTTP 200) and is about the right place before saving.
-- Existing Tabelog links in the repo predate this rule; replace them with Google Maps
-  exact-place links (or the official site) when you touch those entries.
+- **Every link is a Google Maps link to the place's listing, wherever one exists.**
+  That means the place card (name, rating, hours, reviews), **not a dropped pin or a search
+  that might fall back to one** (stated by the organiser, 30 Dec 2026, "for everything
+  in this project going forward"). This covers `locations.geojson` `url`, every place in
+  `guides/*.md`, and every place named in a chat answer. It replaces the old order of
+  official site, then tourism site, then guide.
+- **Canonical format: `https://www.google.com/maps?cid=<decimal CID>`.** It opens that
+  one listing and nothing else. Use the `www.google.com` host, not `maps.google.com`,
+  which adds a redirect. How to get the CID:
+  1. Open `https://www.google.com/maps/search/<name_ja>/@<lat>,<lon>,17z` at the verified
+     coordinates. A unique match redirects to `/maps/place/…`. A results list shows
+     candidates, so pick the right branch.
+  2. In that place URL (or the result link), find `!1s0x<hex>:0x<HEX>`. The CID is the
+     **second** hex number in decimal: `python3 -c "print(int('<HEX>',16))"`.
+  3. Open the `?cid=` link and confirm the card's name **and** its `!3d<lat>!4d<lon>`
+     match the venue and city. Same chain trap as coordinates.
+  A `query_place_id` link (`https://www.google.com/maps/search/?api=1&query=<name>&query_place_id=ChIJ…`)
+  or a `maps.app.goo.gl` share link for the exact listing is an acceptable alternative.
+- **Only when Google has no listing** do you fall back: Airbnb stays use the listing
+  page; an area or event with no single place card (a street illumination, a dining
+  district) uses the official site or the tourism site. Say in `notes` why there is no
+  Maps link.
+- **Evidence stays as text.** Tabelog scores, 百名店 awards, "originator" claims and opening
+  hours are cited in words (and you can name the source), but the link you hand over is
+  the Maps listing. Never link Tabelog or booking/affiliate pages.
+- **Prefer places with a proper Google Maps listing.** A venue Google can't find is harder
+  for the group to navigate to and harder to verify, so rank it below an equally good
+  one that has a listing.
+- Older entries (official sites, tourism pages, Tabelog) predate this rule. Switch them
+  to a `?cid=` link when you touch them.
 
 ## Categories — fixed list
 
@@ -195,7 +207,10 @@ Note `sentō` and `Unique / rare` carry non-ASCII and spaced-slash spellings —
 3. **Keep features sorted by `city`, then `category`**, so diffs stay readable.
 4. **Validate before committing:** the file must be valid JSON, ids unique, every `category`
    in the fixed list, every coordinate inside Japan's bounding box
-   (lon 122–154, lat 24–46), and every new feature has an `http(s)` `url`.
+   (lon 122–154, lat 24–46), and every new feature has an `http(s)` `url`, which is a
+   `https://www.google.com/maps?cid=` listing link unless it's one of the documented
+   no-listing fallbacks. The listing's `!3d/!4d` coordinates also make a good
+   cross-check on the geocode.
 5. **Commit and push after any edit**, one place per commit where practical:
    ```
    git commit -m "add <name> (<city>)"
