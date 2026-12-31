@@ -34,13 +34,15 @@ run until midnight and Gashapon is open until 23:00, so there's slack at the end
 
 ## Monday 1 Feb: seaside morning, Round1, mapo ramen
 
-The whole morning is **within ~1.5 km of the house**, along the coast.
+Breakfast is a short drive south, then the rest of the morning is **within ~1.5 km of the house**, along the coast.
 
 | Time | What | Where | Notes |
 |---|---|---|---|
-| **9:00** | Breakfast | [COBO BAKERY SHOP](https://www.google.com/maps?cid=10545174447247331482) | Upscale bakery in a log-house building by the sea, **600 m from the house** (walkable). Run by a chef who trained at a well-known Matsudo bakery. It's inside the grounds of Niigata Gokoku Shrine. Buying bread there doesn't use one of our two shrine slots. **⚠ Closed Mondays** (Google Maps: 7:00–17:00, Tue–Sun), so this doesn't work as planned. Either move it to **Tue 2 Feb, 7:00–9:30** before the 10:00 check-out, or pick another Monday breakfast. Tourist 5: small shop, pick from the case. |
-| **9:45–11:45** | Morning stroll, pick 1–2 | | All by the sea, close to each other. Doing everything won't fit before 12:00. |
-| | → Aquarium | [Marinepia Nihonkai](https://www.google.com/maps?cid=13639709132690818015) | Niigata City aquarium. **9:00–17:00**. No February closures listed: its closed days are 29 Dec–1 Jan and early March. 300 m from COBO. Allow ~1.5 h. On-site parking. Tourist 8. |
+| **7:45** | Leave the house | | 5 km by road. Routing says 7 min, but allow **12–15 min** for Monday rush hour through the centre and possible snow. |
+| **8:00–9:15** | Breakfast: soufflé pancakes | [Hoshino Coffee, Megumiike](https://www.google.com/maps?cid=14865698283684627958) | National café chain known for its kiln-baked soufflé pancakes (窯焼きスフレパンケーキ). A 2026 Retty roundup of Niigata cafés picks this branch for exactly that. **Weekdays 8:00–21:00, morning menu until 11:00, no closing days** (Hot Pepper). **Order the pancakes straight away: one Tabelog review says they take ~20 min to bake.** Reviewers spent ¥500–1,500 per head; pancake price not confirmed. **80 seats**, so six is easy. Parking: Hot Pepper says none, but reviewers mention a car park shared with the 7-Eleven on the same lot. A chain rather than a standout local shop; no dedicated soufflé-pancake shop turned up in the city. Tourist 8: big chain, picture menu, lots of space. |
+| **9:15–9:30** | Drive to the coast | | ~15 min north to the aquarium. |
+| **9:30–11:45** | Morning stroll, pick 1–2 | | All by the sea, close to each other. Doing everything won't fit before 12:00. |
+| | → Aquarium | [Marinepia Nihonkai](https://www.google.com/maps?cid=13639709132690818015) | Niigata City aquarium. **9:00–17:00**. No February closures listed: its closed days are 29 Dec–1 Jan and early March. ~1 km from the house. Allow ~1.5 h. On-site parking. Tourist 8. |
 | | → Gelato | [gelateria popolo.](https://www.google.com/maps?cid=1648892556393809975) | Gelato 百名店 2026 (Tabelog 3.61), eaten by the wood stove. **Daily 10:00 till sunset.** 50 cars, 20+ seats. This doubles as the "dessert before Round1". Tourist 6: point at the case; cash/PayPay only. |
 | | → West Coast Park | [West Coast Park](https://www.google.com/maps?cid=1851840569842772659) | Pine-wood park along the shore. Free. 1.2 km. |
 | | → Hiyoriyama | [Hiyoriyama Observation Platform](https://www.google.com/maps?cid=9940616913465259455) | Small lookout hill. Free. 800 m. |
@@ -58,7 +60,14 @@ The whole morning is **within ~1.5 km of the house**, along the coast.
 
 ## Tuesday 2 Feb: drive to Sendai
 
-Not planned yet. Check-out is 10:00. On the way: the Hyōko swan feeding (9:00 / 11:00),
+Check-out is 10:00.
+
+| Time | What | Where | Notes |
+|---|---|---|---|
+| **7:30–8:30** | Breakfast | [COBO BAKERY SHOP](https://www.google.com/maps?cid=10545174447247331482) | Upscale bakery in a log-house building by the sea, **600 m from the house** (walkable). Run by a chef who trained at a well-known Matsudo bakery. **7:00–17:00, closed Mondays**, which is why it's on Tuesday. It's inside the grounds of Niigata Gokoku Shrine. Buying bread there doesn't use one of our two shrine slots. Tourist 5: small shop, pick from the case. |
+| **8:30–10:00** | Pack up, check out | [Futaba-chō house](https://www.airbnb.com.au/rooms/1753233391889228695) | Check-out 10:00. |
+
+The rest of the day isn't planned yet. On the way: the Hyōko swan feeding (9:00 / 11:00),
 GALVO and Hikoya purin, the Agano River boat. All are in [niigata.md](niigata.md).
 
 ---
@@ -66,7 +75,6 @@ GALVO and Hikoya purin, the Agano River boat. All are in [niigata.md](niigata.md
 ## To book / check before we go
 
 - [ ] **Nerima Torichō**: book a **17:00 Sunday** seating for 6 (reservation only). If 17:00 isn't offered, take the earliest one and shift the evening.
-- [ ] **Monday breakfast**: COBO is closed Mondays. Move it to Tuesday, or choose another spot.
 - [ ] **Monday dinner**: choose one. If it's Gorou Bandai, book the private room.
 - [ ] Car hire pick-up at Niigata Airport, 12:00 Sun. Keep the confirmation number in
       `bookings.private.md`, not here.
