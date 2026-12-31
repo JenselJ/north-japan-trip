@@ -182,6 +182,11 @@ come with a link** — in `locations.geojson`, in the `guides/` lists, and in ch
      **second** hex number in decimal: `python3 -c "print(int('<HEX>',16))"`.
   3. Open the `?cid=` link and confirm the card's name **and** its `!3d<lat>!4d<lon>`
      match the venue and city. Same chain trap as coordinates.
+  **Try the no-browser helper first:** `python3 tools/maps_cid.py "<name_ja>" <lat> <lon>`
+  prints nearby listings (nearest first) with their `?cid=` link and their own coordinates.
+  Take a row tagged `NAME OK` whose name and position match the venue; that covers
+  steps 1–3. Use the full branch name for chains (`ぽんしゅ館 新潟驛店`). If it finds
+  nothing, fall back to the browser steps above.
   A `query_place_id` link (`https://www.google.com/maps/search/?api=1&query=<name>&query_place_id=ChIJ…`)
   or a `maps.app.goo.gl` share link for the exact listing is an acceptable alternative.
 - **Only when Google has no listing** do you fall back: Airbnb stays use the listing
@@ -236,6 +241,21 @@ Note `sentō` and `Unique / rare` carry non-ASCII and spaced-slash spellings —
    git commit -m "add <name> (<city>)"
    git push
    ```
+
+## Keeping the Mac responsive (several chats run at once)
+
+The organiser's Mac has 8 GB of RAM and often runs several chats in this project at the
+same time. Google Maps tabs in Chrome are the main reason it slows down (~200–300 MB and
+heavy CPU each), so:
+
+- **Browser last.** Look up CIDs with `tools/maps_cid.py`, and read pages with WebFetch or
+  `curl`. Open Chrome only for what really needs a rendered page.
+- **At most one tab per chat.** Reuse it with `navigate`, and close it with
+  `tabs_close_mcp` as soon as you're done, and always before your final reply.
+- **Don't run subagents or workflows in parallel if they would each drive the browser.**
+  Batch the lookups through the helper in one agent instead.
+- Don't leave `python3 -m http.server` or other background processes running after a
+  preview.
 
 ## Previewing locally
 
