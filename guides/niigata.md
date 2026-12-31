@@ -32,7 +32,7 @@ Tuesdays**.
 
 | | Place | Why |
 |---|---|---|
-| ★ | [Nerima Torichō Niigata](https://tabelog.com/niigata/A1501/A150101/15020003/) | **Yakitori course**: the chef paces out jidori skewers, tataki and sides at a 9-seat counter, so six of us fit. **~¥6,000–8,000 per head.** Branch of a hard-to-book Tokyo shop. **Evidence:** Tabelog 3.73, yakitori 百名店 four years running (2023–26). Reservation only, closed Mondays, so **Sun 31 Jan** is the slot. 2.4 km. |
+| ★ | [Nerima Torichō Niigata](https://www.google.com/maps?cid=11029728939687438443) | **Yakitori course**: the chef paces out jidori skewers, tataki and sides at a 9-seat counter, so six of us fit. **~¥6,000–8,000 per head.** Branch of a hard-to-book Tokyo shop. **Evidence:** Tabelog 3.73, yakitori 百名店 four years running (2023–26). Reservation only, closed Mondays, so **Sun 31 Jan** is the slot. 2.4 km. |
 
 I first found Torisawa, another yakitori omakase near the station. Tabelog now marks it
 **closed**, so it's not included.
@@ -41,16 +41,58 @@ I first found Torisawa, another yakitori omakase near the station. Tabelog now m
 
 | | Dish → shop | Evidence | From the house |
 |---|---|---|---|
-| | Tare-katsudon → [Tonkatsu Taro](https://www.tonkatsutaro.com/) | The shop that invented it | 1.0 km |
-| | Niigata light shoyu ramen → [Sankichiya](https://www.gltjp.com/ja/directory/item/11527/) | Long-running main shop; its station-south branch rates 3.64 on Tabelog | 1.0 km |
-| | Wappa-meshi → [Inakaya](https://inakayaniigata.owst.jp/) | The originating shop | 0.8 km |
-| | Hanmi-age fried chicken → [Sekitori](https://sekitori-shop.com/abouts/) | Main shop of the local institution. **Closed Mon**, 16:30–20:30 | 1.6 km |
-| | Hegi soba → [Suzakaya](https://suzakaya-ekimae.owst.jp/) | Station branch of the hegi-soba house | 2.5 km |
-| | Niigata "Italian" → [Mikazuki](https://www.mikazuki-italian.com/) | The chain that created it; ~¥400 | 2.1 km |
-| | Tsubame back-fat ramen → [Hangzhou Hanten](https://tabelog.com/niigata/A1501/A150102/15000002/) | The originator; **Tabelog ramen 百名店 2026**, ~3.74. Closed Mon. 30 km, so only with the Tojiro detour | 30 km |
-| ★ | Winter seafood → [Pia Bandai](https://www.bandai-nigiwai.jp/) | Market plus restaurants: nodoguro, snow crab, buri | 2.2 km |
+| | Tare-katsudon → [Tonkatsu Taro](https://www.google.com/maps?cid=1748667236564059422) | The shop that invented it | 1.0 km |
+| | Niigata light shoyu ramen → [Sankichiya](https://www.google.com/maps?cid=16846637667918736407) | Long-running main shop; its station-south branch rates 3.64 on Tabelog | 1.0 km |
+| | Wappa-meshi → [Inakaya](https://www.google.com/maps?cid=5179113945716676221) | The originating shop | 0.8 km |
+| | Hanmi-age fried chicken → [Sekitori](https://www.google.com/maps?cid=173589806793832466) | Main shop of the local institution. **Closed Mon**, 16:30–20:30 | 1.6 km |
+| | Hegi soba → [Suzakaya](https://www.google.com/maps?cid=11146510676377215142) | Station branch of the hegi-soba house | 2.5 km |
+| | Niigata "Italian" → [Mikazuki](https://www.google.com/maps?cid=7267628213058240914) | The chain that created it; ~¥400 | 2.1 km |
+| | Tsubame back-fat ramen → [Hangzhou Hanten](https://www.google.com/maps?cid=11521505438924397600) | The originator; **Tabelog ramen 百名店 2026**, ~3.74. Closed Mon. 30 km, so only with the Tojiro detour | 30 km |
+| ★ | Winter seafood → [Pia Bandai](https://www.google.com/maps?cid=3245094026004741130) | Market plus restaurants: nodoguro, snow crab, buri | 2.2 km |
 | ★ | Izakaya night → [Furumachi](https://niigata-kankou.or.jp/feature/furumachi/) | The old dining quarter, a 15-min walk from the house | 1.0 km |
-| | Drinking yogurt → [Yasuda Yogurt](https://enjoyniigata.com/en/spot/44172) | The cult brand's factory shop (Tue drive) | 24 km |
+| | Drinking yogurt → [Yasuda Yogurt](https://www.google.com/maps?cid=13807469327957832593) | The cult brand's factory shop (Tue drive) | 24 km |
+
+### Cafés & desserts
+
+Sweep done 31 Dec 2026, starting from Tabelog's Niigata City sweets, café and cake
+rankings. **None of these are map pins yet.** "Tourist" is the /10 tourist-friendliness score.
+
+**Watch-list verdict**
+- **Purin: two strong picks, both on the Tue 2 Feb drive, 2–6 km from the Hyōko swans.**
+  [GALVO](https://www.google.com/maps?cid=10827303877188752978)'s runny *Suibara purin*
+  and Hikoya's 1 kg *Yokowatari purin*, which is made to share.
+- **Cheesecake: nothing standout in Niigata.** The best options are a sake-bar cheesecake
+  specialist and a ¥350 bake-shop slice (below). Fūka on the Tue drive
+  ([restaurants guide](restaurants.md)) is still the better cheesecake stop.
+
+**In the city**
+
+| | Place | What to get | Evidence | ¥/head | Open on our days | Parking · seats | Tourist | From the house |
+|---|---|---|---|---|---|---|---|---|
+| ★ | [Sasagawa Mochiya 笹川餅屋](https://www.google.com/maps?cid=5333278398086174470) | Sasa-dango (mochi wrapped in bamboo leaf), fresh-pounded mochi | Founded 1883; the shop that made sasa-dango Niigata's famous sweet (1964). Tabelog 3.64, **wagashi 百名店 2026** | A few hundred yen | 8:00–17:00; irregular closures, listed on their site | No parking (partner coin park) · takeaway; eat-in not confirmed | 6: point at the case, cards OK | 1.1 km, Furumachi |
+| ★ | [gelateria popolo.](https://www.google.com/maps?cid=1648892556393809975) | Gelato, eaten by the stove | Tabelog 3.61, **gelato 百名店 2026** | Price not confirmed | Daily, 10:00 till sunset (or sold out) | **50 cars** · 20+ covered seats | 6: point at the case; cash/PayPay only | 1.3 km, by the sea |
+| ★ | [Nakajo Tamago 中条たまご直売店](https://www.google.com/maps?cid=7842270785880311731) | *Taiyō purin*, purin parfait (~¥1,400) | Egg farm's own shop; purin made from just eggs, milk and sugar. Tabelog 3.47 | ~¥400–1,400 | Daily 10:00–18:00 | Parking · café can queue | 6: simple menu, e-money OK | 5.4 km south |
+| | [caffe ccino](https://www.google.com/maps?cid=11367199983560931112) | Apple baked cheesecake, sake purin, sake cheesecake | Tiny bake shop, featured by the prefecture tourism blog | Cakes ¥350 | **Tue 6:30–13:00 only** (closed Sun/Mon) | None (walk) · takeaway | 4: tiny, Japanese only | 1.2 km. A Tue breakfast before the drive |
+| | [SAKE恋JAPAN](https://www.google.com/maps?cid=13708560502099908885) | Cheesecake flight with sake | Bills itself as a sake × cheesecake specialist. Tabelog 3.30 | Course ¥5,000 (8 dishes + 2 h drinks) | 17:30–01:00, **closed Sun**, so Mon night | None · 2F bar | 5: cards OK, booking online | 2.6 km, by the station. Drinking-centred |
+| | [Chamonix, Furumachi](https://www.google.com/maps?cid=5961497345030276789) 珈琲工房 シャモニー | Siphon coffee, morning set (cheese toast + salad + drink, ~¥600) | House-roasting kissaten since 1973. Tabelog 3.53 | ~¥600–1,000 | 8:00–18:00, **closed Mon & Thu** | None · **60 seats** | 5: cash only, old-school | 1.1 km. Sun afternoon or Tue morning |
+| | [Lutécia ルーテシア](https://www.google.com/maps?cid=17696769312162967261) | French cakes, macarons, café | Tabelog 3.52 (top cake shop in the city) | Price not confirmed | 9:30–18:00 | Parking · 20 seats | 7: cards OK, cake case | 3.3 km south |
+| | [&CAFE](https://www.google.com/maps?cid=1711537155230549076) | Niigata-fruit parfaits, fruit sandos | Tabelog 3.51 | Price not confirmed | **Daily 7:00–23:30** | None · 36 seats | 8: cards, picture menu, by the station | 2.6 km. After the Pageant of Lights |
+| | [Sabō Niteya 茶房 二兎屋](https://www.google.com/maps?cid=9177553504488668546) | Kakigori all year (azuki milk ~¥700) | Tabelog 3.51 | ~¥700 | Winter 11:30–17:30, **closed Wed** + irregular | None · **9 seats**, so split into two groups | 4: cash only, Japanese only | 1.4 km, Honchō market alley |
+| | [Sawayama さわ山](https://www.google.com/maps?cid=16109636547544475944) | Daifuku | Tabelog 3.53 | A few hundred yen | 8:00 till sold out, **closed Tue** | 2 cars · small eat-in | 4: cash/QR only | 1.2 km |
+| | [YASUDA YOGURT, CoCoLo](https://www.google.com/maps?cid=4696588355137200804) / [Un BOURBON](https://www.google.com/maps?cid=4622019664564492022) | Yogurt soft-serve; Bourbon's "Craft Lumonde", sold only here | Tabelog 3.58 / 3.42 | Small change | Station hours | Station parking | 9: station shops, cards | 2.6 km, Niigata Station |
+
+**On the Tue 2 Feb drive (Agano, by Lake Hyōko)**
+
+| | Place | What to get | Evidence | ¥/head | Tue 2 Feb | Tourist | Where |
+|---|---|---|---|---|---|---|---|
+| ★ | [GALVO](https://www.google.com/maps?cid=10827303877188752978) | *Suibara purin*: runny fresh-cream purin with bitter caramel | 40-year-old local pâtissier; the prefecture tourism blog calls it its must-have | Price not confirmed | 9:30–19:00 ✓ (closed Mon) | 4: local shop | 1.8 km from the swans. Eat it straight away: it melts |
+| ★ | Hikoya's 1 kg *Yokowatari purin*, at [Michi-no-eki Agano](https://www.google.com/maps?cid=9807023376362587172) | One 1 kg purin to split six ways | Made by an ~80-year-old kappō ([割烹 瓢家](https://www.google.com/maps?cid=10594565458357053481)), from eggs, milk and sugar only | ¥1,200 for the lot (2024), ~¥200 each | Roadside station 9:00–18:00 ✓ | 5: roadside station | ~6 km west of the swans. Stock varies, so phone first |
+| | [Pompadour ポンパドール](https://www.google.com/maps?cid=6762445358160482138) | Jumbo parfait; hamburg steak for lunch | Long-running retro kissaten-restaurant, prefecture tourism blog | Price not confirmed | Hours not confirmed | 4 | 1.0 km from the swans. ~30 shared parking spaces |
+
+**Looked at, lower down:** [La Pâtisserie Plaisir](https://www.google.com/maps?cid=3051513572305684690)
+in Maki: its No. 1 seller is a fuwa-toro purin, plus a rare cheesecake (Tabelog 3.52). It's
+near the Kakuda-yama hike, but it's **closed Mondays**, our hike day. Cheese Garden (station)
+is a national chain.
 
 ## Anime
 
