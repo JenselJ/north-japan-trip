@@ -23,7 +23,7 @@ The full list of options is in [niigata.md](niigata.md).
 | **~20:15** | Night activity: the first two are next to the lights, so we can do both | | |
 | | → **Suruga-ya** | [Suruga-ya Niigata Ekinan](https://www.google.com/maps?cid=3919248237202841749) | Second-hand anime, games and figures. B1 of the Plaka 1 building, inside Junkudō, 150 m from the lights. **Closes 21:00**, so do this one first. Tourist 7: big chain, browse freely. |
 | | → **Gashapon Department Store** | [Gashapon Department Store Niigata](https://www.google.com/maps?cid=12655063695292610996) | ~500 capsule-toy machines. **Open 10:00–23:00 daily**, a couple of minutes from Suruga-ya. Bring lots of ¥100 coins. Tourist 9. *A second branch at [Billboard Place](https://www.google.com/maps?cid=9462687102515529457) closes at 19:00, so not that one.* |
-| | → Quasta board-game café | [Quasta Niigata](https://www.google.com/maps?cid=676883687733546463) | 1 km from the lights. **The only hours we found are from 2018: weekends 13:00–21:00, closed Tue/Wed.** If those still apply, there's no time for it after dinner, so it suits the afternoon slot better. Check the Maps listing. Tourist 5: Japanese-language games. |
+| | → Quasta board-game café | [Quasta Niigata](https://www.google.com/maps?cid=676883687733546463) | 1 km from the lights. **Google Maps lists Sun & Mon 13:00–20:00**, so it's closed by the time dinner ends. It suits the afternoon slot instead. Tourist 5: Japanese-language games. |
 | **~21:15** | Check in at the house | [Futaba-chō house](https://www.airbnb.com.au/rooms/1753233391889228695) | ~3 km, 10 min drive from the station. |
 
 **Why dinner is at 17:00:** the yakitori course takes 2–2.5 h. Starting at 17:00 means it
@@ -38,7 +38,7 @@ The whole morning is **within ~1.5 km of the house**, along the coast.
 
 | Time | What | Where | Notes |
 |---|---|---|---|
-| **9:00** | Breakfast | [COBO BAKERY SHOP](https://www.google.com/maps?cid=10545174447247331482) | Upscale bakery in a log-house building by the sea, **600 m from the house** (walkable). Run by a chef who trained at a well-known Matsudo bakery. It's inside the grounds of Niigata Gokoku Shrine. Buying bread there doesn't use one of our two shrine slots. **Hours and closing days not confirmed online**, so check the Maps listing before Monday. Tourist 5: small shop, pick from the case. |
+| **9:00** | Breakfast | [COBO BAKERY SHOP](https://www.google.com/maps?cid=10545174447247331482) | Upscale bakery in a log-house building by the sea, **600 m from the house** (walkable). Run by a chef who trained at a well-known Matsudo bakery. It's inside the grounds of Niigata Gokoku Shrine. Buying bread there doesn't use one of our two shrine slots. **⚠ Closed Mondays** (Google Maps: 7:00–17:00, Tue–Sun), so this doesn't work as planned. Either move it to **Tue 2 Feb, 7:00–9:30** before the 10:00 check-out, or pick another Monday breakfast. Tourist 5: small shop, pick from the case. |
 | **9:45–11:45** | Morning stroll, pick 1–2 | | All by the sea, close to each other. Doing everything won't fit before 12:00. |
 | | → Aquarium | [Marinepia Nihonkai](https://www.google.com/maps?cid=13639709132690818015) | Niigata City aquarium. **9:00–17:00**. No February closures listed: its closed days are 29 Dec–1 Jan and early March. 300 m from COBO. Allow ~1.5 h. On-site parking. Tourist 8. |
 | | → Gelato | [gelateria popolo.](https://www.google.com/maps?cid=1648892556393809975) | Gelato 百名店 2026 (Tabelog 3.61), eaten by the wood stove. **Daily 10:00 till sunset.** 50 cars, 20+ seats. This doubles as the "dessert before Round1". Tourist 6: point at the case; cash/PayPay only. |
@@ -66,8 +66,7 @@ GALVO and Hikoya purin, the Agano River boat. All are in [niigata.md](niigata.md
 ## To book / check before we go
 
 - [ ] **Nerima Torichō**: book a **17:00 Sunday** seating for 6 (reservation only). If 17:00 isn't offered, take the earliest one and shift the evening.
-- [ ] **COBO BAKERY SHOP**: confirm it opens by 9:00 on a Monday.
-- [ ] **Quasta**: confirm current hours, if it's still in the plan.
+- [ ] **Monday breakfast**: COBO is closed Mondays. Move it to Tuesday, or choose another spot.
 - [ ] **Monday dinner**: choose one. If it's Gorou Bandai, book the private room.
 - [ ] Car hire pick-up at Niigata Airport, 12:00 Sun. Keep the confirmation number in
       `bookings.private.md`, not here.
