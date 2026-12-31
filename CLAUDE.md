@@ -10,6 +10,12 @@ Winter Japan trip, **30 Jan – 13 Feb 2027**. Group size changes along the way:
 
 Size every group booking (tables, counter seats, omakase, tours) to the headcount for that leg.
 
+**How we get between stays:** Osaka → Niigata on 31 Jan is a **flight**, so there's no road
+leg and nothing to suggest along the way. From Niigata onward we **drive** (van/cars)
+between stays: Niigata → Sendai (2 Feb), Sendai → Hanamaki (4 Feb), Hanamaki → Aomori
+(5 Feb), then Hakodate → Lake Tōya (8 Feb) and Tōya → Sapporo (11 Feb) in Hokkaido. Those
+drives are where roadside "on the way" finds go.
+
 `locations.geojson` is the single source of truth for places. `index.html` renders it as a
 Leaflet map. **Never hardcode a place into the HTML** — the map reads the GeoJSON at runtime,
 so adding a place means editing only `locations.geojson`.
@@ -44,6 +50,20 @@ Stated by the group (27 Dec 2026). Apply it to every suggestion, sweep and guide
   without snow gear and whether the trail is open.
 - **Onsen: tourist-friendly spa complexes** (spa-world / super-sentō style, easy for
   first-timers) over traditional or local-only baths. Check tattoo policy.
+
+**Tourist-friendliness is a score, not a filter** (stated by the organiser, 31 Dec 2026).
+Never drop or reject a place for being unfriendly to tourists. Give every suggestion a
+**Tourist-friendliness score out of 10** and mention it anyway. The group actively wants
+small, tucked-away, family-run places, which often score low. Score it roughly like this:
+- **9–10:** English menu, used to foreign visitors, easy ordering (ticket machine/tablet),
+  card OK, online booking.
+- **6–8:** picture or easy menu, friendly to walk-ins, some reviews from foreign visitors.
+- **3–5:** Japanese-only menu, cash only, but a relaxed shop that a translation app can handle.
+- **1–2:** regulars-only feel, handwritten Japanese menu, phone booking in Japanese only.
+
+Say briefly what the score is based on, e.g. "4/10: Japanese-only menu, cash only, owners
+known to be warm with visitors". This only changes the tourist-friendly test. Still check
+and state parking and whether the place fits that leg's headcount.
 
 **Go easy on**
 - **Drinking.** Fine, not a focus; a couple of people drink a little. A brewery or sake stop
