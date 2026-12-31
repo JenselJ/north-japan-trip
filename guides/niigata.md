@@ -19,7 +19,7 @@ Tuesdays**.
 ## The plan
 
 **The day-by-day plan is in [niigata-itinerary.md](niigata-itinerary.md)** (Sun: Pia Bandai
-→ city → Nerima Torichō → Pageant of Lights; Mon: seaside morning → Round1 → mapo ramen).
+→ city → Tonkatsu Masachan → Pageant of Lights; Mon: seaside morning → Round1 → mapo ramen).
 Everything below is the wider list of options it was built from.
 
 ---
@@ -30,7 +30,7 @@ Everything below is the wider list of options it was built from.
 
 | | Place | Why |
 |---|---|---|
-| ★ | [Nerima Torichō Niigata](https://www.google.com/maps?cid=11029728939687438443) | **Yakitori course**: the chef paces out jidori skewers, tataki and sides at a 9-seat counter, so six of us fit. **~¥6,000–8,000 per head.** Branch of a hard-to-book Tokyo shop. **Evidence:** Tabelog 3.73, yakitori 百名店 four years running (2023–26). Reservation only, closed Mondays, so **Sun 31 Jan** is the slot. 2.4 km. |
+| | [Nerima Torichō Niigata](https://www.google.com/maps?cid=11029728939687438443) | **Yakitori course**: 14 chef-paced dishes (steamed tsukune, grilled jidori, ~5 skewers, tataki, a fried dish, ramen or rice to finish). **¥6,500 before drinks; reviewers spend ¥8,000–10,000.** Branch of a hard-to-book Tokyo shop. **Evidence:** Tabelog 3.73, yakitori 百名店 four years running (2023–26). Phone booking only, course listed for 2–4 people, closed Mondays. **Now a backup:** dropped on 1 Jan 2027 for cost, and Sunday dinner is Tonkatsu Masachan. Tourist 6. 2.4 km. |
 
 I first found Torisawa, another yakitori omakase near the station. Tabelog now marks it
 **closed**, so it's not included.
@@ -39,11 +39,14 @@ I first found Torisawa, another yakitori omakase near the station. Tabelog now m
 
 | | Dish → shop | Evidence | From the house |
 |---|---|---|---|
+| | Tare-katsudon → [Tonkatsu Masachan, station branch](https://www.google.com/maps?cid=12552038762564527726) | **Sun 31 Jan dinner.** Tabelog 3.49, Google 4.2; 80 seats, walk in, ~¥1,000. Tourist 7 | 2.8 km |
 | | Tare-katsudon → [Tonkatsu Taro](https://www.google.com/maps?cid=1748667236564059422) | The shop that invented it | 1.0 km |
 | | Niigata light shoyu ramen → [Sankichiya](https://www.google.com/maps?cid=16846637667918736407) | Long-running main shop; its station-south branch rates 3.64 on Tabelog | 1.0 km |
 | | Wappa-meshi → [Inakaya](https://www.google.com/maps?cid=5179113945716676221) | The originating shop | 0.8 km |
 | | Hanmi-age fried chicken → [Sekitori](https://www.google.com/maps?cid=173589806793832466) | Main shop of the local institution. **Closed Mon**, 16:30–20:30 | 1.6 km |
 | | Hegi soba → [Suzakaya](https://www.google.com/maps?cid=11146510676377215142) | Station branch of the hegi-soba house | 2.5 km |
+| | Hegi soba → [Kojimaya, station front](https://www.google.com/maps?cid=9252218803355183839) | Branch of the Nagaoka soba house; Tabelog 3.47. Sunday dinner backup. Tourist 8 | 2.6 km |
+| | Kamameshi + local fish → [Uonuma Kamagura](https://www.google.com/maps?cid=16084400380926407782) | Koshihikari rice in an iron pot, in the Ponshukan building; Tabelog 3.49. Sunday dinner backup. Tourist 8 | 2.8 km |
 | | Niigata "Italian" → [Mikazuki](https://www.google.com/maps?cid=7267628213058240914) | The chain that created it; ~¥400 | 2.1 km |
 | | Tsubame back-fat ramen → [Hangzhou Hanten](https://www.google.com/maps?cid=11521505438924397600) | The originator; **Tabelog ramen 百名店 2026**, ~3.74. Closed Mon. 30 km, so only with the Tojiro detour | 30 km |
 | ★ | Winter seafood → [Pia Bandai](https://www.google.com/maps?cid=3245094026004741130) | Market plus restaurants: nodoguro, snow crab, buri | 2.2 km |
