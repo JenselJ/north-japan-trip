@@ -17,7 +17,7 @@ Each leg is **ranked best first**.
 - **Evidence:** "3.60" means a Tabelog score, and 百名店 means a Tabelog top-100 award
   (cited as text, never linked). "G 4.2 (1,257)" means a Google rating with its review
   count.
-- ⭐ = on our "best ever" watch-list (cheesecake, purin, yakiniku, unagi, non-raw omakase).
+- ⭐ = on our "best ever" watch-list (cheesecake, purin, cakes, wagashi, yakiniku, unagi, non-raw omakase).
 - These are **not on the map yet**. Every link is the place's Google Maps listing.
 
 | Leg | Day | People | Best route for food |

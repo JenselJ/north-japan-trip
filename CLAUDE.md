@@ -38,6 +38,13 @@ Stated by the group (27 Dec 2026). Apply it to every suggestion, sweep and guide
   whenever a sweep turns one up, even if it's not the area being researched.
   - **Cheesecake** — the best cheesecake shop we can find (bakery, café or dessert specialist).
   - **Pudding (purin)** — a famous purin shop or café.
+  - **Cakes** (added 1 Jan 2027) — standout cake shops and pâtisseries in general
+    (shortcake, Mont Blanc, roll cake, tarts and so on), not only cheesecake. Evidence:
+    Tabelog Sweets 百名店 or a high sweets score, a long-running local confectioner.
+  - **Traditional Japanese sweets (wagashi / amami)** (added 1 Jan 2027) — wagashi
+    makers and kanmi-dokoro: mochi, dango, daifuku, manjū, yōkan, dorayaki, regional
+    specialities. Prefer old "originator" shops and Tabelog 和菓子 百名店, and say whether
+    there's an eat-in or it's takeaway only.
   - **Yakiniku** — genuinely top-tier but affordable (lunch sets, standing/solo-style
     shops, local wagyu at non-luxury prices).
   - **Eel (unagi)** — a standout unagi-ju/hitsumabushi shop; note lunch price.
