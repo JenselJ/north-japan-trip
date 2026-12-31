@@ -23,7 +23,7 @@ python3 -m http.server 8899
 then open <http://localhost:8899/>.
 
 Written lists per area, with the reasoning and a link for every item, live in `guides/`.
-So far: [`guides/niigata.md`](guides/niigata.md), [`guides/aomori.md`](guides/aomori.md),
+So far: [`guides/niigata.md`](guides/niigata.md), [`guides/aomori.md`](guides/aomori.md), and [`guides/restaurants.md`](guides/restaurants.md) (family-run finds along the five road legs).
 [`guides/restaurants.md`](guides/restaurants.md) (chef-driven restaurants along the whole route).
 
 Conventions for adding places — the property schema, the fixed category list, and the
