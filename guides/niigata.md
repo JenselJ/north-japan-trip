@@ -10,8 +10,8 @@ activities over sightseeing, a tourist-friendly spa, one good hike, light on dri
 no snow sports.** Distances are straight-line from the house. ★ = must-do. Everything here
 is also a map pin. Check every link before going; hours change.
 
-**Day-of-week traps:** Mon 1 Feb is our only full weekday. Nerima Torichō, Sekitori and
-Hangzhou Hanten are **closed Mondays**. Kanose Akayu and Tsukioka's bath are **closed
+**Day-of-week traps:** Mon 1 Feb is our only full weekday. Nerima Torichō, Sekitori's main shop and
+Hangzhou Hanten are **closed Mondays** (Sekitori's station branch is open). Kanose Akayu and Tsukioka's bath are **closed
 Tuesdays**.
 
 ---
@@ -44,6 +44,8 @@ I first found Torisawa, another yakitori omakase near the station. Tabelog now m
 | | Niigata light shoyu ramen → [Sankichiya](https://www.google.com/maps?cid=16846637667918736407) | Long-running main shop; its station-south branch rates 3.64 on Tabelog | 1.0 km |
 | | Wappa-meshi → [Inakaya](https://www.google.com/maps?cid=5179113945716676221) | The originating shop | 0.8 km |
 | | Hanmi-age fried chicken → [Sekitori](https://www.google.com/maps?cid=173589806793832466) | Main shop of the local institution. **Closed Mon**, 16:30–20:30 | 1.6 km |
+| | Hanmi-age + yakitori → [Sekitori, station branch](https://www.google.com/maps?cid=14268693817693802434) | **Mon 1 Feb dinner option.** Open Mondays 17:00–23:30; Tabelog 3.52, Google 3.6. Tourist 6 | 2.6 km |
+| | Sado conveyor sushi → [Sado Benkei, Bandai City](https://www.google.com/maps?cid=7051869093255213117) | **Mon 1 Feb dinner option.** Sado Island's sushi chain, touch-panel ordering, 10:30–21:00; Tabelog 3.49, Google 3.6. Tourist 8 | 2.1 km |
 | | Hegi soba → [Suzakaya](https://www.google.com/maps?cid=11146510676377215142) | Station branch of the hegi-soba house | 2.5 km |
 | | Hegi soba → [Kojimaya, station front](https://www.google.com/maps?cid=9252218803355183839) | Branch of the Nagaoka soba house; Tabelog 3.47. Sunday dinner backup. Tourist 8 | 2.6 km |
 | | Kamameshi + local fish → [Uonuma Kamagura](https://www.google.com/maps?cid=16084400380926407782) | Koshihikari rice in an iron pot, in the Ponshukan building; Tabelog 3.49. Sunday dinner backup. Tourist 8 | 2.8 km |

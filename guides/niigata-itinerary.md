@@ -56,16 +56,17 @@ Breakfast is a short drive south, then the rest of the morning is **within ~1.5 
 | **11:30–14:30** | ★ Round1 | [Round1 Stadium Niigata](https://www.google.com/maps?cid=12056016192529608230) | ¥3,000 | Spo-Cha, bowling, karaoke, ~330 machines. The only Round1 in the prefecture. 4.8 km, ~15 min drive. Parking on site. Estimate is a 3-hour Spo-Cha block (chain pricing ~¥2,900–3,100); check on the day. Tourist 8: big national chain, used to visitors. |
 | **14:45** | Late lunch: mapo tofu ramen | [Tamaruya, Meike IC branch](https://www.google.com/maps?cid=14109380704878373496) | ¥1,100 | Niigata's *nōkō mābō-men*. The shop is credited with starting the post-2010 mapo-men boom, and it's the prefecture tourism board's pick for this dish ([blog](https://niigata-kankou.or.jp/blog/detail_1375.html), [feature](https://niigata-kankou.or.jp/feature/niigata-ramen-station-airport)). Signature *seabura mābō-men* **¥1,090**; grilled-cheese version ¥1,200. **11:00–21:00, no break, open every day.** 50 car spaces. **1.5 km from Round1.** Tourist 5: casual ramen shop; English menu not confirmed. |
 | **~15:30–16:45** | Back to the house, shower + chill | | | 4.8 km. |
-| **17:00** | Dinner, pick one | | | Moved earlier so Quasta (closes 20:00) fits afterwards. Remember **Nerima Torichō and Sekitori are closed Mondays.** |
-| | → Tonkatsu Taro | [Tonkatsu Taro](https://www.google.com/maps?cid=1748667236564059422) | ¥1,400 | The shop that invented Niigata's tare-katsudon (4-piece katsudon ¥1,390). Furumachi, **1.0 km**. Dinner is roughly 17:00–19:30 and it closes when sold out, so 17:00 suits it. Not closed on Mondays (closed Thu, and sources disagree on Wed). Small shop, so six may queue or split. Tourist 4: old-school, Japanese menu. |
+| **17:00** | Dinner, pick one | | | Moved earlier so Quasta (closes 20:00) fits afterwards. Remember **Nerima Torichō and Sekitori's main shop are closed Mondays** (Sekitori's station branch is open). Not ramen: we have ramen at lunch today and tomorrow. |
+| | → Sekitori (half-chicken + yakitori) | [Sekitori, Niigata Station branch](https://www.google.com/maps?cid=14268693817693802434) | ¥2,000 | Niigata's *hanmi-age* (half chicken, fried), steamed chicken and yakitori (¥198 a skewer). **Open Monday 17:00–23:30**; it's the main shop and the Furumachi branch that close on Mondays. Walk in. Reviews praise the steamed chicken and soup; some find the fried chicken dry. Tabelog 3.52, Google 3.6 (140). 2.6 km from the house, **~700 m from Quasta**. Tourist 6: card OK, easy to order. |
+| | → Sado Benkei (conveyor sushi) | [Sado Kaiten-zushi Benkei, Bandai City](https://www.google.com/maps?cid=7051869093255213117) | ¥3,000 | Sado Island's well-known conveyor-belt sushi chain, ordered from a touch panel. Reviewers spend ¥3,000–5,000. **10:30–21:00 daily.** Walk in; expect a queue at busy times. 20 seats (five 4-person booths plus counter), so six may split across two booths. Tabelog 3.49, Google 3.6 (706). 2.1 km from the house. Tourist 8: touch panel, card OK. |
 | | → Gorou (seafood izakaya) | [Gorou Furumachi](https://www.google.com/maps?cid=8855980597264805429) / [Gorou Bandai](https://www.google.com/maps?cid=12156854267396659778) | ¥3,000 | Local seafood-izakaya pair. The **Bandai branch** opens 17:00 and has a sunken-kotatsu private room for up to 12, which suits six. The **Furumachi branch** (800 m from the house) only opens at 17:30. Raw-fish heavy. Tourist 6: listed on Gurunavi in English. |
 | | → "Fireplace" | [FIREPIT](https://www.google.com/maps?cid=6449293427866234903)? | ¥3,500 | **Couldn't identify "Fireplace".** The closest match is FIREPIT, a wood-fire cooking restaurant near the station (2.3 km), 17:00–24:00. Is that the one? |
 | **18:15–20:00** | Board games | [Quasta Niigata](https://www.google.com/maps?cid=676883687733546463) | | Board-game café, 1 km from the station area. **Google Maps hours: Sat–Mon 13:00–20:00, closed Tue–Thu**, so Monday after an early dinner is the only after-dinner slot. Tourist 5: Japanese-language games. |
 | **~20:15** | Home | | | |
 
-**Monday ≈ ¥7,000–9,100 pp** depending on dinner (Taro at the low end, FIREPIT at the high end). Add ¥1,500 if the stroll is the aquarium.
+**Monday ≈ ¥7,600–9,100 pp** depending on dinner (Sekitori at the low end, FIREPIT at the high end). Add ¥1,500 if the stroll is the aquarium.
 
-**Two days ≈ ¥14,500–16,600 pp** for food and entry.
+**Two days ≈ ¥10,100–11,600 pp** for food and entry (≈ ¥5,500 more if we switch Sunday to Torichō).
 
 ---
 
@@ -86,7 +87,7 @@ GALVO and Hikoya purin, the Agano River boat. All are in [niigata.md](niigata.md
 ## To book / check before we go
 
 - [ ] **Sunday dinner**: Masachan is walk-in, nothing to book. Only if the group prefers Nerima Torichō: phone to book a **17:00 Sunday** seating for 6 and push the evening about an hour later.
-- [ ] **Monday dinner at 17:00**: choose one. If it's Gorou Bandai, book the private room. Is "Fireplace" FIREPIT?
+- [ ] **Monday dinner at 17:00**: choose one of Sekitori, Sado Benkei, Gorou or FIREPIT. If it's Gorou Bandai, book the private room. Is "Fireplace" FIREPIT?
 - [ ] Car hire pick-up at Niigata Airport, 12:00 Sun. Keep the confirmation number in
       `bookings.private.md`, not here.
 

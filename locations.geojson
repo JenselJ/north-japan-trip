@@ -2920,7 +2920,7 @@
         "access": "Furumachi",
         "booking": "Walk-in; small & queue-prone — go early or split into 2 tables",
         "stars": 0,
-        "dates": "Mon 1 Feb dinner, backup option (Niigata itinerary)",
+        "dates": "",
         "notes": "Birthplace of tarekatsudon (thin cutlets in sweet soy-dashi tare). Niigata signature dish.",
         "url": "https://www.google.com/maps?cid=1748667236564059422",
         "added": "2026-08-19"
@@ -3223,6 +3223,56 @@
         "dates": "Sun 31 Jan dinner, backup (Niigata itinerary)",
         "notes": "Uonuma Koshihikari rice cooked in an iron pot (kamameshi) with local fish, grilled or raw. Evidence: Tabelog 3.49, Google 3.7 (875). Tourist-friendliness 8/10: card OK, big station restaurant.",
         "url": "https://www.google.com/maps?cid=16084400380926407782",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.0618489,
+          37.9147998
+        ]
+      },
+      "properties": {
+        "id": "niigata-sekitori-ekimae",
+        "name": "Sekitori (Niigata Station branch)",
+        "name_ja": "鳥専門店せきとり 新潟駅前店",
+        "category": "Food & drink",
+        "city": "Niigata",
+        "cost": "~¥2,000pp food (yakitori ¥198 a skewer); Google ¥2,000–5,000 with drinks",
+        "access": "3 min walk from Niigata Stn Bandai exit (Higashi-ōdōri 1-6-8); ~700 m from Quasta",
+        "booking": "Walk in. Weekdays 17:00–23:30, Sat–Sun 13:00–23:30 (Tabelog, Jun 2026)",
+        "stars": 0,
+        "dates": "Mon 1 Feb dinner option (Niigata itinerary)",
+        "notes": "Station branch (franchise) of the hanmi-age chain: half-chicken fried, steamed chicken and yakitori. Reviews praise the steamed chicken and soup; some find the fried chicken dry. Evidence: Tabelog 3.52, Google 3.6 (140). Tourist-friendliness 6/10: card OK, easy to order. Google's English name for this listing is wrong ('Teppankoubouhijiri'); the Japanese listing is this shop.",
+        "url": "https://www.google.com/maps?cid=14268693817693802434",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.0563037,
+          37.91632
+        ]
+      },
+      "properties": {
+        "id": "niigata-sado-benkei-bandai",
+        "name": "Sado Kaiten-zushi Benkei (Bandai City)",
+        "name_ja": "佐渡廻転寿司 弁慶 万代シティ店",
+        "category": "Food & drink",
+        "city": "Niigata",
+        "cost": "~¥3,000–5,000pp (Tabelog reviews)",
+        "access": "Bandai City, ~10 min walk from Niigata Stn; 2.1 km from the house",
+        "booking": "Walk in; expect a queue at peak times. 10:30–21:00 daily (Google). 20 seats: five 4-person booths plus counter",
+        "stars": 0,
+        "dates": "Mon 1 Feb dinner option (Niigata itinerary)",
+        "notes": "Sado Island's well-known conveyor-belt sushi chain, ordered from a touch panel. Six of us may split across two booths. Evidence: Tabelog 3.49, Google 3.6 (706). Tourist-friendliness 8/10: touch-panel ordering, card OK.",
+        "url": "https://www.google.com/maps?cid=7051869093255213117",
         "added": "2027-01-01"
       }
     },
