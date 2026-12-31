@@ -16,13 +16,11 @@ Tuesdays**.
 
 ---
 
-## A rough shape for the three days
+## The plan
 
-| Day | Suggestion |
-|---|---|
-| **Sun 31 Jan** (arrive) | Furumachi afternoon: Manga House drawing lesson + Dokaben statues → **Nerima Torichō course dinner** (17:00–18:00 seating) → Pageant of Lights. |
-| **Mon 1 Feb** | Morning **Kakuda-yama hike** (if the trail is clear) → **Sakura no Yu spa** → evening **Round1** or Pia Bandai / Furumachi food crawl. |
-| **Tue 2 Feb** (drive to Sendai) | **Hyōko swans** (9:00 or 11:00 feeding) → Yasuda Yogurt → **Agano River boat** + roadside-station lunch → on to Sendai. |
+**The day-by-day plan is in [niigata-itinerary.md](niigata-itinerary.md)** (Sun: Pia Bandai
+→ city → Nerima Torichō → Pageant of Lights; Mon: seaside morning → Round1 → mapo ramen).
+Everything below is the wider list of options it was built from.
 
 ---
 

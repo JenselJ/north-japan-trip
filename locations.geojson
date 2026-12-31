@@ -2820,7 +2820,7 @@
         "access": "Station South Exit & Keyaki-dori, 5 min from station",
         "booking": "None",
         "stars": 1,
-        "dates": "Any Niigata night — 2026–27 season runs 20 Nov 2026 – 14 Feb 2027",
+        "dates": "Sun 31 Jan ~20:00, after dinner (Niigata itinerary). 2026–27 season runs 20 Nov 2026 – 14 Feb 2027",
         "notes": "~200 zelkova trees, ~160,000 bulbs on Keyaki-dōri, station south side. Lit 17:00–24:10. Season confirmed on the prefecture's official event page (previously noted here as ending 31 Jan — that was wrong). Area pin anchored on the station south exit.",
         "url": "https://niigata-kankou.or.jp/event/detail_1858.html",
         "added": "2026-08-19"
@@ -2845,9 +2845,9 @@
         "access": "Inside CoCoLo Niigata, Niigata Station west connecting passage",
         "booking": "Not required — walk in",
         "stars": 1,
-        "dates": "",
+        "dates": "Sun 31 Jan 17:00, before dinner (Niigata itinerary)",
         "notes": "Sake tasting wall with ~100 Niigata breweries, self-serve by token. NOTE: there is a second Ponshukan at Echigo-Yuzawa Station — this feature is the Niigata Station one.",
-        "url": "https://www.ponshukan.com/niigata/",
+        "url": "https://www.google.com/maps?cid=4011428493525153067",
         "added": "2026-08-19"
       }
     },
@@ -2870,9 +2870,9 @@
         "access": "~¥210 bus from Niigata Stn, near the port",
         "booking": "Market walk-in; call ahead for big sit-down tables",
         "stars": 1,
-        "dates": "",
+        "dates": "Sun 31 Jan lunch, 13:00 (Niigata itinerary)",
         "notes": "Sea-of-Japan seafood market (winter = nodoguro, snow crab, buri). On-site restaurants + conveyor sushi. Good Feb 1 lunch or Feb 2 breakfast.",
-        "url": "https://www.bandai-nigiwai.jp/",
+        "url": "https://www.google.com/maps?cid=3245094026004741130",
         "added": "2026-08-19"
       }
     },
@@ -2920,9 +2920,9 @@
         "access": "Furumachi",
         "booking": "Walk-in; small & queue-prone — go early or split into 2 tables",
         "stars": 0,
-        "dates": "",
+        "dates": "Mon 1 Feb dinner, backup option (Niigata itinerary)",
         "notes": "Birthplace of tarekatsudon (thin cutlets in sweet soy-dashi tare). Niigata signature dish.",
-        "url": "https://www.tonkatsutaro.com/",
+        "url": "https://www.google.com/maps?cid=1748667236564059422",
         "added": "2026-08-19"
       }
     },
@@ -3095,9 +3095,9 @@
         "access": "~5 min walk from Niigata Stn (Matsuya Bldg 2F, Higashi-ōdōri 2-1-7)",
         "booking": "Reservation only — book the counter for 6. Seatings: Sat 17:00/20:00, Sun 17:00–18:00, Tue–Fri 18:00–19:00. Closed Mondays",
         "stars": 1,
-        "dates": "",
+        "dates": "Sun 31 Jan dinner, 17:30 (Niigata itinerary)",
         "notes": "The trip's non-raw-fish 'omakase': a chef-paced chicken course of skewers, tataki and sides on a 9-seat counter. Branch of Tokyo's hard-to-book Nerima Torichō. Evidence: Tabelog 3.73 and yakitori 百名店 every year 2023–2026. Only realistic slot is Sun 31 Jan (closed Mondays, and we leave for Sendai on Tue 2 Feb).",
-        "url": "https://tabelog.com/niigata/A1501/A150101/15020003/",
+        "url": "https://www.google.com/maps?cid=11029728939687438443",
         "added": "2026-12-27"
       }
     },
@@ -3195,9 +3195,9 @@
         "access": "Rte 116 near the Shinano River; free shuttle from Niigata Stn south exit",
         "booking": "Walk-in; phone ahead for bowling",
         "stars": 1,
-        "dates": "",
+        "dates": "Mon 1 Feb 12:00–15:00 (Niigata itinerary)",
         "notes": "Only R1 in the prefecture — Spo-Cha, bowling, karaoke, ~330 machines. Check Sun/Mon closing times. Fits Jan 31 / Feb 1.",
-        "url": "https://www.round1.co.jp/shop/tenpo/niigata-niigata.html",
+        "url": "https://www.google.com/maps?cid=12056016192529608230",
         "added": "2026-08-19"
       }
     },
