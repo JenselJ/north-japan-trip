@@ -67,6 +67,15 @@ rankings. **None of these are map pins yet.** "Tourist" is the /10 tourist-frien
 - **Cheesecake: nothing standout in Niigata.** The best options are a sake-bar cheesecake
   specialist and a ¥350 bake-shop slice (below). Fūka on the Tue drive
   ([restaurants guide](restaurants.md)) is still the better cheesecake stop.
+- **Cakes (sweep 1 Jan 2027): no 百名店 in the city.** The only Niigata Prefecture shop on
+  Tabelog's Sweets EAST lists is in Nagaoka, off our route. Lutécia (3.52) is still the top cake
+  shop. [DRESS MITA MASAKI LAB.](https://www.google.com/maps?cid=14285615324319496738) is
+  the best central option, but it's **open Sunday only** out of our days.
+- **Wagashi (sweep 1 Jan 2027):** Sasagawa Mochiya is still the pick. It's the only wagashi
+  百名店 in the prefecture (2023 and 2026). The best new find is
+  [Tanakaya Minato Kōbō](https://www.google.com/maps?cid=524084710427659686): a sasa-dango
+  factory shop with a **hands-on wrapping class for groups of 5–50**, so it doubles as an
+  activity. Book it at least 7 days ahead.
 
 **In the city**
 
@@ -81,7 +90,13 @@ rankings. **None of these are map pins yet.** "Tourist" is the /10 tourist-frien
 | | [Lutécia ルーテシア](https://www.google.com/maps?cid=17696769312162967261) | French cakes, macarons, café | Tabelog 3.52 (top cake shop in the city) | Price not confirmed | 9:30–18:00 | Parking · 20 seats | 7: cards OK, cake case | 3.3 km south |
 | | [&CAFE](https://www.google.com/maps?cid=1711537155230549076) | Niigata-fruit parfaits, fruit sandos | Tabelog 3.51 | Price not confirmed | **Daily 7:00–23:30** | None · 36 seats | 8: cards, picture menu, by the station | 2.6 km. After the Pageant of Lights |
 | | [Sabō Niteya 茶房 二兎屋](https://www.google.com/maps?cid=9177553504488668546) | Kakigori all year (azuki milk ~¥700) | Tabelog 3.51 | ~¥700 | Winter 11:30–17:30, **closed Wed** + irregular | None · **9 seats**, so split into two groups | 4: cash only, Japanese only | 1.4 km, Honchō market alley |
-| | [Sawayama さわ山](https://www.google.com/maps?cid=16109636547544475944) | Daifuku | Tabelog 3.53 | A few hundred yen | 8:00 till sold out, **closed Tue** | 2 cars · small eat-in | 4: cash/QR only | 1.2 km |
+| | [Sawayama さわ山](https://www.google.com/maps?cid=16109636547544475944) | Daifuku | Tabelog 3.53 | A few hundred yen | 8:00 till sold out, **closed Tue**. A 2022 tourism-blog note says "now Saturdays only", probably about its department-store stall; check | 2 cars · small eat-in | 4: cash/QR only | 1.2 km |
+| ★ | [Tanakaya Honten Minato Kōbō 田中屋本店 みなと工房](https://www.google.com/maps?cid=524084710427659686) | Sasa-dango, daifuku, and the **sasa-dango wrapping class** (5–50 people, 30–120 min, you pay the ingredient cost). You can also watch production through glass | Shōwa-era maker known locally as "the dango Tanakaya"; in the prefecture tourism site's sasa-dango feature. No useful Tabelog score | ¥300–500; class price not published | Daily 9:00–18:00 ✓ all three days. **Class: book ≥7 days ahead** by email (minatokoubou@dangoya.com) or phone | 14–15 cars · free tea and seats upstairs (per a 2022 article) | 7: big factory shop, email booking works through a translator | 1.7 km |
+| | [Hari-ito 御菓子司 はり糸](https://www.google.com/maps?cid=8467745608122526222) | Castella: plain, local-sake, matcha | Founded 1873; said to be the first shop in Niigata to bake castella. Tabelog 3.25 | Price not found | 9:30 daily, so Sun/Mon ✓, Tue too late | Contract parking · takeaway | 5: point at it | 1.1 km, Furumachi |
+| | [Maruya Honten 童心菓匠 丸屋本店](https://www.google.com/maps?cid=11138142531328193555) | Brown-sugar manjū steamed in the shop; eat it hot | Founded 1878; in the tourism site's Furumachi feature. Tabelog 3.12 | Price not found | 9:30–20:00, Sun/Mon ✓ | No parking · 6 chairs | 5: PayPay, no cards | 1.0 km, Furumachi |
+| | [Hyakka-en 百花園 本店](https://www.google.com/maps?cid=7860836616100598829) | Caramel yōkan, *Niigata kohaku* (crystallised agar sweets) | Founded 1882. Tabelog 3.20 | ¥1–2k (gift sizes) | Sun/Mon ✓; official site says **closed Tue** | Parking · takeaway | 5 | **0.8 km, the closest** |
+| | [Kanmi-dokoro Fujimoto 甘味処 ふじ元](https://www.google.com/maps?cid=16374297980674007539) | Pick-your-own dango, dango set + matcha ¥820 | New (Nov 2025), so no track record; prefecture tourism blog Feb 2026 | ¥820 | 11:00–17:00, Sun/Mon ✓, **closed Tue–Wed until April** | No parking · ~20 seats + 2F, **the best sit-down kanmi for 6** | 6: simple menu | 1.4 km, Kamifuru |
+| | [DRESS MITA MASAKI LAB.](https://www.google.com/maps?cid=14285615324319496738) | Cakes, known for its honey-lemon cake | Owner-chef from a five-star hotel, opened 2021. Tabelog 3.38, second in central Niigata after Lutécia | Under ¥1,000 | **Sun 11:00–18:00 only**: closed Mondays and the 1st/3rd Tuesday (2 Feb is the 1st) | No parking · takeaway | 7: modern, cards OK | 2.8 km, south of the station |
 | | [YASUDA YOGURT, CoCoLo](https://www.google.com/maps?cid=4696588355137200804) / [Un BOURBON](https://www.google.com/maps?cid=4622019664564492022) | Yogurt soft-serve; Bourbon's "Craft Lumonde", sold only here | Tabelog 3.58 / 3.42 | Small change | Station hours | Station parking | 9: station shops, cards | 2.6 km, Niigata Station |
 
 **On the Tue 2 Feb drive (Agano, by Lake Hyōko)**
@@ -90,12 +105,17 @@ rankings. **None of these are map pins yet.** "Tourist" is the /10 tourist-frien
 |---|---|---|---|---|---|---|---|
 | ★ | [GALVO](https://www.google.com/maps?cid=10827303877188752978) | *Suibara purin*: runny fresh-cream purin with bitter caramel | 40-year-old local pâtissier; the prefecture tourism blog calls it its must-have | Price not confirmed | 9:30–19:00 ✓ (closed Mon) | 4: local shop | 1.8 km from the swans. Eat it straight away: it melts |
 | ★ | Hikoya's 1 kg *Yokowatari purin*, at [Michi-no-eki Agano](https://www.google.com/maps?cid=9807023376362587172) | One 1 kg purin to split six ways | Made by an ~80-year-old kappō ([割烹 瓢家](https://www.google.com/maps?cid=10594565458357053481)), from eggs, milk and sugar only | ¥1,200 for the lot (2024), ~¥200 each | Roadside station 9:00–18:00 ✓ | 5: roadside station | ~6 km west of the swans. Stock varies, so phone first |
+| | [Mogamiya Kashiten 最上屋菓子店](https://www.google.com/maps?cid=7975540940776723380) | *Sankaku daruma monaka*: triangle daruma-shaped wafer filled with bean paste | ~120 years old per the prefecture tourism blog; G 4.4 (60). Thin evidence, no Tabelog listing | Price not confirmed | 9:00–18:30 ✓ | 4: small counter, Japanese only | Suibara, same town as GALVO. Takeaway |
 | | [Pompadour ポンパドール](https://www.google.com/maps?cid=6762445358160482138) | Jumbo parfait; hamburg steak for lunch | Long-running retro kissaten-restaurant, prefecture tourism blog | Price not confirmed | Hours not confirmed | 4 | 1.0 km from the swans. ~30 shared parking spaces |
 
 **Looked at, lower down:** [La Pâtisserie Plaisir](https://www.google.com/maps?cid=3051513572305684690)
 in Maki: its No. 1 seller is a fuwa-toro purin, plus a rare cheesecake (Tabelog 3.52). It's
 near the Kakuda-yama hike, but it's **closed Mondays**, our hike day. Cheese Garden (station)
-is a national chain.
+is a national chain. From the 1 Jan 2027 cakes/wagashi sweep:
+[Ama Taro 甘太郎](https://www.google.com/maps?cid=4557857126519232884) (taiyaki since 1962,
+Tabelog 3.39) is closed Sundays and the 1st Monday, so it only works Tue at 10:00 on the way out;
+[Patisserie Graine](https://www.google.com/maps?cid=4445401237649515213) (3.38, chocolate) is
+10 km out in Nishi-ku; Bandai Taiko is a mass-made souvenir, so buy it at the station if wanted.
 
 ## Anime
 

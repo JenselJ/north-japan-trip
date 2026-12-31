@@ -31,6 +31,8 @@ Each leg is **ranked best first**.
 **Watch-list finds from this sweep**
 - **Cheesecake:** [Fūka](https://www.google.com/maps?cid=17240997888463608557) (Nihonmatsu, 2 Feb) and [Fairy Tale](https://www.google.com/maps?cid=221756715036284266) (Kitakami, 4 Feb).
 - **Purin:** [Lake Hill Farm](https://www.google.com/maps?cid=260280535989566344) (Tōya, 8 or 11 Feb) and [Mother's+](https://www.google.com/maps?cid=898203472813991084) (Shiraoi, 11 Feb).
+- **Wagashi (2 Feb):** [Koike Kashiho](https://www.google.com/maps?cid=16557039431494825522) (Aizu, wagashi 百名店 2026), then [Hikoichi](https://www.google.com/maps?cid=9721328747277960538) or [Baisaō](https://www.google.com/maps?cid=453942795810084362) on arrival in Sendai. See the cakes & wagashi table under that leg.
+- **Cakes (2 Feb):** nothing beats Fūka on the drive; [9244](https://www.google.com/maps?cid=4416470244509941033) or [Kazunori Ikeda](https://www.google.com/maps?cid=10730256215511431515) near the Sendai stay.
 - **Yakiniku:** [Gyūshō Ogata](https://www.google.com/maps?cid=9889129922692185576) (Maesawa beef, 4 Feb), [Tankakutei](https://www.google.com/maps?cid=16324212090155474540) (Tankaku beef, 5 Feb), [Amano Family Farm](https://www.google.com/maps?cid=6160613027339962367) (Shiraoi wagyu, 11 Feb).
 - **Unagi:** [Ebiya](https://www.google.com/maps?cid=14381737505068728040) (Aizu-Wakamatsu, 2 Feb).
 - **Non-raw omakase:** none found on the drives.
@@ -68,6 +70,38 @@ Inawashiro about 12:00, Shiroishi about 14:15. 2 Feb is the 1st Tuesday of the m
 - [Kōhī-gura Nuri no Sato 珈琲藏ぬりの里](https://www.google.com/maps?cid=7376268386242543765): coffee and cake in an 1852 lacquerware storehouse, Kitakata. G 4.4. 47 seats, 17 parking spaces.
 - [Kashiwaya Shokudō 柏屋食堂](https://www.google.com/maps?cid=8921915959528417605): sauce-katsudon in Motomiya. 3.63; G 4.3. 90 seats. Tuesday is uncertain, and it's in a new building.
 - ⭐ Unagi: [Ebiya えびや](https://www.google.com/maps?cid=14381737505068728040): central Aizu-Wakamatsu, since 1902. 3.47. Lunch ~¥3,000–4,000. Tuesday ✓.
+
+### Cakes & wagashi on this leg (sweep 1 Jan 2027)
+
+All of these were checked as **open Tue 2 Feb** at the time we'd pass. Most are takeaway counters,
+so they're quick stops rather than meals. Off-route times are rough estimates.
+
+| | Place | Stretch | What to get | Why / evidence | ¥/head | Tue 2 Feb | Parking · eat-in | Tourist | Off route |
+|---|---|---|---|---|---|---|---|---|---|
+| ⭐ | [Koike Kashiho, Yanaizu main shop 小池菓子舗 柳津本店](https://www.google.com/maps?cid=16557039431494825522) | Aizu (~11:20) | *Awa-manjū*: millet mochi around red-bean paste, made on the spot | **The only Fukushima shop on the wagashi 百名店 list (2023 and 2026).** 3.58, the top wagashi shop in the prefecture; G 4.3 (978). The sweet dates back to 1818 | Small change per piece | 8:30–18:00 ✓ | yes · takeaway | 6: point and buy, cards/QR | ~10 min each way from Aizu-Bange IC |
+| | [Koike Kashiho, Iimoriyama branch](https://www.google.com/maps?cid=8740591798830559177) | Aizu | Same awa-manjū | 3.53; G 4.5 (164) | Same | 9:00–17:00 ✓ | yes | 6 | ~4 km from Aizu-Wakamatsu IC. The no-detour option |
+| | [Aizu Nagatoya 長門屋 本店](https://www.google.com/maps?cid=13574683653925267199) | Aizu | *Yōkan Fantasia "Fly Me to the Moon"*: a yōkan bar whose picture changes from dusk to full moon as you slice it | Founded 1848. Good Design Award 2017. 3.41; G 4.3 (230) | ¥3,500 a bar, shared ≈ ¥600 each | 9:30–17:00 ✓ (closed Sun) | 10 small-car spaces | 7: cards OK | ~4 km from the IC. [Nanukamachi branch](https://www.google.com/maps?cid=12366333452006504593) has a café |
+| | [Aizu Aoi Honten 会津葵本店](https://www.google.com/maps?cid=16121395243344002988) | Aizu | *Kasutean*: castella wrapped round bean paste | 3.41; G 4.4 (201) | Not confirmed | 10:00–18:00 ✓ | **no parking** · takeaway | 6 | Near the castle. Pairs with Mitsutaya and Nagatoya |
+| | [Tawaraya Kashiten 田原屋菓子店](https://www.google.com/maps?cid=12109061825347864783) | Kitakata | Bite-sized tea manjū | 3.34; G 4.2 (241) | Not confirmed | 9:00–18:00 ✓ | not confirmed | 4 | Only if lunch is Kitakata ramen |
+| | [Kashiwaya Honten 柏屋本店](https://www.google.com/maps?cid=5538264901933630415) | Kōriyama | *Usukawa manjū*, billed as one of Japan's "three great manjū" | Founded 1852. Famous rather than top-rated: 3.26; G 4.4 (256) | ~¥170 a bun | 10:00–19:00 ✓ | no parking (coin park) · rest space | 8: cards, used to visitors | ~15 min from Kōriyama IC. Or [Motomiya Kashiwaya](https://www.google.com/maps?cid=7715432473732679830), 2 km from Motomiya IC |
+| | Manjū-making class at [Kaisei Kashiwaya 開成柏屋](https://www.google.com/maps?cid=11146955527567208611) | Kōriyama | Make your own usukawa manjū | Kashiwaya's own class | ¥1,200 | Slots 13:00–16:00. **Max 4 per slot, so 6 of us need 2 slots.** Book by phone in Japanese | yes | 4: Japanese-only booking | ~4 km from Kōriyama IC; adds 1 h+. An activity, not just a snack |
+| | [Ootomo Pan Ten 大友パン店](https://www.google.com/maps?cid=5083366108094113510) | Kōriyama | *Cream box*: Kōriyama's milk-cream bread | 3.63, top of Fukushima's cake genre; bread 百名店 2022 and 2026; G 4.3 (1,186). Not the originator (Bakery Romio, 1976) | Not confirmed | 7:30–18:50 ✓ | yes · takeaway | 7: all cards | Near Kashiwaya, so one stop for both |
+| | [Tamashimaya 玉嶋屋](https://www.google.com/maps?cid=14491018483555584751) | Nihonmatsu (~13:30) | *Tama-yōkan*: yōkan sealed in a rubber ball that you pop with a toothpick | Edo-period shop, ball yōkan since 1937. 3.41; G 4.4 (419) | ~¥110 a piece (2012 price) | 7:45–18:00 ✓ | yes · takeaway | 5: cash/QR only | 1.5 km from Nihonmatsu IC. **Pairs with Fūka**, 20 min the other side of the IC |
+
+**Arriving in Sendai (check-in 16:00, Hachiman)**
+
+| | Place | What to get | Why / evidence | ¥/head | Tue 2 Feb | Parking · eat-in | Tourist | From the stay |
+|---|---|---|---|---|---|---|---|---|
+| ⭐ | [Kanmidokoro Hikoichi 甘味処 彦いち](https://www.google.com/maps?cid=9721328747277960538) | Zunda mochi ¥770–820, shiratama cream anmitsu ~¥700 | 3.70; wagashi/kanmi 百名店 2023 and 2026, sweets 百名店 earlier; G 4.4 (941) | ~¥800–1,000 | 11:00–17:30 ✓, **arrive by ~17:00**; usually a queue | contract parking · **60 seats** | 5: cash only, possible service fee | 2.0 km |
+| ⭐ | [Baisaō 御菓子司 賣茶翁](https://www.google.com/maps?cid=453942795810084362) | Seasonal *jōnamagashi* (fine fresh sweets) | **3.81, the top wagashi shop in Miyagi**; 百名店 2023 and 2026; G 4.4 (342) | ~¥1,000 | 9:30–18:00 ✓ (closed Mon) | 2 spaces · takeaway (tatami eat-in suspended) | 4: cash only, small | 1.4 km |
+| | [9244 九二四四](https://www.google.com/maps?cid=4416470244509941033) | Cakes made with Japanese ingredients | 3.50; G 4.2 (220) | <¥1,000 | 10:00–18:30 ✓ | coin parking · takeaway | 6: cards OK | 1.3 km |
+| | [Kazunori Ikeda Individuel, Jōzenji-dōri](https://www.google.com/maps?cid=10730256215511431515) | French cakes | 3.56. Its S-PAL station branch is sweets 百名店 2026 (3.81), ~4 km away | <¥1,000 | 11:00–20:00 ✓ | takeaway | 7 | 2.0 km |
+
+Skip on a Tuesday: **Murakamiya Mochiten** (Sendai's zunda-mochi classic, 3.71) is closed Mon–Tue;
+**Bonkura** (Sendai, sweets 百名店 2026) closes at 14:30; Tamazawa's winter *shimobashira*
+sells out early. Also closed Tue: Ohide Chaya and Saga Mochiya (Aizu), BILGO and Hinodeya
+(Inawashiro), Pâtisserie Hakuakan (Aizu, Mon–Tue). Nothing worth a stop in Inawashiro, Fukushima
+city or Shiroishi.
 
 **Closed on Tuesdays, so skipped:** Wende (Ashinomaki, 百名店), Kuimonoya La Neige and TARO
 CAFE (Inawashiro), Shigure-tei (Kitakata), Ensou (Tōgatta), Combirie and Shioya Tachibana
