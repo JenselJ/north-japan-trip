@@ -107,6 +107,27 @@ booking treated as compromised.
 | `.gitignore` | Keeps `bookings.private.md` untracked. |
 | `README.md` | Human-facing overview + live map URL. |
 | `guides/*.md` | Per-area written lists (e.g. `guides/niigata.md`): what we found, why, and a link for every item. Pins in a guide must match `locations.geojson`. |
+| `drafts/deck/` | The trip presentation deck. **Local only, not in git** (see "The trip deck" below). |
+
+## The trip deck (slides / presentation)
+
+There is **one deck for the whole trip**: `drafts/deck/index.html`, shown on a TV from the
+organiser's Mac. The organiser approved its design on 1 Jan 2027.
+
+Any request to update, extend or make "the deck", "the slides" or "the presentation"
+(for example once a new city's plan is written) means **add to this deck in its existing
+design**. Never start a new deck or a per-city file, and never restyle it unasked.
+
+- **Read `drafts/deck/README.md` first** and follow it. It has the steps for adding a
+  city, the data format, and the content, photo and design rules.
+- Content goes in `drafts/deck/itinerary/<city>.json` only. Nothing about a place is
+  written into the deck's HTML, CSS or JS.
+- Finish every change with `python3 drafts/deck/build.py --audit`. It must report no
+  problems and `0 flagged`. Then look at the changed slides before saying it's done.
+- The deck presents the plan as written. Don't invent facts to fill a slide: leave the
+  field empty and say what's missing.
+- `drafts/` is excluded from git on this Mac and holds third-party photos. Never commit
+  it, and never `git add -f` anything in it.
 
 ## Where we're staying — use it when picking places
 
