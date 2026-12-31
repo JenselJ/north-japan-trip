@@ -131,6 +131,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.9272488,
+          37.4976448
+        ]
+      },
+      "properties": {
+        "id": "aizu-wakamatsu-aizu-ichibankan",
+        "name": "Aizu Ichibankan (café in an 1884 clinic)",
+        "name_ja": "會津壹番館",
+        "category": "Food & drink",
+        "city": "Aizu-Wakamatsu",
+        "cost": "~¥1,000",
+        "access": "会津若松市中町4-18 (Nanokamachi); ~10–15 min from Aizu-Wakamatsu IC. A few free spaces (sources say 2–7), paid lots nearby",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Tue 2 Feb (Niigata → Sendai drive), alternative to TARO CAFE",
+        "notes": "Hidden/historic: kura-style Western building from 1884, the clinic where Noguchi Hideyo had his hand operated on; antique furniture, an old piano, small Noguchi museum upstairs (~¥200). Purin watch-list: sake-lees purin (酒粕プリン) cake set with matcha ice cream. Dutch cold-brew coffee. Cake and coffee, not lunch. Evidence: Google 4.2 (444); Rurubu and Hoshino Resorts features. Open daily 8:00–20:00, all year. Tourist-friendliness 6/10: on a tourist street, menu probably Japanese only.",
+        "url": "https://www.google.com/maps?cid=2909209725807768689",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.9137587,
           37.3669586
         ]
@@ -531,6 +556,56 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.7445845,
+          40.825552
+        ]
+      },
+      "properties": {
+        "id": "aomori-kissa-cleopatra",
+        "name": "Kissa Cleopatra (retro kissaten)",
+        "name_ja": "喫茶 クレオパトラ",
+        "category": "Food & drink",
+        "city": "Aomori",
+        "cost": "~¥700–1,200; apple pie ¥460",
+        "access": "青森市新町2-8-4; ~1.1 km from the Chūō house. Parking info conflicts, assume coin parking",
+        "booking": "Not required — walk in; 50 seats",
+        "stars": 0,
+        "dates": "Fri 5 – Sun 7 Feb (Aomori)",
+        "notes": "Hidden feel: ~45-year-old kissaten full of antiques; the seats at the back look onto a garden. Hot apple pie with ice cream ¥460 (Oct–May, so in season), house-baked scones and French toast, lunch. Evidence: Google 4.5 (333). Google: daily 9:00–16:00 (older listings say closed Mon). Tourist-friendliness 7/10: reviews mention many foreign visitors.",
+        "url": "https://www.google.com/maps?cid=11931670070743334470",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.7415349,
+          40.8271245
+        ]
+      },
+      "properties": {
+        "id": "aomori-kissa-marron",
+        "name": "Kissa Marron (retro kissaten, pumpkin purin)",
+        "name_ja": "喫茶マロン",
+        "category": "Food & drink",
+        "city": "Aomori",
+        "cost": "TBC",
+        "access": "Yasukata, Aomori; ~1.4 km from the Chūō house. Parking unverified",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Fri 5 – Sun 7 Feb (Aomori); opens 7:00, so it works before leaving on Sun 7 Feb",
+        "notes": "Purin watch-list: famous retro kissaten; a reviewer praises its pumpkin purin, sold only Sep–Mar (in season for us). No view. Evidence: Google 4.5 (1,211). 7:00–17:00, closed Wed. Tourist-friendliness 5/10 (estimate, not checked in detail): busy local kissaten, likely Japanese menu.",
+        "url": "https://www.google.com/maps?cid=8747218791629229095",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.7418707,
           40.7974468
         ]
@@ -724,6 +799,31 @@
         "notes": "Walk through a retired Seikan train ferry: bridge, engine room, train deck with real rolling stock. Winter 9:00–17:00, closed Mondays Nov–Mar. Funnel deck closed in winter. Next to Wa Rasse.",
         "url": "https://www.tohokukanko.jp/attractions/detail_1465.html",
         "added": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.4786714,
+          40.6557572
+        ]
+      },
+      "properties": {
+        "id": "fujisaki-shizuku-cafe",
+        "name": "SHIZUKU CAFE (orchard café, Mt Iwaki view)",
+        "name_ja": "SHIZUKU CAFE",
+        "category": "Food & drink",
+        "city": "Fujisaki",
+        "cost": "~¥1,500; coffee ¥500",
+        "access": "藤崎町藤崎高瀬78-1, among apple orchards; ~40 min drive from the Aomori house, on the way to Hirosaki. Parking on site",
+        "booking": "Only 12 seats — arrive at 11:00 opening",
+        "stars": 1,
+        "dates": "Sat 6 Feb (Hirosaki day)",
+        "notes": "View and hidden: small timber house (2021) on a mound under a zelkova tree in apple orchards; Mt Iwaki through a window by the counter; covered by TECTURE MAG. Real lunch sets (e.g. pork steak with rice, soup, salad, drink), Japanese-style parfaits. Purin watch-list: homemade purin. Evidence: Google 4.5 (170). Sat 11:00–17:00; closed Wed–Thu (one source: Wed and holidays). Tourist-friendliness 4/10: rural, run by a couple, Japanese menu.",
+        "url": "https://www.google.com/maps?cid=9669545669548574285",
+        "added": "2026-12-31"
       }
     },
     {
@@ -1206,6 +1306,81 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.7224171,
+          41.7572674
+        ]
+      },
+      "properties": {
+        "id": "hakodate-cafe-laminaire",
+        "name": "Café Laminaire (Tsugaru Strait view)",
+        "name_ja": "カフェ ラミネール",
+        "category": "Food & drink",
+        "city": "Hakodate",
+        "cost": "¥1,400–2,000",
+        "access": "函館市宝来町14-31, 2nd floor; ~5 min drive (1.3 km) from Hatagoya Motomachi. 10 free spaces",
+        "booking": "Not required — walk in; best seats are window counters, so 7 may split",
+        "stars": 1,
+        "dates": "Sun 7 Feb afternoon or Mon 8 Feb from 11:00 (Hakodate) — closed Wed–Thu in winter",
+        "notes": "View and hidden: glass walls over the Tsugaru Strait (the Shimokita Peninsula on clear days), up a staircase in a quiet residential street at the foot of Mt Hakodate; open since 1998. French-toast set or dessert platter with a drink ¥1,400; weekly lunch plate and pasta (food LO 14:30). Evidence: Google 4.3 (168); Rurubu (Nov 2024) and Mapple. Dec–Mar 11:00–17:00, closed Wed and Thu. Tourist-friendliness 5/10: small and owner-run, Japanese menu likely, card unconfirmed.",
+        "url": "https://www.google.com/maps?cid=14661803858065113498",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.7109285,
+          41.7642556
+        ]
+      },
+      "properties": {
+        "id": "hakodate-saboh-kikusen",
+        "name": "Saboh Kikusen (1921 tatami-room café)",
+        "name_ja": "茶房 菊泉",
+        "category": "Food & drink",
+        "city": "Hakodate",
+        "cost": "Dango set ¥1,380; cream soda ~¥650",
+        "access": "函館市元町14-5, ~60 m from Hatagoya Motomachi — walk. No own parking",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Mon 8 Feb from 10:00, before check-out (Hakodate)",
+        "notes": "Hidden/retro: a Taishō-era (1921) house with shoes-off tatami rooms. Grill-your-own dango set, old-style cream soda. Evidence: Google 4.5 (669). 10:00–17:00; Mapple says closed Thu. Fits 7 on tatami. Tourist-friendliness 7/10: many reviews from foreign visitors.",
+        "url": "https://www.google.com/maps?cid=8482798572714727440",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.716556,
+          41.7667089
+        ]
+      },
+      "properties": {
+        "id": "hakodate-snaffles-kanemori",
+        "name": "Snaffle's Kanemori (Catch the Cheese soufflé)",
+        "name_ja": "スナッフルス 金森洋物館店",
+        "category": "Food & drink",
+        "city": "Hakodate",
+        "cost": "TBC",
+        "access": "Kanemori red-brick warehouses; ~0.6 km from Hatagoya Motomachi — walk",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Sun 7 – Mon 8 Feb (Hakodate)",
+        "notes": "Cheesecake watch-list: Hakodate brand famous for its 'Catch the Cheese' cheese soufflé. A shop, not a view or hidden café. Evidence: Google 4.2 (944). 9:30–19:00. Tourist-friendliness 8/10 (estimate): tourist shop in the warehouse district.",
+        "url": "https://www.google.com/maps?cid=9438686763708705286",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.719269,
           41.824326
         ]
@@ -1446,9 +1621,34 @@
         "booking": "Walk-in (560 seats)",
         "stars": 1,
         "dates": "Reportedly closed Wednesdays — confirm; ~11:00–18:30",
-        "notes": "Showa-retro cafeteria; 25 cm 10-tier soft serve eaten with chopsticks. Also a Miyazawa Kenji / Shohei Ohtani spot.",
-        "url": "",
+        "notes": "Showa-retro cafeteria; 25 cm 10-tier soft serve eaten with chopsticks. Also a Miyazawa Kenji / Shohei Ohtani spot. Check before going: as of 31 Dec 2026 Google shows it closed Wed–Fri, which would rule out Thu 4 and Fri 5 Feb.",
+        "url": "https://www.google.com/maps?cid=5270773668814395706",
         "added": "2026-08-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.1175106,
+          39.387545
+        ]
+      },
+      "properties": {
+        "id": "hanamaki-saryo-kadan",
+        "name": "Saryo Kadan (1927 villa café, Kenji garden)",
+        "name_ja": "茶寮 かだん（旧橋本家別邸）",
+        "category": "Food & drink",
+        "city": "Hanamaki",
+        "cost": "TBC (coffee, sweets; lunch by reservation)",
+        "access": "花巻市花城町11-12; ~15–20 min drive from Kashoen. Parking unverified",
+        "booking": "Recommended — phone in Japanese; lunch by reservation only; about 10 groups max",
+        "stars": 1,
+        "dates": "Fri 5 Feb from 10:00, before driving to Aomori — closed Thu",
+        "notes": "Hidden: 1927 villa of the Hashimoto family (Miyazawa Kenji's second cousins); a flower bed Kenji designed survives in the garden; private rooms with jazz on vintage speakers. Hand-drip coffee, matcha, the cider Kenji loved, crown-melon gelato. Evidence: Google 4.6 (194), the best-rated café in Hanamaki. Closed Thu; may close at short notice during farm work. Tourist-friendliness 3/10: phone booking, Japanese only.",
+        "url": "https://www.google.com/maps?cid=16980332445552019959",
+        "added": "2026-12-31"
       }
     },
     {
@@ -1499,6 +1699,31 @@
         "notes": "Heian-era Pure Land pond-garden — beautiful and near-empty snowed-in in Feb.",
         "url": "",
         "added": "2026-08-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.5537639,
+          40.5898349
+        ]
+      },
+      "properties": {
+        "id": "hirakawa-daikoji-cafe",
+        "name": "Daikoji Café (converted bathhouse)",
+        "name_ja": "大光寺カフェ",
+        "category": "Food & drink",
+        "city": "Hirakawa",
+        "cost": "~¥1,000–1,500 (estimate)",
+        "access": "平川市大光寺一滝本112-1; ~45–50 min drive from the Aomori house, ~20 min past Hirosaki. Car park on site",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Sat 6 Feb (Hirosaki day)",
+        "notes": "Hidden and unusual: a former onsen bathhouse with the tiled floors, stone tubs and washing stations kept. Fruit parfaits (the Mont Blanc parfait is praised), crêpes, tarts, homemade cassis soda. Evidence: Google 4.7 (103); Aomori prefectural tourism feature. Sat 10:30–18:00; closed Wed–Thu. Seat count unknown. Tourist-friendliness 5/10: Japanese, but featured by the prefecture.",
+        "url": "https://www.google.com/maps?cid=5404716330888989512",
+        "added": "2026-12-31"
       }
     },
     {
@@ -1806,6 +2031,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.1096571,
+          37.5335427
+        ]
+      },
+      "properties": {
+        "id": "inawashiro-taro-cafe",
+        "name": "TARO CAFE (lake-view café)",
+        "name_ja": "タロカフェ",
+        "category": "Food & drink",
+        "city": "Inawashiro",
+        "cost": "¥1,000–2,000",
+        "access": "猪苗代町堅田入江村前704-3, on Route 49 by the lake; ~10 min from Inawashiro-Bandaikōgen IC (Ban-etsu Expwy). 15 parking spaces",
+        "booking": "Walk in; parties of 5+ may be split across tables",
+        "stars": 1,
+        "dates": "Tue 2 Feb (Niigata → Sendai drive)",
+        "notes": "View café: big windows straight onto Lake Inawashiro. About 8 homemade cakes, seasonal fruit waffles, hot sandwiches, house-roasted coffee in a pot. Evidence: Google 4.3 (908); Rurubu and kinarino features. 11:00–17:00 (LO 16:00), closed Wed; open through winter. Look for the 'DEN DEN COFFEE' sign: car navigation sometimes misroutes, and the site warns of icy roads. Tourist-friendliness 6/10: order and pay at the counter, point at the cake case, many foreign reviews; card unconfirmed.",
+        "url": "https://www.google.com/maps?cid=13389100182933150778",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.1460855,
           37.4983353
         ]
@@ -1824,6 +2074,31 @@
         "notes": "Migratory whooper swans wintering against Mt. Bandai — 20-min photo stop basically on the expressway. Sora no Manimani model location. Pinned to Shidahama (志田浜), the usual viewing beach, not the lake centroid.",
         "url": "",
         "added": "2026-08-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.1230596,
+          39.1950285
+        ]
+      },
+      "properties": {
+        "id": "kanegasaki-omatsuzawa-samurai-house",
+        "name": "Samurai House Ōmatsuzawa (café in a samurai residence)",
+        "name_ja": "侍屋敷 大松沢家",
+        "category": "Food & drink",
+        "city": "Kanegasaki",
+        "cost": "¥1,500+",
+        "access": "金ケ崎町西根達小路2-2, samurai-house district; est. 10–15 min off the Tōhoku Expwy (Mizusawa/Kitakami-area exits). Parking unverified",
+        "booking": "Busy at lunch; check Instagram (samuraiyasiki_oomatuzawake) for a table for 6",
+        "stars": 0,
+        "dates": "Thu 4 Feb (Sendai → Hanamaki drive)",
+        "notes": "Hidden: café-restaurant in a samurai residence in Kanegasaki's protected samurai-house district, looking over a garden with a mound and stone walls. Dutch-baby pancake, Japanese chestnut Mont Blanc, coffee, lunches (¥1,500–4,500). Evidence: Google 4.2 (247). Closed Mon; Thu 10:00–15:00. Tourist-friendliness 4/10: rural, menu probably Japanese only.",
+        "url": "https://www.google.com/maps?cid=5484874135174295490",
+        "added": "2026-12-31"
       }
     },
     {
@@ -1924,6 +2199,31 @@
         "notes": "10+ oyster dishes + ~20 Miyagi sakes at Matsushima Rikyū. Long run = reliably on your dates, unlike the one-day Kaki Matsuri (first Sun of Feb).",
         "url": "",
         "added": "2026-08-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.053973,
+          38.3666519
+        ]
+      },
+      "properties": {
+        "id": "matsushima-cafe-le-roman",
+        "name": "Café le Roman (Matsushima Bay view)",
+        "name_ja": "カフェ ル・ロマン",
+        "category": "Food & drink",
+        "city": "Matsushima",
+        "cost": "¥1,000–2,000",
+        "access": "松島町松島字犬田10-174, in Saigyō-modoshi-no-Matsu park; ~40 min drive from the Hachiman house. Park car park (entrance hard to spot)",
+        "booking": "Not required — walk in",
+        "stars": 1,
+        "dates": "Wed 3 Feb (Sendai) — closed Tue",
+        "notes": "View café, the closest match to Belk: a two-floor glass café on a hill looking over the whole of Matsushima Bay and its islands, with a balcony. Croque monsieur, fig parfait, winter-only tarte tatin (Oct–Mar). Evidence: Google 4.4 (1,054); Visit Miyagi calls it one of the finest views of the bay. Closed Tue; Wed 11:00–17:00 (shorter Thu–Fri). Seat count unpublished; two floors off-season should take 6. Tourist-friendliness 6/10: foreign-language menu, walk-in, cash only.",
+        "url": "https://www.google.com/maps?cid=43322924724448575",
+        "added": "2026-12-31"
       }
     },
     {
@@ -2199,6 +2499,31 @@
         "notes": "Cafe + crafts in an 1891 former fire station; near the old Gozaku (ござ九) merchant district. ~120 m from the Iwate Bank Red Brick Building, so they pair on one walk.",
         "url": "",
         "added": "2026-08-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.1550865,
+          39.7011963
+        ]
+      },
+      "properties": {
+        "id": "morioka-fukakusa",
+        "name": "Fukakusa (ivy-covered riverside kissaten)",
+        "name_ja": "ふかくさ",
+        "category": "Food & drink",
+        "city": "Morioka",
+        "cost": "Cake set ~¥800",
+        "access": "盛岡市紺屋町1-2, on the Nakatsu River behind the Iwate Bank Red Brick building; 15–20 min off the Tōhoku Expwy. No own parking, use coin parking",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Fri 5 Feb (Hanamaki → Aomori drive)",
+        "notes": "View and hidden: ivy-covered house with window seats over the Nakatsu River; reviewers call it Ghibli-like. Cake set, apple tart; snacks only, so plan lunch elsewhere. Same street as Konyacho Banya. Evidence: Google 4.2 (210); co-trip, Kinarino, Mapple. Google says Fri 11:30–20:00; older sources say irregular holidays. Small room; 6 should fit off-peak. Tourist-friendliness 4/10: small Japanese-only kissaten.",
+        "url": "https://www.google.com/maps?cid=14318941618721147907",
+        "added": "2026-12-31"
       }
     },
     {
@@ -2781,6 +3106,56 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          138.9751672,
+          37.8932351
+        ]
+      },
+      "properties": {
+        "id": "niigata-jeli-cafe",
+        "name": "jeli cafe (sea-view café)",
+        "name_ja": "ジェリカフェ",
+        "category": "Food & drink",
+        "city": "Niigata",
+        "cost": "~¥1,000–1,500 (estimate)",
+        "access": "新潟市西区松海が丘4-5-3, above Aoyama beach; ~20 min drive from the Futaba-chō house. Small car park, share cars",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Sun 31 Jan or Mon 1 Feb (Niigata)",
+        "notes": "View: the Sea of Japan through the windows; terrace, private room and sofa seats. Vegetable curry set (limited numbers), seasonal fruit sandwiches. Evidence: Google 4.0 (332); Niigata tourism blog (2020). Google shows 11:00–17:00 daily; winter hours for our dates unconfirmed. Group of 6 probably fine (private room), unconfirmed. Tourist-friendliness 5/10: small local place, order at the counter.",
+        "url": "https://www.google.com/maps?cid=6232371169105535730",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.1482726,
+          37.9507339
+        ]
+      },
+      "properties": {
+        "id": "niigata-pino",
+        "name": "French Curry & Sweets Pino (river-view, hidden)",
+        "name_ja": "フレンチカレーとお菓子の店Pino",
+        "category": "Food & drink",
+        "city": "Niigata",
+        "cost": "¥1,000–2,000",
+        "access": "新潟市北区松浜本町1-13-6, on the Araigō River near the Agano mouth; ~20–25 min drive from the house. Hidden car park, hard to find; no street parking",
+        "booking": "Book a table for 6 via Instagram (Japanese)",
+        "stars": 0,
+        "dates": "Sun 31 Jan or Mon 1 Feb lunch (Niigata)",
+        "notes": "View and hidden: small owner-run shop with a long window over the river; planes from Niigata Airport pass overhead; reviewers say it's hard to find. Wagyu beef curry, lobster and game curries. Purin watch-list: homemade purin is its most popular item on Google. Evidence: Google 4.2 (80); Toyoko Niigata feature (Oct 2023). Lunch only (~11:00–15:00); closing days posted monthly on Instagram. Tourist-friendliness 3/10: tiny, Japanese only, Instagram booking; owner replies warmly to reviews.",
+        "url": "https://www.google.com/maps?cid=11767623418128962311",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           138.8316581,
           37.7601141
         ]
@@ -3206,6 +3581,106 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          141.1611121,
+          42.9729715
+        ]
+      },
+      "properties": {
+        "id": "sapporo-cafe-gakenoue",
+        "name": "Cafe Gakenoue (cliff-top café, Jōzankei)",
+        "name_ja": "カフェ崖の上",
+        "category": "Food & drink",
+        "city": "Sapporo",
+        "cost": "~¥1,000–1,500 (estimate)",
+        "access": "Jōzankei Onsen, Minami-ku; on the mountain route via Nakayama Pass, ~1h45 from Tōya, then ~45 min to the Sapporo stay. Free parking (2–10 spaces, sources differ)",
+        "booking": "Phone first (Japanese); winter may be weekends/holidays only",
+        "stars": 0,
+        "dates": "Thu 11 Feb (Tōya → Sapporo drive, public holiday)",
+        "notes": "View and hidden: cliff-top house ~40 m above the Shirai river, big windows into the gorge and forest, a glass-floor seat over the stream. Home-made cakes incl. baked cheesecake, zenzai, coffee. Evidence: Google 3.7 (482), middling; Retty 82% recommend. Closed Mon; Tue–Sun 10:00–17:00, but some listings say winter weekends/holidays only (11 Feb is a holiday). No children under junior-high age. Tourist-friendliness 3/10: Japanese only, small, house rules.",
+        "url": "https://www.google.com/maps?cid=4174001637989547853",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.3186157,
+          43.0532929
+        ]
+      },
+      "properties": {
+        "id": "sapporo-morihiko-honten",
+        "name": "Morihiko main store (1952 wooden-house café)",
+        "name_ja": "森彦 本店",
+        "category": "Food & drink",
+        "city": "Sapporo",
+        "cost": "~¥1,200–1,500; gâteau fromage ¥462, blend ¥748",
+        "access": "中央区南2条西26丁目2-18, Maruyama back street; ~12 min drive (3.7 km) from Hotel Wheat Wacca. 10 spaces shared with other Morihiko shops",
+        "booking": "No reservations — walk in; 5 may wait or split floors",
+        "stars": 1,
+        "dates": "Thu 11 – Sat 13 Feb (Sapporo)",
+        "notes": "Hidden: 1952 wooden house in a residential back street with a wood stove, antiques and creaky floors; upstairs windows onto greenery, with a feeder for birds and squirrels. Cheesecake watch-list: gâteau fromage (soufflé-like, lightly salted base) ¥462. Evidence: Tabelog Cafe 百名店 2025 (EAST), the only Hokkaido café on it; Google 4.4 (1,790). 9:00–19:00, no regular closing day. Morihiko is a local group, but this is the original house. Tourist-friendliness 6/10: used to visitors, walk-in; English menu unconfirmed.",
+        "url": "https://www.google.com/maps?cid=5200756221303637729",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.3575695,
+          43.0187828
+        ]
+      },
+      "properties": {
+        "id": "sapporo-aile-cafe",
+        "name": "aile cafe (9th-floor view, purin)",
+        "name_ja": "aile cafe",
+        "category": "Food & drink",
+        "city": "Sapporo",
+        "cost": "~¥1,300–1,800; purin ¥650",
+        "access": "豊平区平岸1条20丁目9-11 E-Build 9F; ~8 min drive (2.6 km) from Hotel Wheat Wacca. 5 spaces (fill up)",
+        "booking": "Not required — walk in; 25 seats",
+        "stars": 0,
+        "dates": "Thu 11 – Sat 13 Feb (Sapporo)",
+        "notes": "View: the whole top floor, looking over Mt Moiwa, Munich Bridge and the Toyohira river. Purin watch-list: firm sugar-beet purin ¥650 (the signature), purin à la mode; also rich cheesecake and parfaits. Evidence: Google 3.8 (112), the weakest Sapporo pick; macaro-ni feature. Google: 11:00–18:00 daily; an older listing says irregular closures, so check Instagram @aile__cafe. Tourist-friendliness 5/10.",
+        "url": "https://www.google.com/maps?cid=9890081485380792213",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.3240461,
+          43.0318424
+        ]
+      },
+      "properties": {
+        "id": "sapporo-miyakoshiya-high-grown",
+        "name": "Miyakoshiya Coffee High Grown Cafe (night city view)",
+        "name_ja": "宮越屋珈琲 high grown cafe",
+        "category": "Food & drink",
+        "city": "Sapporo",
+        "cost": "~¥800–1,200 (estimate)",
+        "access": "中央区伏見3-15-20 3F, Moiwa hillside; ~10 min drive (3.2 km) from Hotel Wheat Wacca. Free parking",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "An evening, Thu 11 – Sat 13 Feb (Sapporo)",
+        "notes": "View: 3rd-floor room over the city, likened to a painting at night by the Sapporo tourism site. Classic Sapporo deep-roast, nel-drip coffee. Evidence: Google 4.4 (286). 15:00–01:00 daily, so an evening pick. Miyakoshiya is a local chain; smoking may be allowed (unverified). Tourist-friendliness 4/10.",
+        "url": "https://www.google.com/maps?cid=2431367465939317952",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.852173,
           38.273861
         ]
@@ -3449,6 +3924,56 @@
         "notes": "Bamboo-leaf fish cake; grab the famous hyōtan-age (kamaboko \"corndog\") off the street counter. Pinned to 本店 (中央2-3-18); there are branches in Miyagino, Izumi and Matsushima.",
         "url": "",
         "added": "2026-08-19"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.8695497,
+          38.2548985
+        ]
+      },
+      "properties": {
+        "id": "sendai-cafe-mozart-atelier",
+        "name": "Cafe Mozart Atelier (riverside basement café)",
+        "name_ja": "モーツァルト アトリエ",
+        "category": "Food & drink",
+        "city": "Sendai",
+        "cost": "¥1,000–2,000",
+        "access": "仙台市青葉区米ケ袋1-1-13 高田ビル B1; ~10 min drive from the Hachiman house. 3–4 shared spaces, use coin parking",
+        "booking": "Not required — walk in; may be a wait",
+        "stars": 0,
+        "dates": "Tue 2 Feb before 17:30, or Thu 4 Feb before driving north (Sendai)",
+        "notes": "Hidden: down to a basement full of mismatched retro furniture and classical music; a small tree-shaded terrace sits on a bend of the Hirose River. Bagel open sandwiches, keema curry, cakes incl. baked cheesecake. Evidence: Google 4.1 (598); co-trip feature. Open daily 11:00–17:30 (occasionally closed for private events). Tourist-friendliness 6/10: many English reviews, relaxed walk-in; card unconfirmed.",
+        "url": "https://www.google.com/maps?cid=11354258142975410388",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.7342965,
+          38.2203687
+        ]
+      },
+      "properties": {
+        "id": "sendai-akiu-sha",
+        "name": "Akiu-sha (farmhouse café, Akiu)",
+        "name_ja": "アキウ舎",
+        "category": "Food & drink",
+        "city": "Sendai",
+        "cost": "Lunch ~¥1,300; Basque cheesecake ¥500",
+        "access": "仙台市太白区秋保町湯元除9-4, Akiu Onsen; ~25–30 min drive from the house. Free parking (15–23 spaces)",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Wed 3 Feb (Sendai) — closed Tue",
+        "notes": "Hidden: renovated kominka over 160 years old with herb garden, old well, garden and terrace seats. Cheesecake watch-list: homemade Basque cheesecake ¥500. Evidence: Google 3.9 (609), the weakest of the Sendai picks; Rurubu feature. 11:00–17:00, closed Tue. Tourist-friendliness 5/10: menu probably Japanese only, relaxed and popular.",
+        "url": "https://www.google.com/maps?cid=14158870103227207300",
+        "added": "2026-12-31"
       }
     },
     {
@@ -3881,6 +4406,56 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.8297526,
+          42.645221
+        ]
+      },
+      "properties": {
+        "id": "toyako-yucana",
+        "name": "yucana (lakeside café)",
+        "name_ja": "yucana",
+        "category": "Food & drink",
+        "city": "Toyako",
+        "cost": "~¥1,500–2,000; pho ¥800, cakes ¥480",
+        "access": "洞爺湖町洞爺町146-6, north shore; ~15–20 min drive (9 km) from Kamonoya Toya INN. Free parking",
+        "booking": "Not required — walk in; small, may wait outside",
+        "stars": 1,
+        "dates": "Tue 9 or Wed 10 Feb (Lake Tōya)",
+        "notes": "View: right on the lake shore. Vietnamese–Japanese: chicken pho, dirty chai, cakes. Cheesecake watch-list: the Basque cheesecake is singled out in reviews, one calling it the best they'd ever had. Evidence: Google 4.5 (220); Mapple feature. 12:00–16:00 on Mon, Tue, Wed and Sat; running through winter. Tourist-friendliness 8/10: English menu, the owner speaks English.",
+        "url": "https://www.google.com/maps?cid=207760215256245647",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.786491,
+          42.6155325
+        ]
+      },
+      "properties": {
+        "id": "toyako-lake-hill-farm",
+        "name": "Lake Hill Farm (hilltop farm café, Mt Yōtei view)",
+        "name_ja": "レークヒル・ファーム",
+        "category": "Food & drink",
+        "city": "Toyako",
+        "cost": "TBC (gelato, café dishes)",
+        "access": "洞爺湖町花和127, on Route 230; ~12 min drive (6.5 km) from the stay. Large car park",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Tue 9 – Wed 10 Feb, or a first stop on Thu 11 Feb (Route 230 is the mountain route to Sapporo)",
+        "notes": "View: hilltop dairy farm looking across snowfields to Mt Yōtei and the Niseko range. Farm-milk gelato (~20 flavours); the café has curry, pizza, homemade purin (purin watch-list lead) and choux. Evidence: Google 4.4 (3,894). Gelato shop open daily 9:00–17:00; the café itself may be closed until end of Feb (it was in 2023), so check. Tourist-friendliness 8/10.",
+        "url": "https://www.google.com/maps?cid=260280535989566344",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.7598422,
           42.5922711
         ]
@@ -4156,6 +4731,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.8214005,
+          42.5649325
+        ]
+      },
+      "properties": {
+        "id": "toyako-onsen-sangaku-kissa",
+        "name": "Sangaku Kissa (cosy kissa by the stay)",
+        "name_ja": "山岳喫茶",
+        "category": "Food & drink",
+        "city": "Toyako Onsen",
+        "cost": "~¥1,000–1,500; gratin ¥800",
+        "access": "洞爺湖温泉40-21; 240 m walk from Kamonoya Toya INN",
+        "booking": "Not required — walk in; few seats, 5 is tight",
+        "stars": 0,
+        "dates": "Tue 9 – Wed 10 Feb (closed Thu)",
+        "notes": "Hidden-ish: small cosy kissa, no lake view. House-roasted coffee, sandwiches on homemade bread, gratin, curry, cakes. Evidence: Google 4.6 (296). 10:00–16:00, closed Thu (Hot Pepper). Tourist-friendliness 7/10: popular with foreign visitors.",
+        "url": "https://www.google.com/maps?cid=2488589305147156919",
+        "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.8178128,
           42.5653933
         ]
@@ -4349,6 +4949,31 @@
         "notes": "Aomori-todomatsu firs frozen into \"snow monsters\" (樹氷). Two-stage ride: 山麓 → 樹氷高原 → 地蔵山頂. The monsters are at the SUMMIT — the cheaper ¥2,200 ticket stops at the mid-station and does not reach them. Pin = 山麓 (base) station; the summit station is 3.5 km ESE. Sightseeing, not skiing. DOES NOT pair with Zaō Fox Village: that is on the Miyagi side and the 蔵王エコーライン linking them shuts all winter (last season Nov 4 – Apr 24), so the two are a long detour apart via Sendai. Night 樹氷ライトアップ runs some evenings but the operator had not published travel-year dates when this was added — call 023-694-9518. Same city as Yamadera.",
         "url": "",
         "added": "2026-09-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.6745636,
+          41.9808256
+        ]
+      },
+      "properties": {
+        "id": "onuma-country-kitchen-wald",
+        "name": "Country Kitchen WALD (log-house café)",
+        "name_ja": "カントリーキッチンWALD",
+        "category": "Food & drink",
+        "city": "Ōnuma",
+        "cost": "~¥1,500–2,500 (estimate)",
+        "access": "七飯町大沼町301-3, beside Ōnuma-kōen Stn; on the route, ~45 min from Motomachi. Parking just past the shop",
+        "booking": "Phone to book a table for 7 (Japanese)",
+        "stars": 0,
+        "dates": "Mon 8 Feb lunch (Hakodate → Tōya drive)",
+        "notes": "Hidden: log house in the Ōnuma woods with a wood stove. Seasonal plate of local vegetables, grilled onglet, house hamburg steak, curry, pizza. Evidence: Google 4.5 (214). Winter 11:00–14:00, closed Tue–Thu, so Monday works; its winter break (late Nov–mid Dec) is over by February. Tourist-friendliness 4/10: Japanese only, phone booking.",
+        "url": "https://www.google.com/maps?cid=8952288405069581617",
+        "added": "2026-12-31"
       }
     },
     {
