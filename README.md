@@ -23,7 +23,8 @@ python3 -m http.server 8899
 then open <http://localhost:8899/>.
 
 Written lists per area, with the reasoning and a link for every item, live in `guides/`.
-So far: [`guides/niigata.md`](guides/niigata.md), [`guides/aomori.md`](guides/aomori.md).
+So far: [`guides/niigata.md`](guides/niigata.md), [`guides/aomori.md`](guides/aomori.md),
+[`guides/restaurants.md`](guides/restaurants.md) (chef-driven restaurants along the whole route).
 
 Conventions for adding places — the property schema, the fixed category list, and the
 rule that coordinates must always be looked up rather than guessed — are in `CLAUDE.md`.
