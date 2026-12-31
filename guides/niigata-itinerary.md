@@ -16,21 +16,19 @@ The full list of options is in [niigata.md](niigata.md).
 | **12:00** | Land | [Niigata Airport](https://www.google.com/maps?cid=14986872693095845177) | 7 km from the house. |
 | **12:00–13:00** | Pick up the car | Airport rental desks | |
 | **13:00** | Lunch at the seafood market | [Pia Bandai](https://www.google.com/maps?cid=3245094026004741130) | Market stalls plus sit-down restaurants and conveyor sushi. Winter fish: nodoguro, snow crab, buri. Big car park. ~20 min from the airport. Tourist 7: busy market, point and buy. |
-| **14:00–16:30** | Explore the city + shopping | Bandai (around Pia Bandai) and Furumachi | Open slot. Anime options nearby: [Manga House](https://house.nmam.jp/) (free walk-in drawing lessons, closed Wed) and the Dokaben statues next to it. Check-in opens at 15:00 if we want to drop bags at the house. |
-| **16:30** | Suruga-ya *(moved here, see below)* | [Suruga-ya Niigata Ekinan](https://www.google.com/maps?cid=3919248237202841749) | Second-hand anime, games and figures. B1 of the Plaka 1 building, inside Junkudō. 10:00–21:00, so it's shut by the time dinner ends. Tourist 7: big chain, browse freely. |
-| **17:00** | Sake vending machines *(moved before dinner)* | [Ponshukan Niigata Station](https://www.google.com/maps?cid=4011428493525153067) | The wall of coin-operated tasting machines. **Tasting closes 20:30 (last entry 20:15)**, so after dinner is too late. ~¥500 for 5 coins. Station building, 400 m from dinner. Tourist 9: machines, no Japanese needed. |
-| **17:30–~20:00** | ★ Dinner: yakitori omakase | [Nerima Torichō Niigata](https://www.google.com/maps?cid=11029728939687438443) | Chef-paced jidori course, **~¥6,000–8,000 per head**. Tabelog 3.73, yakitori 百名店 2023–26. **Reservation only, min. 4 people, fixed start times. The course runs 2–2.5 h.** Closed Mondays, so tonight is the only night. Tourist 6: online booking, set course so no ordering. |
-| **~20:00** | ★ Pageant of Lights | [NIIGATA Pageant of Lights](https://niigata-kankou.or.jp/event/detail_1858.html) | ~160,000 lights along Keyaki-dōri, south of the station. **Lit 17:00–24:10**, runs until 14 Feb. Free. A few minutes' walk from dinner. (An event street, so no single Maps listing.) |
-| **~20:45** | Night activity, pick one | | |
-| | → **Gashapon Department Store** (works best) | [Gashapon Department Store Niigata](https://www.google.com/maps?cid=12655063695292610996) | ~500 capsule-toy machines. **Open 10:00–23:00 daily**, 370 m from the lights. Bring lots of ¥100 coins. Tourist 9. *A second branch at [Billboard Place](https://www.google.com/maps?cid=9462687102515529457) closes at 19:00, so not that one.* |
-| | → Quasta board-game café | [Quasta Niigata](https://www.google.com/maps?cid=676883687733546463) | 1 km from the lights. **The only hours we found are from 2018: weekends 13:00–21:00, closed Tue/Wed.** If those still apply it's closed by now, so it suits the afternoon slot better. Check the Maps listing. Tourist 5: Japanese-language games. |
-| | → Suruga-ya | (see 16:30) | Closes 21:00, so it's moved to before dinner. |
-| **~21:30** | Check in at the house | [Futaba-chō house](https://www.airbnb.com.au/rooms/1753233391889228695) | ~3 km, 10 min drive from the station. |
+| **14:00–16:45** | Explore the city + shopping | Bandai (around Pia Bandai) and Furumachi | Open slot. Anime options nearby: [Manga House](https://house.nmam.jp/) (free walk-in drawing lessons, closed Wed) and the Dokaben statues next to it. Check-in opens at 15:00 if we want to drop bags at the house. Leave Furumachi by ~16:40 to park near the station. |
+| **17:00–~19:15** | ★ Dinner: yakitori omakase | [Nerima Torichō Niigata](https://www.google.com/maps?cid=11029728939687438443) | Chef-paced jidori course, **~¥6,000–8,000 per head**. Tabelog 3.73, yakitori 百名店 2023–26. **Reservation only, min. 4 people. The course runs 2–2.5 h.** They set fixed start times per day, so **check that 17:00 is a Sunday option** when booking. If the first seating is later, everything below shifts with it. Closed Mondays, so tonight is the only night. Tourist 6: online booking, set course so no ordering. |
+| **~19:15** | Sake vending machines | [Ponshukan Niigata Station](https://www.google.com/maps?cid=4011428493525153067) | The wall of coin-operated tasting machines. **Tasting closes 20:30 (last entry 20:15)**, so go straight from dinner. ~¥500 for 5 coins. Station building, 400 m from dinner. Tourist 9: machines, no Japanese needed. |
+| **~19:45** | ★ Pageant of Lights | [NIIGATA Pageant of Lights](https://niigata-kankou.or.jp/event/detail_1858.html) | ~160,000 lights along Keyaki-dōri, just south of the station. **Lit 17:00–24:10**, runs until 14 Feb. Free. (An event street, so no single Maps listing.) |
+| **~20:15** | Night activity: the first two are next to the lights, so we can do both | | |
+| | → **Suruga-ya** | [Suruga-ya Niigata Ekinan](https://www.google.com/maps?cid=3919248237202841749) | Second-hand anime, games and figures. B1 of the Plaka 1 building, inside Junkudō, 150 m from the lights. **Closes 21:00**, so do this one first. Tourist 7: big chain, browse freely. |
+| | → **Gashapon Department Store** | [Gashapon Department Store Niigata](https://www.google.com/maps?cid=12655063695292610996) | ~500 capsule-toy machines. **Open 10:00–23:00 daily**, a couple of minutes from Suruga-ya. Bring lots of ¥100 coins. Tourist 9. *A second branch at [Billboard Place](https://www.google.com/maps?cid=9462687102515529457) closes at 19:00, so not that one.* |
+| | → Quasta board-game café | [Quasta Niigata](https://www.google.com/maps?cid=676883687733546463) | 1 km from the lights. **The only hours we found are from 2018: weekends 13:00–21:00, closed Tue/Wed.** If those still apply, there's no time for it after dinner, so it suits the afternoon slot better. Check the Maps listing. Tourist 5: Japanese-language games. |
+| **~21:15** | Check in at the house | [Futaba-chō house](https://www.airbnb.com.au/rooms/1753233391889228695) | ~3 km, 10 min drive from the station. |
 
-**What changed from the draft:** the yakitori course takes 2–2.5 h, so a 17:30 dinner ends
-around 20:00, not 18:30. Ponshukan's tasting stops at 20:15 and Suruga-ya closes at 21:00,
-so both are now **before** dinner. The lights run until midnight and Gashapon is open until
-23:00, so those stay after dinner. Check-in moves to ~21:30.
+**Why dinner is at 17:00:** the yakitori course takes 2–2.5 h. Starting at 17:00 means it
+finishes in time for Ponshukan (last entry 20:15) and Suruga-ya (closes 21:00). The lights
+run until midnight and Gashapon is open until 23:00, so there's slack at the end.
 
 ---
 
@@ -67,7 +65,7 @@ GALVO and Hikoya purin, the Agano River boat. All are in [niigata.md](niigata.md
 
 ## To book / check before we go
 
-- [ ] **Nerima Torichō**: book the earliest Sunday seating for 6. Reservation only.
+- [ ] **Nerima Torichō**: book a **17:00 Sunday** seating for 6 (reservation only). If 17:00 isn't offered, take the earliest one and shift the evening.
 - [ ] **COBO BAKERY SHOP**: confirm it opens by 9:00 on a Monday.
 - [ ] **Quasta**: confirm current hours, if it's still in the plan.
 - [ ] **Monday dinner**: choose one. If it's Gorou Bandai, book the private room.
