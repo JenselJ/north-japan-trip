@@ -4181,6 +4181,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.8220232,
+          38.2922704
+        ]
+      },
+      "properties": {
+        "id": "sendai-jikaseimen-kumagai",
+        "name": "Jikaseimen Kumagai (house-made noodle ramen)",
+        "name_ja": "自家製麺くまがい",
+        "category": "Food & drink",
+        "city": "Sendai",
+        "cost": "~¥900–1,200 pp (shio chicken soba ¥900, ajitama abura soba ¥950, special chūka soba ¥1,150)",
+        "access": "仙台市青葉区吉成1-24-16, Yoshinari. 13 free parking spaces on site. From Taishō Romankan (Obanazawa) 63 min dry / ~74 km, only +3 min on the way home; then 7 min to the Hachiman house",
+        "booking": "Not possible — walk in (5 tables for 6, so the group fits at one table)",
+        "stars": 0,
+        "dates": "Wed 3 Feb dinner, on the drive back from Ginzan Onsen (arrive ~19:50 dry, ~20:10 in snow)",
+        "notes": "Picked as the cheap dinner after the ¥5,500 Al-chè-cciano lunch. Second shop of Menya Kumagai (Tsurugaya), opened 2019: house-made noodles, chicken soba, abura soba, tsukemen. Evidence: Tabelog 3.54 (249), Google 3.9 (792). Hours 11:00–14:30 and 18:00–21:00 daily, no regular holiday listed (Tabelog, checked 1 Jan 2027); no last order published, so aim to be seated by 20:40. 38 seats: 8 counter + 5 tables for 6. No cards, e-money or QR, so bring cash. Backups if it's closed or we're running early: Suisha Kisoba (手打 水車生そば, Tendō, tori-chūka originator, open to 22:00, 300 seats, https://www.google.com/maps?cid=15051138483114151030) and Tonkatsu Sanshuya (とんかつ三州屋, Tendō, L.O. 20:30, closed Thu, book ahead, https://www.google.com/maps?cid=6734369016484407155). Tourist-friendliness 4/10: suburban local shop, Japanese-only menu, cash only.",
+        "url": "https://www.google.com/maps?cid=5833390058807990206",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.8767011,
           38.353128
         ]
