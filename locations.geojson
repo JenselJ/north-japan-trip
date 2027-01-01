@@ -4506,6 +4506,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.863632,
+          38.265269
+        ]
+      },
+      "properties": {
+        "id": "sendai-baisaou",
+        "name": "Baisaou (wagashi, 和菓子 百名店)",
+        "name_ja": "御菓子司 賣茶翁",
+        "category": "Food & drink",
+        "city": "Sendai",
+        "cost": "¥350–450 per piece takeaway; ~¥900 with matcha on tatami (est.)",
+        "access": "3 min from the Hachiman house, adds ~1 min to the drive to MURATA. Two contracted parking spaces on Kimachi-dōri in front of Nishi Park (Tabelog), enough for our 2 cars if both are free.",
+        "booking": "Walk in (Tabelog says reservations possible)",
+        "stars": 0,
+        "dates": "Thu 4 Feb · optional sweets stop on the way out (~10:03)",
+        "notes": "Seasonal jō-namagashi (fine wagashi). Tabelog 和菓子 EAST 百名店 2023 and 2026, 3.81, Sendai's top wagashi score; Google 4.4 (342). Thu 9:30–18:00. Closed days disagree (Google: Mon, Fri, Sat; Tabelog: Mon); Thursday is open on all of them. Cash only (no cards, e-money or QR, Tabelog). Eat-in is tatami only and its current size is unclear, so takeaway keeps us on time. Access 5/10. Tourist 3/10: cash only, tatami, Japanese only. Check Instagram @baisaou.1879 the week before.",
+        "url": "https://www.google.com/maps?cid=453942795810084362",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.8767011,
           38.353128
         ]
