@@ -4531,6 +4531,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.883191,
+          38.259558
+        ]
+      },
+      "properties": {
+        "id": "sendai-kazunori-ikeda-spal",
+        "name": "Kazunori Ikeda individuel, S-PAL Sendai (pâtisserie, Sweets 百名店)",
+        "name_ja": "カズノリイケダ アンディヴィデュエル エスパル仙台店",
+        "category": "Food & drink",
+        "city": "Sendai",
+        "cost": "~¥600–900 per cake (est.)",
+        "access": "S-PAL Sendai East building 2F, inside Sendai Station; 8 min by car from the Hachiman house. S-PAL partner car parks give 1 h free with ¥3,000 spent at S-PAL; we'll already be parked near the station for dinner.",
+        "booking": "Walk in (Tabelog says reservations possible)",
+        "stars": 0,
+        "dates": "Tue 2 Feb evening · pick up cakes before dinner, for that night at the house or Wed/Thu breakfast",
+        "notes": "French pâtisserie: cakes, macarons, chocolates. Tabelog Sweets EAST 百名店 2023 and 2026, 3.81, Sendai's top cake score; Google 4.1 (217). 10:00–20:00 (Fri–Sat to 21:00), open daily. Takeaway; keep cakes chilled at the house. Cards and Suica, no QR. Access 5/10: station parking, takeaway. Tourist 8/10: station mall, cards. Chosen 2 Jan 2027.",
+        "url": "https://www.google.com/maps?cid=1526670636976127552",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.8767011,
           38.353128
         ]
