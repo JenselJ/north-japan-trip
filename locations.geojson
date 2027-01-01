@@ -4231,6 +4231,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.8512969,
+          38.2707534
+        ]
+      },
+      "properties": {
+        "id": "sendai-le-manger",
+        "name": "Le Manger (bakery)",
+        "name_ja": "ル・マンジェ",
+        "category": "Food & drink",
+        "city": "Sendai",
+        "cost": "~¥500–800 pp (estimate; no price list found)",
+        "access": "仙台市青葉区八幡2-4-15. 350 m south of the Hachiman house and 80 m off the route out towards the Sendai-Miyagi IC. Parking not confirmed",
+        "booking": "Not required — walk in, takeaway",
+        "stars": 0,
+        "dates": "Wed 3 Feb breakfast option (Zaō day trip): opens 8:00, so it only works with an 8:00 departure",
+        "notes": "One of the three breakfast options the organiser chose on 1 Jan 2027 for the Zaō day, with Bakery Nakamuraya (Yamagata) and Sukiya Oritate. Mon–Sat 8:00–19:00, closed Sundays (Google listing, checked 1 Jan 2027). Reviews mention sandwiches, burger-style breads, a chicken bagel sandwich and coffee; a 2023 review notes eat-in seats and cash only. Evidence: Google 4.4 (74). Tourist-friendliness 5/10: small self-service neighbourhood bakery, cash only per that review.",
+        "url": "https://www.google.com/maps?cid=14977138111003411851",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.8767011,
           38.353128
         ]
