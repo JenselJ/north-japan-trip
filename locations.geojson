@@ -5256,6 +5256,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.3280195,
+          38.2488263
+        ]
+      },
+      "properties": {
+        "id": "yamagata-satoya-spal",
+        "name": "Satoya, S-PAL Yamagata branch",
+        "name_ja": "佐藤屋 エスパル山形店",
+        "category": "Food & drink",
+        "city": "Yamagata",
+        "cost": "¥200–1,300 (Sora no Mukō ¥1,296)",
+        "access": "In S-PAL Yamagata, the station building. ~230 m walk through the station from the Kenmin Hall car park, so the car can stay put",
+        "booking": "Not required — takeaway only",
+        "stars": 0,
+        "dates": "Wed 3 Feb · optional, before lunch (~13:20) or right after (~15:00)",
+        "notes": "Wagashi watch-list: branch of Noshi-ume Honpo Satoya, founded 1821 and now run by the 8th generation. Get noshi-ume (a thin sheet of tart ume jelly on bamboo paper) and Sora no Mukō (a blue-purple layered kingyoku jelly, ¥1,296). Takeaway only. Evidence: founded 1821; Google 4.5 (14), main shop 4.4 (161). Hours 10:00–19:30. The main shop is in a traditional house 0.9 km away, open 9:00–18:00: https://www.google.com/maps?cid=13963345149873900665. Tourist-friendliness 8/10: station mall, tax-free.",
+        "url": "https://www.google.com/maps?cid=2321255873631459590",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.4373997,
           38.3125626
         ]
