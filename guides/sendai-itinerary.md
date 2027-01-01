@@ -1,0 +1,54 @@
+# Sendai itinerary: Tue 2 – Thu 4 Feb 2027
+
+**Six of us**, two nights at the [Hachiman house](https://www.airbnb.com.au/rooms/1733695699852167158)
+(check-in from 16:00, check-out 10:00, parking for 2 cars). Tuesday's arrival evening is at the
+end of [niigata-itinerary.md](niigata-itinerary.md).
+
+"Tourist" is the /10 tourist-friendliness score. **Est. pp** is a rough, low-end estimate per
+person for food and paid entry only; figures in brackets are optional. Rows marked
+**Optional** are add-ons we can skip without changing anything else.
+
+---
+
+## Wednesday 3 Feb: Zaō snow monsters → Yamagata → Ginzan Onsen
+
+A day trip into Yamagata and back. Drive times are dry-road estimates; add ~30% for snow.
+The fixed points are the **13:30 lunch booking** and the **16:40 Ginzan shuttle (booked)**.
+
+| Time | What | Where | Est. pp | Notes |
+|---|---|---|---|---|
+| **8:00** | Leave the house | [Hachiman house](https://www.airbnb.com.au/rooms/1733695699852167158) | | 64 min to the ropeway dry, ~75 in snow. |
+| **~8:58** | *Optional:* iga-mochi on the way up | [Iga-mochi no Sato Sanbe](https://www.google.com/maps?cid=3866447140928487262) | (¥600) | It has moved to road 21, **right on the route both ways**. Iga-mochi on sale from 8:30 until sold out; 5 pieces ¥900, or ¥600 with a drink. Eat the same day. Tabelog 3.24, Google 4.3 (149). |
+| **~9:15** | ★ Zaō Ropeway | [Zaō Ropeway base station](https://www.google.com/maps?cid=381958074382887980) | ¥4,600 | **Buy the summit return (¥4,600)**; the ¥2,300 ticket stops halfway and misses the monsters. Free parking on weekdays. ⚠ Low-snow season so far: check the live cam the week before. |
+| **~9:40–10:30** | ★ Snow monsters | [Jizō summit station](https://www.google.com/maps?cid=15858967157477130522) | | −10 to −15 °C and windy. The ropeway has just launched a "snow-monster canelé" (¥700). |
+| **11:00–12:00** | Onsen soak | [Sunoko-no-yu Kawaraya](https://www.google.com/maps?cid=13843030491794337405) | ¥450 | Day bath, 10:00–19:00. Very acidic sulphur water: rinse well, no jewellery. |
+| **12:00–12:40** | Table tennis + purin | [TAKAYU Onsen Parlor](https://www.google.com/maps?cid=3163590595498332080) | (¥500) | ¥500 per 30 min; Zaō purin ¥430–610. ⚠ **It closes 12:00–13:00 for lunch**, so swap it with the bath (parlor 11:00–12:00, bath 12:00–12:40). Open daily Jan–Mar per the operator; check @onsen_parlor on Instagram. |
+| | ***Optional:*** manjū ice-cream | [Maruden Takayu Manjū Yunoka](https://www.google.com/maps?cid=10139794602587248989) | (¥500) | **Wagashi.** Onsen manjū steamed in the shop; manjū ice-cream ¥500, 6 to take home ¥1,200. Google 4.8 (43), in 旅の手帖 (Jan 2026). Wed 10:00–16:00. ~200 m from TAKAYU. Mostly takeaway. Tourist 6. |
+| **~12:40** | Drive down to Yamagata | | | Direct: 19 min to the station car park. |
+| | ***Optional:*** anime café + pancakes | [Mitsubachi Garden Café](https://www.google.com/maps?cid=2089561689611710775) | (¥500) | **Anime + dessert.** The café says it's the model for the café in the anime *塩対応の佐藤さんが俺にだけ甘い* and is running a **limited-time collab café** (pancake, drink, goods); check its Instagram/LINE for the end date. Snow Honey Pancake ¥1,000, pies ¥650. Only **+2 min** of driving, but pancakes take 15–20 min and only ~15–20 min fits: book on LINE, or leave the village ~12:25. Open 11:00–18:00 Wed (closed Thu). Tabelog 3.35, Google 4.2 (559). Tourist 7. |
+| **~13:20** | Park + Pokémon manhole | [Yamagin Kenmin Hall](https://www.google.com/maps?cid=16210646592544337369) | | The restaurant gives a 1-hour free parking ticket. The Pokéfuta is by the hall. |
+| | ***Optional:*** wagashi to take home | [Satoya, S-PAL branch](https://www.google.com/maps?cid=2321255873631459590) | (¥200) | **Wagashi.** Founded 1821. Noshi-ume (tart ume jelly sheets) and the blue layered jelly "Sora no Mukō" (¥1,296). **230 m walk through the station, so leave the car.** 10:00–19:30. Takeaway only. Tourist 8. Now or after lunch. |
+| **13:30–15:00** | Lunch (booked) | [Al-chè-cciano Concerto](https://www.google.com/maps?cid=6032944064139138393) | ¥5,500 | Lunch A, 6 dishes (or the ¥2,600 Pasta Set). Table held 1.5 h. Cards OK. |
+| **~15:05** | ***Optional:*** dorayaki + cheesecake | [Eigyokudō](https://www.google.com/maps?cid=9398774691919374481) + [eigyokudo Cafe](https://www.google.com/maps?cid=7374745031332103946) | (¥450) | **Wagashi + cheesecake**, 100 m apart, so park once. 3 min from the car park and **on the way north** (adds under 1 min). **Eigyokudō:** Edo-period, 和菓子 百名店 2023 and 2026; fluffy dorayaki from ~¥200. **Café:** salt cheesecake ¥450; frozen take-home boxes thaw in ~5–6 h, ready that evening. Both 9:00–18:00, closed Mon–Tue. **Keep it to ~10 min** because of the shuttle. Tourist 5 / 7. |
+| **~15:15** | Drive to Taishō Romankan | [Taishō Romankan](https://www.google.com/maps?cid=14333035623063936677) | | 43–46 min dry, ~60 in snow. Free parking. Curry bread and karintō manjū in the shop (building closes 17:30). |
+| **16:40** | ★ Shuttle to Ginzan (booked) | | | Being late means waiting for a free seat. |
+| **~16:50** | ***Optional:*** karintō manjū first | [Meiyū-an](https://www.google.com/maps?cid=16356514640287031998) | (¥300) | **Wagashi.** Karintō manjū, watermelon daifuku, zunda mochi, "Haikara-san" curry bread. **Closes 17:00**, so go here straight off the shuttle. By the foot bath. Tabelog 3.33. Tourist 6. |
+| **16:50–17:00** | Fresh tofu | [Nogawa Tōfuya](https://www.google.com/maps?cid=15944250980615644841) | ¥210 | Standing tofu ¥210. Afternoon hours 15:00–18:00. |
+| **~17:00** | Free foot bath | [Waraku Ashiyu](https://www.google.com/maps?cid=1321724640338954399) | | Bring a small towel. |
+| **17:15** | Hot cocoa (or purin) | [Shusabō Crie](https://www.google.com/maps?cid=13774930596236351046) | ¥660 | Baked cocoa ¥660; **house purin ¥550**. Last order 17:30. |
+| **17:50–18:03** | Blue-hour photos | [Notoya Ryokan](https://www.google.com/maps?cid=12802823857680142076) | | The gas-lamp shot from the bridges. |
+| **18:10** | Return shuttle | | | Miss it and we lose the priority seat. |
+| **~18:20** | Drive back towards Sendai | | | Road 29, then Route 48 over Sekiyama Pass. |
+| **~19:50** | Dinner | [Jikaseimen Kumagai](https://www.google.com/maps?cid=5833390058807990206) | | House-made noodles. 11:00–14:30, 18:00–21:00, **cash only**, 13 parking spaces. Aim to be seated by 20:40. |
+| **~21:00** | Home | [Hachiman house](https://www.airbnb.com.au/rooms/1733695699852167158) | | 7 min. |
+
+**Wednesday ≈ ¥11,400 pp** before dinner (ropeway, bath, lunch, tofu, cocoa). The optional
+sweet stops add about ¥200–500 each.
+
+### To check before Wednesday
+- [ ] **Swap TAKAYU and the bath** (TAKAYU is closed 12:00–13:00).
+- [ ] **Mitsubachi collab café:** still running on 3 Feb? If we go, book seats on LINE.
+- [ ] Zaō snow: check the live cam / ropeway Instagram the week before.
+
+*Compiled 1 Jan 2027 from the Wednesday draft plan and the route sweep. Links are Google Maps
+listings found with `tools/maps_cid.py`.*

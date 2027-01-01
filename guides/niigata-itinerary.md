@@ -94,6 +94,8 @@ or taxi). Dinner is near the station, before the walk to the lights.
 | | → Mābo yakisoba | [Taiyōrō, Higashi-san branch](https://www.google.com/maps?cid=12083778549983785468) | Sendai's local dish: crisp fried noodles under mapo tofu. Tabelog 3.49. **Under ¥1,000.** 11:00–22:00 (LO 21:30), closed Sun. **100 seats with private rooms, bookable.** West side, 6 min walk, 1.0 km from the lights (the closest of the three). No cards, PayPay OK. Tourist 5. |
 | | → Gyōza and tantanmen | [Gyōza & Tantanmen Gin](https://www.google.com/maps?cid=10145279349318157511) | Gyōza and sesame-chilli noodles. **Tabelog 3.59**, about ¥1,000. Mon–Sat 11:00–22:00, irregular closures. **Only 10 counter seats, no bookings, queues**, so 6 of us would eat in shifts. East side, 5 min walk, 1.8 km from the lights. Cash only. Tourist 4. |
 
+Wednesday's day trip (Zaō → Yamagata → Ginzan) is in [sendai-itinerary.md](sendai-itinerary.md).
+
 ---
 
 ## To book / check before we go
