@@ -37,6 +37,7 @@ one call that handles twenty places costs a fraction of twenty calls. Each scrip
 | `tools/pins.py` | `list`, `near`, `show`, `stays`, `validate` and `add` for `locations.geojson`, so nobody reads or hand-edits the 200 KB file. |
 | `tools/geocode.py` | Coordinates from Japanese addresses or names, with distance from a stay. |
 | `tools/maps_cid.py` | Older CID-only lookup. Still the fallback when `place.py` finds no single listing. |
+| `tools/photos.py` | Photo URLs from Maps listings for many places at once (`key=cid`), in the deck's `<city>.photos.json` format. No browser. |
 
 Don't write a throwaway scraper in `/tmp` for a lookup you will need again. Add it to
 `tools/` (or extend a script there) and commit it.
@@ -69,7 +70,8 @@ say once, in a line, that a fresh chat would be cheaper. Don't repeat it.
 **Deck.** Update it when asked, from the itinerary file, in one pass per city or per day
 of changes. Look at changed slides with `build.py --audit --shot <slide address> ...`, and
 choose photos with `contact_sheet.py`, both of which save a small picture to read instead
-of opening a browser tab. The browser is still needed to collect photo URLs from a listing.
+of opening a browser tab. Collect a listing's photo URLs with `tools/photos.py`; open the browser only for a place it
+  returns nothing usable for.
 
 ## What the group likes — use this to pick places
 
