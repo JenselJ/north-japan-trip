@@ -4245,8 +4245,8 @@
         "access": "仙台市青葉区八幡2-4-15. 350 m south of the Hachiman house and 80 m off the route out towards the Sendai-Miyagi IC. Parking not confirmed",
         "booking": "Not required — walk in, takeaway",
         "stars": 0,
-        "dates": "Wed 3 Feb breakfast option (Zaō day trip): opens 8:00, so it only works with an 8:00 departure",
-        "notes": "One of the three breakfast options the organiser chose on 1 Jan 2027 for the Zaō day, with Bakery Nakamuraya (Yamagata) and Sukiya Oritate. Mon–Sat 8:00–19:00, closed Sundays (Google listing, checked 1 Jan 2027). Reviews mention sandwiches, burger-style breads, a chicken bagel sandwich and coffee; a 2023 review notes eat-in seats and cash only. Evidence: Google 4.4 (74). Tourist-friendliness 5/10: small self-service neighbourhood bakery, cash only per that review.",
+        "dates": "",
+        "notes": "Dropped later on 1 Jan 2027: Wednesday breakfast is now a takeaway from Ishiiya or Etoffe. Was one of the three breakfast options first chosen for the Zaō day, with Bakery Nakamuraya (Yamagata) and Sukiya Oritate. Mon–Sat 8:00–19:00, closed Sundays (Google listing, checked 1 Jan 2027). Reviews mention sandwiches, burger-style breads, a chicken bagel sandwich and coffee; a 2023 review notes eat-in seats and cash only. Evidence: Google 4.4 (74). Tourist-friendliness 5/10: small self-service neighbourhood bakery, cash only per that review.",
         "url": "https://www.google.com/maps?cid=14977138111003411851",
         "added": "2027-01-01"
       }
@@ -4270,9 +4270,59 @@
         "access": "仙台市青葉区折立1-21-20, on Route 48 by the Sendai-Miyagi IC. 3.8 km straight-line from the Hachiman house (~5 km by road) and right on the route to Zaō. Roadside branch; parking and seating for six not checked",
         "booking": "Not required — walk in",
         "stars": 0,
-        "dates": "Wed 3 Feb breakfast option (Zaō day trip): hot sit-down breakfast ~10 min into the drive",
-        "notes": "One of the three breakfast options the organiser chose on 1 Jan 2027 for the Zaō day, with Le Manger and Bakery Nakamuraya (Yamagata). Open from 4:00 on Wednesdays (Google listing, checked 1 Jan 2027), so it works with a 7:30 or an 8:00 departure. National beef-bowl chain: the quick, hot option, not a standout shop. Evidence: Google 3.4 (728). Tourist-friendliness 8/10: national chain with a picture menu; English menu at this branch not confirmed.",
+        "dates": "",
+        "notes": "Dropped later on 1 Jan 2027: Wednesday breakfast is now a takeaway from Ishiiya or Etoffe. Was one of the three breakfast options first chosen for the Zaō day, with Le Manger and Bakery Nakamuraya (Yamagata). Open from 4:00 on Wednesdays (Google listing, checked 1 Jan 2027), so it works with a 7:30 or an 8:00 departure. National beef-bowl chain: the quick, hot option, not a standout shop. Evidence: Google 3.4 (728). Tourist-friendliness 8/10: national chain with a picture menu; English menu at this branch not confirmed.",
         "url": "https://www.google.com/maps?cid=4485833964838196344",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.873524,
+          38.272738
+        ]
+      },
+      "properties": {
+        "id": "sendai-ishiiya",
+        "name": "Ishiiya (FRESH BAKERY & CAKE)",
+        "name_ja": "石井屋",
+        "category": "Food & drink",
+        "city": "Sendai",
+        "cost": "~¥500 pp (two breads)",
+        "access": "Kamisugi 1-13-31, Aoba-ku. 4 min drive from the Hachiman house; adds ~5 min to the drive to Zaō",
+        "booking": "Not required — walk in (takes no reservations)",
+        "stars": 0,
+        "dates": "Wed 3 Feb · breakfast to take away, pick Ishiiya or Etoffe (~8:50 after leaving at 8:45)",
+        "notes": "Breakfast bakery for the Zaō day, eaten in the cars. Founded 1928 as a wagashi maker, bread since the 1950s. Known for custard melon pan, mild sweet curry bread and savoury filled breads; also makes cakes. Evidence: Tabelog bread 3.54 (4th in Sendai), Google 4.2 (1,067). Hours 7:45–19:00, closed Sun (Google and the shop's own site; no February notice seen). Free parking next to the shop, ~7–8 spaces (Tabelog), so both cars fit. Café upstairs opens 7:45 (13 seats) if we ever want to sit. Cards, Suica and PayPay accepted. Tourist-friendliness 6/10 est.: pick from the shelves yourself, big shop, Japanese labels.",
+        "url": "https://www.google.com/maps?cid=9756478217560457272",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.870967,
+          38.219691
+        ]
+      },
+      "properties": {
+        "id": "sendai-etoffe",
+        "name": "Etoffe (bakery)",
+        "name_ja": "焼きたてパン えとふぇ",
+        "category": "Food & drink",
+        "city": "Sendai",
+        "cost": "~¥500 pp (two breads, or bread + purin)",
+        "access": "Izumizaki 1-20-11, Taihaku-ku, on the south-west side of the city. 13 min drive from the Hachiman house; adds ~6 min to the drive to Zaō",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Wed 3 Feb · breakfast to take away, pick Ishiiya or Etoffe (~8:58 after leaving at 8:45)",
+        "notes": "Breakfast bakery for the Zaō day, eaten in the cars. 120+ breads; the signature 'Etoffe' bun is made with Zaō eggs and cream. Takeaway purin too (purin watch-list lead, unverified). Evidence: Tabelog 3.43, Google 4.3 (442). Hours 8:30–19:00, closed Sun, closes early if sold out (Google and the shop's own site; no February notice seen). 5–6 parking spaces in front (Tabelog). Small eat-in corner (10 seats). Tourist-friendliness 5/10 est.: small neighbourhood shop, Japanese labels, self-serve trays.",
+        "url": "https://www.google.com/maps?cid=7299042721281248902",
         "added": "2027-01-01"
       }
     },
@@ -5370,9 +5420,84 @@
         "access": "山形市荒楯町1-3-19. By car: 51 min / 59 km from the Hachiman house, then 15 min / 14.5 km up to Zaō Ropeway, so about +2 min on the 64-min drive (OSRM, dry roads; allow more in snow). Parking is listed by a directory site but not confirmed on the official page",
         "booking": "Not required — walk in, takeaway",
         "stars": 0,
-        "dates": "Wed 3 Feb breakfast option (Zaō day trip from Sendai): on the drive, ~8:20 if we leave at 7:30, ~8:50 if we leave at 8:00",
-        "notes": "One of the three breakfast options the organiser chose on 1 Jan 2027 for the Zaō day, with Le Manger and Sukiya Oritate (both Sendai). Ground-floor bakery open 7:30–18:30, closed Mondays (official shop page, checked 1 Jan 2027). The upstairs Sandwich House café only opens at 10:00 on weekdays, so at breakfast time this is takeaway to eat in the cars. Long-running local bakery based in Yonezawa; solid rather than a destination. Evidence: Google 4.0 (242). Tourist-friendliness 5/10: self-service bakery counter; a directory listing says no cards, so bring cash.",
+        "dates": "",
+        "notes": "Dropped later on 1 Jan 2027: Wednesday breakfast is now a takeaway from Ishiiya or Etoffe. Was one of the three breakfast options first chosen for the Zaō day, with Le Manger and Sukiya Oritate (both Sendai). Ground-floor bakery open 7:30–18:30, closed Mondays (official shop page, checked 1 Jan 2027). The upstairs Sandwich House café only opens at 10:00 on weekdays, so at breakfast time this is takeaway to eat in the cars. Long-running local bakery based in Yonezawa; solid rather than a destination. Evidence: Google 4.0 (242). Tourist-friendliness 5/10: self-service bakery counter; a directory listing says no cards, so bring cash.",
         "url": "https://www.google.com/maps?cid=15266438938346324120",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.338063,
+          38.251392
+        ]
+      },
+      "properties": {
+        "id": "yamagata-yamadaya-fukimame",
+        "name": "Yamadaya (Hakuro fuki-mame)",
+        "name_ja": "白露ふうき豆本舗 山田家",
+        "category": "Food & drink",
+        "city": "Yamagata",
+        "cost": "~¥150 pp shared (260 g fuki-mame was ¥770 before the Jan 2026 price rise)",
+        "access": "Honchō 1-7-30, Yamagata city. ~52 min from the Hachiman house on the drive to Zaō; adds ~6 min. 340 m (5 min walk) from Mochi no Hoshinoya, so park once for both",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Wed 3 Feb · optional food stop on the drive to Zaō (~9:50)",
+        "notes": "Wagashi watch-list. 白露ふうき豆: green peas simmered sweet and soft, Yamagata's classic sweet. Founded 1931. Evidence: Tabelog 3.68; Tabelog 和菓子 百名店 2023 and 2026, Sweets 百名店 2018/2020/2022; Google 4.4 (341). Takeaway only. Hours 9:00–18:00, closed Tue and the 3rd Monday (Google, Tabelog); the shop's calendar is an image we couldn't read, so check February before going. Parking: yes (Tabelog), count unknown. Cash only. Tourist-friendliness 4/10 est.: old family shop, Japanese only, cash.",
+        "url": "https://www.google.com/maps?cid=12889554227693342794",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.336093,
+          38.254031
+        ]
+      },
+      "properties": {
+        "id": "yamagata-mochi-hoshinoya",
+        "name": "Mochi no Hoshinoya",
+        "name_ja": "山形もち処 餅の星野屋",
+        "category": "Food & drink",
+        "city": "Yamagata",
+        "cost": "~¥600 pp (est.; no menu prices online)",
+        "access": "Hatagomachi 1-3-8, Yamagata city. ~53 min from the Hachiman house on the drive to Zaō; adds ~7 min. 340 m (5 min walk) from Yamadaya, so park once for both",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Wed 3 Feb · optional food stop on the drive to Zaō (~9:50), eat-in",
+        "notes": "Wagashi watch-list, and the nearest thing to a sit-down second breakfast on the route. Freshly pounded mochi (natto, zunda, anko and others) with coffee, eaten in. Founded 1933 (own site). Evidence: Tabelog 3.42, Google 4.1 (262). Hours 9:00–18:00, eat-in 9:30–17:30 (own site), closed Sun, closes early if sold out. 13 seats (Tabelog), so 6 fit only if it's fairly empty; 5 parking spaces (own site). No cards or e-money, QR payment only (Tabelog): bring cash as backup. Allow ~30 min. Tourist-friendliness 4/10 est.: Japanese-only family shop, no cards.",
+        "url": "https://www.google.com/maps?cid=15514217788181900731",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.324795,
+          38.252514
+        ]
+      },
+      "properties": {
+        "id": "yamagata-okome-cafe-mori-no-tanbo",
+        "name": "Okome Café Mori no Tanbo",
+        "name_ja": "オコメカフェ 森のたんぼ",
+        "category": "Food & drink",
+        "city": "Yamagata",
+        "cost": "~¥500 pp (two onigiri, est.)",
+        "access": "Jōnanmachi 2-10-3, Yamagata city, near Yamagata Station west side. ~54 min from the Hachiman house on the drive to Zaō; adds ~7 min. 2 min drive from Yamadaya/Hoshinoya",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Wed 3 Feb · optional food stop on the drive to Zaō (~9:50)",
+        "notes": "Onigiri made to order, run by Marushichi, a Yamagata rice dealer going for 100+ years. Evidence: Tabelog 3.45, Google 4.1 (215). Hours Wed 8:00–16:00, closed Thu (Sat to 14:00) per Google; its own news is on Instagram (@morino.tanbo), not checked. Seats: an old listing says 5 two-seat tables, so takeaway is safer for 6. About 3 parking spaces in front (Tabelog), tight for 2 cars. QR payment. Allow 20–25 min. Tourist-friendliness 5/10 est.: order at the counter, short menu.",
+        "url": "https://www.google.com/maps?cid=18001729913211814082",
         "added": "2027-01-01"
       }
     },
@@ -5420,7 +5545,7 @@
         "access": "山麓駅, 山形市蔵王温泉229-3, above Zaō Onsen village; ~40 min by van SE of Yamagata city",
         "booking": "Walk-in, no reservation; go early — queues build and it suspends in high wind",
         "stars": 1,
-        "dates": "Wed 3 Feb (Zaō → Ginzan day trip from Sendai). Leave the Sendai house ~9:00, up ~10:20, summit ~10:45–11:35, park in Yamagata ~12:30 (plan of 1 Jan 2027). Peak juhyō late Jan–Feb. Base line 8:30–17:00, summit line 8:45–16:45; last ascent to the summit 16:00",
+        "dates": "Wed 3 Feb (Zaō → Ginzan day trip from Sendai). Leave the Sendai house ~8:45 (bakery pick-up on the way), up ~10:15, summit ~10:40–11:30, park in Yamagata ~12:30 (plan of 1 Jan 2027). Peak juhyō late Jan–Feb. Base line 8:30–17:00, summit line 8:45–16:45; last ascent to the summit 16:00",
         "notes": "Aomori-todomatsu firs frozen into \"snow monsters\" (樹氷). Two-stage ride: 山麓 → 樹氷高原 → 地蔵山頂. The monsters are at the SUMMIT — the cheaper ¥2,200 ticket stops at the mid-station and does not reach them. Pin = 山麓 (base) station; the summit station is 3.5 km ESE. Sightseeing, not skiing. DOES NOT pair with Zaō Fox Village: that is on the Miyagi side and the 蔵王エコーライン linking them shuts all winter (last season Nov 4 – Apr 24), so the two are a long detour apart via Sendai. Night 樹氷ライトアップ runs some evenings but the operator had not published travel-year dates when this was added — call 023-694-9518. Same city as Yamadera. Winter 2026–27 started low on snow (low-snowfall banner on the official site, 1 Jan 2027): check the live camera / Instagram the week before. Parking ~140+ spaces, free on weekdays.",
         "url": "https://www.google.com/maps?cid=381958074382887980",
         "added": "2026-09-20"
