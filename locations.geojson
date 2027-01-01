@@ -4106,6 +4106,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.8848731,
+          38.2586185
+        ]
+      },
+      "properties": {
+        "id": "sendai-gyutan-tsukasa-higashiguchi",
+        "name": "Gyūtan Tsukasa, East Exit (Daiwa Roynet Hotel)",
+        "name_ja": "牛タン焼専門店 司 東口ダイワロイネットホテル店",
+        "category": "Food & drink",
+        "city": "Sendai",
+        "cost": "¥2,000–3,000 pp (what Tabelog reviewers spend at dinner)",
+        "access": "1F of Daiwa Roynet Hotel Sendai, Tsutsujigaoka 1-2-37. 3 min walk from Sendai Station's east exit. 3.3 km from the Hachiman house, 1.6 km from the lights. No parking",
+        "booking": "Bookable, 55 seats. Book for 6 to skip the queue",
+        "stars": 0,
+        "dates": "Tue 2 Feb dinner option (Sendai arrival)",
+        "notes": "Gyūtan (grilled beef tongue). Tabelog 3.65, the top-rated gyūtan shop near Sendai Station; a local food blog calls Tsukasa 'never a miss'. Dinner 17:00–23:00 (LO 22:30), irregular closing days. Cards OK, no e-money. Tourist 7/10: big shop, cards, used to visitors.",
+        "url": "https://www.google.com/maps?cid=11283921374409239606",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.8767011,
           38.353128
         ]
