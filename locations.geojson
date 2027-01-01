@@ -2256,6 +2256,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          141.064087,
+          38.370325
+        ]
+      },
+      "properties": {
+        "id": "matsushima-genzou",
+        "name": "Genzou (oysters grilled in the shell)",
+        "name_ja": "松島かき殻焼き げんぞう",
+        "category": "Food & drink",
+        "city": "Matsushima",
+        "cost": "¥1,000–1,500 (grilled oysters ¥300–400 each, oyster chowder ¥700, gyūtan croquette ¥400)",
+        "access": "松島町松島町内110, in the Matsushima-kōen green square by Godaidō; paid car parks nearby; 7 min walk from Matsushima-Kaigan Station",
+        "booking": "Walk in",
+        "stars": 0,
+        "dates": "Thu 4 Feb (Sendai → Hanamaki drive) — snack stop",
+        "notes": "Street stall grilling Matsushima oysters in the shell to order; winter-only oyster chowder. Tabelog 3.45 (183), Google 4.2 (283). Own site: 10:00–16:00, irregular days off; 10 seats, all outdoors (one table for 4 plus benches), so 6 can perch but it's cold. Cash only. Tourist-friendliness 5/10: cash only, simple counter order, outdoor seating.",
+        "url": "https://www.google.com/maps?cid=2500471685694068473",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           141.0589956,
           38.3678491
         ]
