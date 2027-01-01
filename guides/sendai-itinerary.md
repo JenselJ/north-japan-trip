@@ -72,7 +72,7 @@ the **anago-don**, the **Shiogama fish market** and **Genzou**. Desserts flagged
 **Added from the route sweep** (organiser, 2 Jan 2027): breakfast is **Okome no Toriko**
 (main), with **Boulangerie Giraffe** then **Ademain** as backups; **Baisaou** is a sweets option
 on the way out; **Chez Nous** is an **extra** lunch on top of the conveyor sushi (the sushi stays); the **Ishinomori Manga Museum** is an option on
-the drive to Kashoen. Kazunori Ikeda moved to Tuesday evening (see
+the drive to Kashoen. **Confirmed 2 Jan 2027:** the **Ishinomori Manga Museum** and the **Fairy Tale** cheesecake stop (Kitakami) are both **in**, on the drive from Matsushima to Kashoen. A retimed day that fits them was proposed in chat on 2 Jan and is waiting for the organiser's OK. Kazunori Ikeda moved to Tuesday evening (see
 [niigata-itinerary.md](niigata-itinerary.md)). **Skipped:** VS PARK (Aeon Shin-Rifu), planned skip
 (for reference: its shortest pass is 2 h, which would have replaced MURATA and the market).
 
@@ -94,8 +94,9 @@ the drive to Kashoen. Kazunori Ikeda moved to Tuesday evening (see
 | **by 14:00** | ***Optional:*** anago-don | [Santori Chaya](https://www.google.com/maps?cid=18229918988000828611) | (¥2,000–3,300) | Matsushima's anago-don from a shop that has served it for ~50 years; Tabelog 3.49 (438). **Weekday lunch 11:00–14:00**, closed Wed. 2F tatami room (26 seats) faces the bay, so 6 fit. Phone booking in Japanese (calls after 14:00). Cash or PayPay only. 4 parking spaces. Tourist 5. **See "to decide" below.** |
 | **~14:15** | ★ Purin and parfait | [Shōkadō Kashiten](https://www.google.com/maps?cid=17504351227369947286) | ~¥1,000 | **Purin.** Confectioner since 1911, 2F café: house purin (sells out), castella, parfaits. Top café score in the area: Tabelog 3.59, Google 4.3 (674). Thu 10:00–17:00, closed Tue. 20 table seats, no bookings, so 6 may be split. Cards and QR. Tourist 7. |
 | **~15:00** | ★ Purin specialist | [Matsushima Purin-tei](https://www.google.com/maps?cid=17814176944067857915) | ~¥400–600 (est.) | **Purin.** Made in-shop daily: smooth vanilla, firm, three-layer zunda, stretchy zunda-mochi purin, Date Masamune cocoa-orange, purin soft-serve. Google 4.5 (67), but only open since 2025. 10:00–17:00, irregular days off. Likely cash. Tourist 6. |
-| **~14:30–16:00** | ***Option:*** manga museum on the way | [Ishinomori Manga Museum 石ノ森萬画館](https://www.google.com/maps?cid=9963523197343111689), Ishinomaki | (¥1,300) | **Anime.** Cyborg 009 / Kamen Rider creator's museum; reopened 9 Jan 2027 with **"Kamen Rider Illustration Works" (9 Jan – 4 Apr)**. Its own site: 9:00–17:00, **closed Tuesdays**, so Thursday is open (Google's listing is out of date). **Means leaving Matsushima ~14:30 instead of 15:30** (drop or rush Purin-tei): 28 min there, ~1 h inside, then 111 min dry to Kashoen, arriving ~17:50 dry or ~18:25 in snow (check-in closes 19:00). Adds ~15 min of driving overall. Park in the city's Kawamachi multi-storey opposite (2 h free) or the free Nakase Park Hachiman-chō car park (43 spaces). Google 4.2 (4,411). Access 8, Tourist 7. |
-| **~15:30** | Drive to Kashoen | [Kashoen](https://www.google.com/maps?cid=18281723170530478892) | | 125 min dry, ~160 in snow, so ~17:35–18:10. Check-in closes 19:00. |
+| **~14:30–15:30** | ★ **Confirmed:** manga museum on the way | [Ishinomori Manga Museum 石ノ森萬画館](https://www.google.com/maps?cid=9963523197343111689), Ishinomaki | (¥1,300) | **Anime.** Cyborg 009 / Kamen Rider creator's museum; reopened 9 Jan 2027 with **"Kamen Rider Illustration Works" (9 Jan – 4 Apr)**. Its own site: 9:00–17:00, **closed Tuesdays**, so Thursday is open (Google's listing is out of date). **Means leaving Matsushima ~14:30 instead of 15:30** (drop or rush Purin-tei): 28 min there, ~1 h inside, then 111 min dry to Kashoen, arriving ~17:50 dry or ~18:25 in snow (check-in closes 19:00). Adds ~15 min of driving overall. Park in the city's Kawamachi multi-storey opposite (2 h free) or the free Nakase Park Hachiman-chō car park (43 spaces). Google 4.2 (4,411). Access 8, Tourist 7. |
+| **~17:10** | ★ **Confirmed:** cheesecake | [Fairy Tale こだわりチーズケーキ フェアリーテール](https://www.google.com/maps?cid=221756715036284266), Kitakami | ~¥500–1,000 (est.) | **Cheesecake.** Cheesecake specialist; Google 4.5 (130), Tabelog 3.40. Google hours 10:00–18:00 every day (own site not yet checked for closed days). 93 min from the museum (dry, ~2 h in snow), so **leave the museum by ~15:35** to beat the 18:00 close. Adds ~4 min to the museum → Kashoen drive; 22 min on to Kashoen. 5 parking spaces, ~8 seats, mostly takeaway. Access 6, Tourist 4 (est.). |
+| **~17:25** | Drive to Kashoen | [Kashoen](https://www.google.com/maps?cid=18281723170530478892) | | 22 min from Fairy Tale, so ~17:50 dry, ~18:25 in snow. Check-in closes 19:00. |
 
 **Thursday ≈ ¥5,500–6,500 pp** for MURATA, the market graze, sushi, Genzou and both purin
 stops. The optional anago-don adds ¥2,000–3,300. Car park fees are not counted.
@@ -114,7 +115,9 @@ closed all winter.
 - [x] **Chez Nous vs sushi:** keep the sushi and add Chez Nous as an extra (organiser, 2 Jan 2027).
 - [ ] **Chez Nous + sushi order:** both are lunch slots (Chez Nous lunch 11:45, LO 13:30). Pick an order, e.g. a small market graze → Chez Nous 11:45 → conveyor sushi ~13:30 (open until 20:00), which pushes Matsushima to ~14:30; or sushi ~11:00 → Chez Nous ~12:45. Either way, consider dropping the anago-don.
 - [ ] **Chez Nous:** book for 6 on its site (cancel by the day before or pay 100%) and check February's closed-day calendar when it's posted.
-- [ ] **Manga museum:** if we go, leave Matsushima by ~14:30. Decide what that cuts (Purin-tei is the last stop).
+- [x] **Manga museum:** going (organiser, 2 Jan 2027). Leave Matsushima by ~14:05 so Fairy Tale (closes 18:00) still works in snow.
+- [ ] **Retimed day** (museum + Fairy Tale): proposed in chat 2 Jan, waiting for OK. It drops the market graze and the anago-don.
+- [ ] **Fairy Tale:** check its own site / Instagram for closed days.
 - [ ] **Baisaou and Okome no Toriko:** check Instagram / own site the week before (Baisaou's closed days disagree across sources).
 
 *Compiled 1 Jan 2027 from the Wednesday draft plan and the route sweep. Links are Google Maps
