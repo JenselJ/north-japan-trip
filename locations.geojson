@@ -2537,17 +2537,17 @@
       },
       "properties": {
         "id": "morioka-azumaya",
-        "name": "Azumaya (wanko soba)",
+        "name": "Azumaya honten (wanko soba)",
         "name_ja": "東家 本店",
         "category": "Food & drink",
         "city": "Morioka",
-        "cost": "Wanko soba course ~¥3,300+",
-        "access": "Central Morioka, 中ノ橋通1-8-3",
-        "booking": "Reserve a 7-top ahead",
+        "cost": "Wanko 特 course ¥4,500, 特選 ¥5,500, 特上 ¥7,000 (tax incl., from 1 Dec 2025, own notice)",
+        "access": "Central Morioka, 中ノ橋通1-8-3, 2 min walk from the Iwate Bank Red Brick Building. No own car park: designated car parks, 1 h free for spends over ¥2,200",
+        "booking": "Weekday bookings for some seats only, by phone, and at honten only for an 11:00 start. Otherwise take a numbered ticket at the door from ~10:30; they ring a mobile when the table is ready",
         "stars": 1,
-        "dates": "",
-        "notes": "All-you-can-slurp wanko soba — big group event. One of Morioka's three great noodles.",
-        "url": "",
+        "dates": "Fri 5 Feb lunch: wanko option 2 of 2 (with Hatsukoma honten)",
+        "notes": "The classic, most theatrical served wanko soba: a server flips one mouthful into your bowl each time you finish, until you get the lid on; stacked bowls, certificate for everyone, plaque for 100+ bowls, 11 toppings and dessert. One server per 4 people. ⚠ On ticket days a table seats 4–5, so six would be split across two tables. The cheaper count-stick course ended Nov 2025. Founded 1907. Evidence: Google 4.2 (2,379), Tabelog 3.49. Fri 11:00–15:00 and 17:00–19:00; closed 1st Wed of the month. Cards OK, English pages on its site. One of Morioka's three great noodles. Tourist-friendliness 8/10 (est.): English site, ticket machine, cards.",
+        "url": "https://www.google.com/maps?cid=2351770530681640355",
         "added": "2026-08-19"
       }
     },
@@ -2745,10 +2745,135 @@
         "access": "盛岡市紺屋町1-2, on the Nakatsu River behind the Iwate Bank Red Brick building; 15–20 min off the Tōhoku Expwy. No own parking, use coin parking",
         "booking": "Not required — walk in",
         "stars": 0,
-        "dates": "Fri 5 Feb (Hanamaki → Aomori drive)",
+        "dates": "Fri 5 Feb: café option (Morioka)",
         "notes": "View and hidden: ivy-covered house with window seats over the Nakatsu River; reviewers call it Ghibli-like. Cake set, apple tart; snacks only, so plan lunch elsewhere. Same street as Konyacho Banya. Evidence: Google 4.2 (210); co-trip, Kinarino, Mapple. Google says Fri 11:30–20:00; older sources say irregular holidays. Small room; 6 should fit off-peak. Tourist-friendliness 4/10: small Japanese-only kissaten.",
         "url": "https://www.google.com/maps?cid=14318941618721147907",
         "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.161893,
+          39.695754
+        ]
+      },
+      "properties": {
+        "id": "morioka-hatsukoma-honten",
+        "name": "Hatsukoma honten (wanko soba)",
+        "name_ja": "初駒 本店",
+        "category": "Food & drink",
+        "city": "Morioka",
+        "cost": "Wanko all-you-can-eat 梅 course ¥3,400, or ¥3,900 with stacked bowls (group price list from 1 Dec 2025, tax incl.). 30-bowl fixed course ¥3,200",
+        "access": "East side of central Morioka, about 2 min drive (1.1 km) from the Iwate Bank Red Brick Building. Own parking",
+        "booking": "Required for the all-you-can-eat courses: online form on the shop's site (Japanese) or by phone",
+        "stars": 0,
+        "dates": "Fri 5 Feb lunch: wanko option 1 of 2 (with Azumaya honten)",
+        "notes": "Served wanko soba: a server flips one mouthful into your bowl each time you finish, until you get the lid on. Only this branch of the group stacks the bowls (+¥500). Plaque for 100+ bowls; no certificate for everyone found. No time limit on weekdays (60 min limit only weekends/holidays/peak). Best value of the Morioka wanko shops. Founded 1960. Evidence: Google 4.0 (538), Tabelog 3.48. Fri 11:00–15:00 (Google; own site says to 20:00). Closed Thu. Rooms seating 6–8 and 180 seats (own site), so six can sit together. No cards; e-money and QR OK. Tourist-friendliness 6/10 (est.): online booking form, used to tour groups, Japanese menu, no cards.",
+        "url": "https://www.google.com/maps?cid=11023138336541984135",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.148121,
+          39.702544
+        ]
+      },
+      "properties": {
+        "id": "morioka-cheesecake-tirol",
+        "name": "Cheesecake no Tirol, Ōdōri (cheesecake kissaten)",
+        "name_ja": "チーズケーキのチロル 大通店",
+        "category": "Food & drink",
+        "city": "Morioka",
+        "cost": "¥570 a slice; cake set ~¥800–1,000",
+        "access": "Ōdōri, about 8 min walk (630 m) from the Iwate Bank Red Brick Building. No own parking, use coin parking. Takeaway branch in the station's Fezan building (9:00–20:30, Fezan parking)",
+        "booking": "Not required — walk in",
+        "stars": 1,
+        "dates": "Fri 5 Feb: café option (Morioka)",
+        "notes": "Cheesecake watch-list pick. Opened 1967 as a kissaten and became Morioka's cheesecake specialist: baked cheesecake and the rare 'Yukidoke'. Evidence: Tabelog 3.50 (#4 of Morioka sweets), Google 4.0 (135). Fri 11:30–18:00, closed Mon. 15 seats, so six is tight at peak. All cards, IC and QR. No February closure notice on its site. Takeaway branch: https://www.google.com/maps?cid=2321879819354010900. Tourist-friendliness 7/10 (est.): every payment type, simple menu.",
+        "url": "https://www.google.com/maps?cid=12082292399461288194",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.138004,
+          39.705982
+        ]
+      },
+      "properties": {
+        "id": "morioka-kogensha-kahikan",
+        "name": "Kōgensha Kahikan (courtyard coffee house)",
+        "name_ja": "光原社 可否館",
+        "category": "Food & drink",
+        "city": "Morioka",
+        "cost": "Coffee and a sweet under ¥1,000",
+        "access": "Zaimokuchō, behind the Kōgensha craft shop; about 4 min drive (2.0 km) from the Red Brick Building, +8 min on the drive north. Paid parking ~20 m away",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Fri 5 Feb: café option (Morioka)",
+        "notes": "Courtyard coffee house behind Kōgensha, the shop that first published Kenji Miyazawa. Evidence: Tabelog 3.62 (top Morioka café), Kissaten 百名店 2021; Google 4.4 (305). Fri 10:00–16:30. Regular closure on the 15th of each month. ⚠ Takes a break of several days in Jan–Mar; 2027 dates not published (official site blocks scripts), so confirm the week before. 10 seats (3 counter, 7 table), so six is tight. No photos inside. PayPay, no cards. Tourist-friendliness 5/10 (est.).",
+        "url": "https://www.google.com/maps?cid=3872747003422480337",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.143653,
+          39.713503
+        ]
+      },
+      "properties": {
+        "id": "morioka-nagasawa-coffee",
+        "name": "NAGASAWA COFFEE (roaster)",
+        "name_ja": "NAGASAWA COFFEE",
+        "category": "Food & drink",
+        "city": "Morioka",
+        "cost": "¥1,000–2,000; beans to take home",
+        "access": "North of the centre, about 4 min drive (2.2 km) from the Red Brick Building, +9 min on the drive north. 2 own parking spaces",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Fri 5 Feb: café option (Morioka)",
+        "notes": "Morioka's headline specialty roaster, roasting on a restored 1960s Probat UG-15. Good for beans as a souvenir. Evidence: Tabelog 3.51, Google 4.5 (530). Fri 11:00–20:00, closed Thu. 12 seats, so six fills half. Cards OK. No cakes listed on its site. Tourist-friendliness 6/10 (est.): cards, books.",
+        "url": "https://www.google.com/maps?cid=17758908745920810715",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.156656,
+          39.703781
+        ]
+      },
+      "properties": {
+        "id": "morioka-clam-bon",
+        "name": "Clam Bon (own-roast kissaten)",
+        "name_ja": "クラムボン",
+        "category": "Food & drink",
+        "city": "Morioka",
+        "cost": "~¥700–1,000",
+        "access": "Konyachō, about 5 min walk (370 m) from the Red Brick Building. No parking, use coin parking",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Fri 5 Feb: café option (Morioka)",
+        "notes": "Small owner-run kissaten roasting its own coffee, with sweets. Evidence: Google 4.6 (208), the highest-rated café in our Morioka sweep; Tabelog 3.38. Fri 11:00–16:00. Opens only about two days a week (Google: Tue and Fri; Tabelog: Mon, Fri, Sat); Friday appears in both. 17 seats (3 tables of 4), so six at two tables. E-money and QR. Tourist-friendliness 4/10 (est.): tiny owner-run shop.",
+        "url": "https://www.google.com/maps?cid=15443874693654326305",
+        "added": "2027-01-02"
       }
     },
     {
