@@ -4431,6 +4431,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.860399,
+          38.270621
+        ]
+      },
+      "properties": {
+        "id": "sendai-okome-no-toriko",
+        "name": "Okome no Toriko (farmer's onigiri)",
+        "name_ja": "農家のおにぎり お米のトリコ",
+        "category": "Food & drink",
+        "city": "Sendai",
+        "cost": "~¥420 per onigiri, miso soup ~¥250 (sweep figures, not checked on its menu)",
+        "access": "0.9 km from the Hachiman house: 2 min by car or ~12 min walk. No parking of its own; the shop points to the coin car parks behind it (Times Sendai Hirosemachi, Hot House Hasekura No. 1). No street parking.",
+        "booking": "Walk in",
+        "stars": 0,
+        "dates": "Thu 4 Feb · MAIN breakfast: takeaway onigiri eaten at the house before the 10:00 check-out",
+        "notes": "Onigiri made to order from rice the owners grow themselves; opened 29 Jul 2024. Google 4.4 (26 reviews, still few). 7:30–14:30, closed Sat, Sun and public holidays (own site; longer holidays vary). Takeaway for 6, so one person fetches it (~8:30). Access 4/10: no parking, takeaway. Tourist 4/10 (est.): Japanese-only site and menu, small counter shop. Chosen 2 Jan 2027 as Thursday's main breakfast; backups Boulangerie Giraffe, then Ademain.",
+        "url": "https://www.google.com/maps?cid=5706344420446175530",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.8767011,
           38.353128
         ]
