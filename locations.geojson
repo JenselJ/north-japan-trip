@@ -2281,6 +2281,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          141.063796,
+          38.370448
+        ]
+      },
+      "properties": {
+        "id": "matsushima-shokado-kashiten",
+        "name": "Shōkadō Kashiten (purin and parfait café)",
+        "name_ja": "松華堂菓子店",
+        "category": "Food & drink",
+        "city": "Matsushima",
+        "cost": "~¥1,000 (purin set or castella set ~¥950–1,000)",
+        "access": "松島町松島町内109, 2F, on the Godaidō front street; no own parking, use the nearby public car parks",
+        "booking": "No bookings. 20 table seats, so 6 may be split at busy times",
+        "stars": 1,
+        "dates": "Thu 4 Feb (Sendai → Hanamaki drive) — dessert",
+        "notes": "Confectioner founded 1911 with a 2F café: house purin (often sells out), castella, parfaits with house anko. The highest café/sweets score in the Matsushima–Shiogama area: Tabelog 3.59 (558), Google 4.3 (674). Closed Tuesdays; Thu 10:00–17:00 (Tabelog says 17:30). Own site currently down, so hours are from Google and Tabelog. Cards (incl. AMEX) and QR accepted. Downstairs, Matsushima Yukitakeya sells fresh senbei and soft-serve. Tourist-friendliness 7/10: cards and QR, busy with visitors.",
+        "url": "https://www.google.com/maps?cid=17504351227369947286",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           141.0589956,
           38.3678491
         ]
