@@ -5031,6 +5031,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.3253834,
+          38.2487931
+        ]
+      },
+      "properties": {
+        "id": "yamagata-al-che-cciano-concerto",
+        "name": "Yamagata 0035 Al-chè-cciano Concerto (chef Okuda's Italian)",
+        "name_ja": "ヤマガタ0035 アル・ケッチァーノ コンチェルト",
+        "category": "Food & drink",
+        "city": "Yamagata",
+        "cost": "Lunch A ¥5,500 pp (6 dishes) = ¥33,000 for 6, paid at the restaurant (cards OK). Plus Tabelog's ¥440 pp system fee (¥2,640), already charged and non-refundable",
+        "access": "Futaba-chō, by Yamagata Stn west exit, next to Yamagin Kenmin Hall. Park in the Kenmin Hall car park: the restaurant gives a 1-hour free ticket per car",
+        "booking": "BOOKED (1 Jan 2027, Tabelog online): Wed 3 Feb, 13:30 seating, 6 people, Lunch A Course (Part 2). No restaurant cancellation fee until 05:59 Tue 2 Feb JST; the Tabelog fee is lost if we cancel",
+        "stars": 1,
+        "dates": "Wed 3 Feb, 13:30–15:00 lunch (Zaō → Ginzan day trip from Sendai). Table held 1.5 h; leave ~15:05 for the 16:40 Ginzan shuttle",
+        "notes": "Chef Masayuki Okuda's own Yamagata-city restaurant (his Tsuruoka flagship Al Chè-cciano has 2 Gault&Millau toques and is a Tabelog Italian 百名店 2025). Cooking built on produce from all 35 Yamagata municipalities. Lunch A includes one raw \"oil sushi\" starter; the rest is cooked. Closed Tuesdays and the 2nd and 4th Wednesdays; 3 Feb is the 1st Wednesday. Tabelog 3.58. Tourist-friendliness 7/10: English online booking, cards OK, fixed course so little menu to read.",
+        "url": "https://www.google.com/maps?cid=6032944064139138393",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.4373997,
           38.3125626
         ]
