@@ -4556,6 +4556,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          141.044089,
+          38.327592
+        ]
+      },
+      "properties": {
+        "id": "shiogama-nakaoroshi-my-kaisendon",
+        "name": "Shiogama fish market — build-your-own seafood bowl",
+        "name_ja": "塩釜水産物仲卸市場 マイ海鮮丼コーナー",
+        "category": "Food & drink",
+        "city": "Shiogama",
+        "cost": "¥2,000–3,000",
+        "access": "塩竈市新浜町1-20-74; free market car park. +8 min off the Sendai → Matsushima drive",
+        "booking": "Walk in (no bookings)",
+        "stars": 0,
+        "dates": "Thu 4 Feb (Sendai → Hanamaki drive) — late-morning graze",
+        "notes": "Walk ~100 wholesale stalls, buy sashimi and seafood marked 'MY海鮮丼', then order a rice set at stall 6 and build your own bowl; the market suggests sharing packs between 3–4. Rice corner will grill oysters/scallops bought in the market. Open since 1965. Tabelog 3.49 (296), Google 3.9 (59). Closed Wednesdays; the market's own 2027 calendar shows Thu 4 Feb open. Rice corner Thu 6:30–13:00 on Google, 7:00–12:00 weekdays on Tabelog, and stalls start closing after noon, so arrive by ~11:00. Winter: the BBQ terrace is closed 1 Dec – 19 Mar and the free grill is paused. Rice corner takes e-money/QR, no cards; stalls likely cash. Tourist-friendliness 6/10: point-and-buy, English page on the market site, mostly cash.",
+        "url": "https://www.google.com/maps?cid=10052256264357697894",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.5303001,
           38.040804
         ]
