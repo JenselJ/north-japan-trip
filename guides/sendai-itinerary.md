@@ -49,7 +49,7 @@ sweet stops add about ¥200–500 each.
 ### To check before Wednesday
 - [x] **Kawaraya day bath dropped** (organiser, 1 Jan 2027: we don't want to go).
 - [x] **TAKAYU Onsen Parlor dropped** (organiser, 1 Jan 2027): its website lists Wednesday as a closed day. The morning now starts an hour later (leave 9:00) and we park in Yamagata ~12:30.
-- [ ] **Pick breakfast:** Le Manger, Sukiya or Bakery Nakamuraya, or a sit-down place from the new shortlist.
+- [ ] **Pick breakfast.** Decided 1 Jan 2027: **takeaway from a Sendai bakery as we leave**, eaten in the cars, then optionally a bigger breakfast, more pick-ups or sweets **on the way** to Zaō. The sit-down-in-Sendai shortlist (Ishiiya café, Westin, Royal Host) was turned down for this. Bakery and on-the-way shortlists being researched.
 - [x] **Iga-mochi Sanbe opening time** no longer matters: we pass ~10:00.
 - [x] **Mitsubachi collab café:** runs until 31 Mar 2027, so it's on for 3 Feb. If we go, book seats on LINE.
 - [ ] Zaō snow: check the live cam / ropeway Instagram the week before.
