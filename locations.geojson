@@ -5156,6 +5156,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.3948119,
+          38.1672681
+        ]
+      },
+      "properties": {
+        "id": "yamagata-maruden-takayu-manju",
+        "name": "Maruden Shōten Takayu Manjū Yunoka",
+        "name_ja": "丸伝商店 高湯饅頭湯ノ香",
+        "category": "Food & drink",
+        "city": "Yamagata",
+        "cost": "¥500–700 (manjū ice-cream ¥500; 6 manjū to take home ¥1,200)",
+        "access": "On Takayu-dōri in Zaō Onsen village, ~200 m from TAKAYU Onsen Parlor and ~600 m (8 min walk) from the ropeway base station. Shop parking unknown: use the lot in front of the Zaō gym (蔵王体育館), as for TAKAYU",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Wed 3 Feb · optional, Zaō Onsen village 11:00–12:40",
+        "notes": "Wagashi watch-list: onsen manjū (black-sugar dough, koshi-an) steamed in the shop. Manjū ice-cream ¥500 (soft-serve topped with a warm manjū), 6 manjū to take home ¥1,200, tama-konnyaku ¥200. Evidence: Google 4.8 (43); opened 2024; featured in the travel magazine 旅の手帖 (Jan 2026). Hours Wed 10:00–16:00, irregular closing days. Mostly takeaway; seating not confirmed, so don't count on 6 seats. Tourist-friendliness 6/10: a few simple items, easy to order by pointing.",
+        "url": "https://www.google.com/maps?cid=10139794602587248989",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.4373997,
           38.3125626
         ]
