@@ -2081,6 +2081,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          141.310761,
+          38.429576
+        ]
+      },
+      "properties": {
+        "id": "ishinomaki-ishinomori-manga-museum",
+        "name": "Ishinomori Manga Museum (Ishinomori Mangattan)",
+        "name_ja": "石ノ森萬画館",
+        "category": "Anime",
+        "city": "Ishinomaki",
+        "cost": "¥1,300 adult (¥900 between special exhibitions)",
+        "access": "28 min from Matsushima; adds ~15 min to the Matsushima → Kashoen drive (111 min on from here, dry). No car park of its own: use the city-run Kawamachi multi-storey opposite (2 h free) or the free Nakase Park Hachiman-chō car park (43 spaces, 9:00–18:30).",
+        "booking": "Walk in",
+        "stars": 0,
+        "dates": "Thu 4 Feb · OPTION on the drive to Kashoen (leave Matsushima ~14:30)",
+        "notes": "Museum of Shōtarō Ishinomori (Cyborg 009, Kamen Rider) in a spaceship-shaped building on a river island. Reopened 9 Jan 2027 after renovation; special exhibition 'Kamen Rider Illustration Works' 9 Jan – 4 Apr 2027. Own site: 9:00–17:00, closed Tuesdays, so Thu 4 Feb is open (Google's listing still shows only Friday, left over from the closure). Fee and parking from its own site. Allow ~1 h. Google 4.2 (4,411). Access 8/10: big free/2-h-free car parks opposite, no group limits. Tourist 7/10: large museum, English walking map on its site. Chosen 2 Jan 2027 as an option.",
+        "url": "https://www.google.com/maps?cid=9963523197343111689",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           141.1230596,
           39.1950285
         ]
