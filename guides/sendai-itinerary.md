@@ -56,5 +56,46 @@ food and sweet stops add about ¥150–600 each.
 - [x] **Mitsubachi collab café:** runs until 31 Mar 2027, so it's on for 3 Feb. If we go, book seats on LINE.
 - [ ] Zaō snow: check the live cam / ropeway Instagram the week before.
 
+---
+
+## Thursday 4 Feb: Sendai → Shiogama → Matsushima → Kashoen (Hanamaki)
+
+Check out of the Hachiman house at 10:00 and check in at [Kashoen](https://www.google.com/maps?cid=18281723170530478892)
+between 15:00 and 19:00. **Dinner and breakfast are included at Kashoen**, so today's food is
+brunch, lunch, snacks and sweets. Drive times are dry-road estimates; add ~30% for snow.
+
+**Food picks** (organiser, 1 Jan 2027): the **conveyor sushi is the main meal**; also saved are
+the **anago-don**, the **Shiogama fish market** and **Genzou**. Desserts flagged: **MURATA**,
+**Shōkadō Kashiten** and **Matsushima Purin-tei**. All seven are pins with full checks in
+`locations.geojson`. The order and times below are a **draft**, not yet confirmed.
+
+| Time | What | Where | Est. pp | Notes |
+|---|---|---|---|---|
+| **10:00** | Leave the house | [Hachiman house](https://www.airbnb.com.au/rooms/1733695699852167158) | | 22 min to MURATA. |
+| **~10:25** | ★ Cakes to take away | [MURATA](https://www.google.com/maps?cid=2451594357413705982), Tagajō | ¥600–1,000 | **Cakes.** Tabelog **Sweets EAST 百名店 six times** (2018–2026), 3.62; Google 4.3 (788). Mille-feuille, chocolat mélange, macarons. Takeaway only. 10:00–18:30, **closed Tue and Wed plus extra days posted monthly** (January has a Thursday off). **Own car park**; don't park on the street. Only ~4 groups inside at once; busiest right at opening. Cards OK. Tourist 6. |
+| **~10:50** | Fish market graze | [Shiogama fish market, My Kaisen-don](https://www.google.com/maps?cid=10052256264357697894) | ¥1,500 | 10 min from MURATA. Buy seafood at the stalls marked "MY海鮮丼" and build bowls with a rice set from stall 6. **Share packs and bowls**, since the sushi comes next. Market is open Thu 4 Feb (its own 2027 calendar). **Be there by ~11:00**: stalls start closing after noon. Winter: BBQ terrace closed; the rice corner grills oysters and scallops for you. Free car park. Mostly cash; rice corner takes QR. Tourist 6. |
+| **~11:50** | ★ **Main meal:** conveyor sushi | [Kaisen Zushi Shiogama-kō](https://www.google.com/maps?cid=6056959766859012419) | ¥1,500–3,000 | 8 min from the market. **Sushi EAST 百名店 (2021)**, rare for a conveyor shop; Tabelog 3.61 (1,196), Google 4.3 (3,480). 10:00–20:00 daily. **Two tatami rooms seat 6 each.** Own car park. Cards, Suica, PayPay. Tabelog says it takes bookings; method not confirmed. Tourist 8. |
+| **~13:00** | Drive to Matsushima | | | 14 min. **Park once** in a Matsushima public car park near Godaidō; everything below is within ~10 min walk. |
+| **~13:15** | Grilled oysters | [Genzou](https://www.google.com/maps?cid=2500471685694068473) | ¥700–1,500 | Oysters grilled in the shell (¥300–400 each), winter oyster chowder ¥700, gyūtan croquette ¥400. Tabelog 3.45, Google 4.2 (283). 10:00–16:00, irregular days off. 10 outdoor seats. Cash only. Tourist 5. |
+| **by 14:00** | ***Optional:*** anago-don | [Santori Chaya](https://www.google.com/maps?cid=18229918988000828611) | (¥2,000–3,300) | Matsushima's anago-don from a shop that has served it for ~50 years; Tabelog 3.49 (438). **Weekday lunch 11:00–14:00**, closed Wed. 2F tatami room (26 seats) faces the bay, so 6 fit. Phone booking in Japanese (calls after 14:00). Cash or PayPay only. 4 parking spaces. Tourist 5. **See "to decide" below.** |
+| **~14:15** | ★ Purin and parfait | [Shōkadō Kashiten](https://www.google.com/maps?cid=17504351227369947286) | ~¥1,000 | **Purin.** Confectioner since 1911, 2F café: house purin (sells out), castella, parfaits. Top café score in the area: Tabelog 3.59, Google 4.3 (674). Thu 10:00–17:00, closed Tue. 20 table seats, no bookings, so 6 may be split. Cards and QR. Tourist 7. |
+| **~15:00** | ★ Purin specialist | [Matsushima Purin-tei](https://www.google.com/maps?cid=17814176944067857915) | ~¥400–600 (est.) | **Purin.** Made in-shop daily: smooth vanilla, firm, three-layer zunda, stretchy zunda-mochi purin, Date Masamune cocoa-orange, purin soft-serve. Google 4.5 (67), but only open since 2025. 10:00–17:00, irregular days off. Likely cash. Tourist 6. |
+| **~15:30** | Drive to Kashoen | [Kashoen](https://www.google.com/maps?cid=18281723170530478892) | | 125 min dry, ~160 in snow, so ~17:35–18:10. Check-in closes 19:00. |
+
+**Thursday ≈ ¥5,500–6,500 pp** for MURATA, the market graze, sushi, Genzou and both purin
+stops. The optional anago-don adds ¥2,000–3,300. Car park fees are not counted.
+
+**Closed on Thursday, so not options:** the tourism association's oyster hut (open Mon, Wed
+and Fri this season), Sushi Tetsu in Shiogama (closed Thu). Café le Roman's hill road is
+closed all winter.
+
+### To decide / check before Thursday
+- [ ] **Three seafood meals in ~3 hours:** market graze (~10:50), sushi (~11:50) and anago-don (by 14:00). Keep all three small and shared, or drop one.
+- [ ] **MURATA's February closed days:** it posts them monthly on its site; January had an extra Thursday off. Check in late January.
+- [ ] **Kaisen Zushi booking:** find out how to book a tatami room for 6 (its own site is script-only).
+- [ ] **Santori Chaya:** if we keep it, phone to book the 2F tatami (Japanese; calls after 14:00).
+- [ ] **Matsushima car park** for 2 cars near Godaidō: capacity and price not checked yet.
+- [ ] **Genzou and Purin-tei** have irregular days off: check their site or Instagram the week before.
+
 *Compiled 1 Jan 2027 from the Wednesday draft plan and the route sweep. Links are Google Maps
 listings found with `tools/maps_cid.py`.*
