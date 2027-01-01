@@ -3631,6 +3631,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.5303089,
+          38.5702498
+        ]
+      },
+      "properties": {
+        "id": "obanazawa-meiyuan",
+        "name": "Meiyū-an",
+        "name_ja": "めいゆう庵",
+        "category": "Food & drink",
+        "city": "Obanazawa",
+        "cost": "¥300–600",
+        "access": "銀山新畑438-2, Ginzan Onsen, by the Waraku foot bath; ~3–4 min walk from the Ginzan shuttle stop. No cars in Ginzan in winter: park at Taishō Romankan and take the shuttle",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Wed 3 Feb · optional, first stop in Ginzan ~16:50 (closes 17:00)",
+        "notes": "Wagashi watch-list: Ginzan confectioner. Karintō manjū (crisp black-sugar manjū), Ginzan manjū, watermelon daifuku, zunda mochi, cheese manjū, and 'Haikara-san' curry bread. Evidence: Tabelog 3.33 (111). Closes 17:00 on 3 Feb per Ginzan's official winter shop schedule (Tabelog says 17:30), so go here first off the 16:40 shuttle. Takeaway from a showcase. Tourist-friendliness 6/10: point at the case, in a town used to visitors.",
+        "url": "https://www.google.com/maps?cid=16356514640287031998",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.5300687,
           38.5704194
         ]
