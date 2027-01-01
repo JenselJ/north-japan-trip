@@ -2231,6 +2231,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          141.065566,
+          38.370387
+        ]
+      },
+      "properties": {
+        "id": "matsushima-santori-chaya",
+        "name": "Santori Chaya (Matsushima anago-don)",
+        "name_ja": "味処 さんとり茶屋",
+        "category": "Food & drink",
+        "city": "Matsushima",
+        "cost": "¥2,000–3,300 (kaki-tendon ¥2,530, oyster set ¥3,300 per the 2026–27 kaki-don leaflet)",
+        "access": "松島町松島仙随24-4-1; 4 own parking spaces, otherwise the Matsushima public car parks; ~9 min walk from Matsushima-Kaigan Station",
+        "booking": "Phone booking (Japanese; the shop asks for calls after 14:00). 2F tatami room with 26 seats facing the bay, so 6 fit",
+        "stars": 0,
+        "dates": "Thu 4 Feb (Sendai → Hanamaki drive) — anago-don",
+        "notes": "About 50 years serving Matsushima's anago-don (conger-eel bowl); also oysters. Tabelog 3.49 (438), Google 4.0 (591). Own site: weekday lunch 11:00–14:00, closed Wednesdays and Tuesday evenings. 35 seats (9 counter + 26 tatami upstairs). Cash or PayPay only. Tourist-friendliness 5/10: cash/PayPay only, Japanese menu, phone booking.",
+        "url": "https://www.google.com/maps?cid=18229918988000828611",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           141.0589956,
           38.3678491
         ]
