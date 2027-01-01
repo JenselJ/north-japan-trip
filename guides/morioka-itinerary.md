@@ -3,12 +3,13 @@
 **Six of us**, driving. We wake up at [Kashoen](https://www.google.com/maps?cid=18281723170530478892)
 in Hanamaki Onsen (check-out 11:00) and sleep at the Aomori Chūō house (check-in from 15:00,
 see [aomori.md](aomori.md)). **The fixed point is dinner at Takaku in Aomori, seated by
-18:00–18:30**, so we leave Morioka by **15:00**. Morioka → Aomori is about 2.5 h on dry roads
-(OSRM); allow about 3 h in snow.
+18:00–18:30** (the show starts at 19:00). We drive north via **Iwate-san SA and Towada Art
+Center** (decided 2 Jan 2027, see "Drive north" below), so we now leave Morioka at about
+**14:00**, not 15:00. Direct, Morioka → Aomori would be about 2.5 h on dry roads (OSRM).
 
 Timings:
 - Kashoen → central Morioka: about 30 min.
-- That gives us roughly **11:30–15:00 in Morioka**.
+- That gives us roughly **11:30–14:00 in Morioka** (it was 15:00 before the Towada stop).
 - If we have coffee at Saryo Kadan in Hanamaki first (opens 10:00; see [cafes.md](cafes.md)),
   we arrive closer to 11:45.
 
@@ -31,6 +32,13 @@ reference only.
   don't appeal to the group unless the store itself is really cool. A search for shopping that
   suits the group (anime and hobby, vintage clothing, fun shops) is under way.
 - **Still open:** whether to keep Saryo Kadan in the morning. Also the shopping stop.
+
+**Added 2 Jan 2027 (organiser), after the route sweep:**
+- **Iwate-san SA (northbound)** is the first stop on the drive north.
+- **Towada Art Center** for about 30 min, arriving around **16:30, when the winter illumination
+  switches on**. Leaving Morioka at ~14:00 instead of 15:00 costs the 13:45–14:45 shopping /
+  second-café slot.
+- **One snack stop, three options:** Mayerling, Tirol Yamagishi or Fusetsu-ka. Pick on the day.
 
 ## Lunch: wanko soba (pick one)
 
@@ -59,6 +67,50 @@ Clam Bon, Fukakusa and Azumaya are within a few minutes' walk of each other in K
 Tirol is 8 min west on foot. Kōgensha and NAGASAWA are short drives north, so they suit the
 end of the visit, on the way to the expressway.
 
+## Drive north: Morioka → Iwate-san SA → Towada Art Center → Aomori
+
+Added by the organiser on 2 Jan 2027. It's the east route to Aomori: about 2 h to Towada, then
+1 h 15 min on to Takaku, about **3 h 20 min of driving on dry roads** (OSRM), against 2.5 h
+direct. "Access" is a /10 score for parking for our van or 2 cars and room for 6.
+
+**Why ~16:30 at Towada, and not earlier or later.** The museum's galleries take last entry at
+16:30 and close at 17:00. The **winter illumination (blue LEDs across Art Square) switches on
+at 16:30** and runs to 21:00, from 18 Dec to 21 Feb (iwafu event listing; museum hours from its
+own site). For a quick 30 min, **arriving at 16:30 is fine**: we get the outdoor artworks and
+the lights, both free, and skip the paid galleries. Sunset is about 16:55, so the lights
+look brighter the longer we stay. **The real limit is leaving by 17:00**: Towada → Takaku is
+~75 min dry, about 90 min in snow, so 17:00 gets us seated at ~18:15 dry or ~18:30 in snow,
+before the 19:00 show. Arriving later than 16:30 only shortens the visit. To see Ron Mueck's
+giant *Standing Woman* and the other indoor works as well, arrive by ~16:15 (¥1,800) and leave
+Morioka ~15 min earlier.
+
+| ~Time (dry) | Stop | Why | ¥ pp | Fri 5 Feb | Access | Tourist |
+|---|---|---|---|---|---|---|
+| **14:00** | Leave central Morioka | In snow, leave ~13:30 to keep the same Towada time | | | | |
+| ~14:30–14:45 | [Iwate-san SA (northbound)](https://www.google.com/maps?cid=10631241506186367879) | Yakebashiri "lava-flow" soft-serve (¥500) and Iwate-san melon pan (¥285, bakery until 17:00). On the Tōhoku Expressway, ~29 min from Hatsukoma. Google 3.7 (3,424) | ~¥500–800 | 7:00–21:00 | 10: big SA car park | 7 |
+| | **One snack stop**: pick one of the three below | | | | | |
+| ~16:30–17:00 | ★ [Towada Art Center](https://www.google.com/maps?cid=16933665965340438156) | Outdoor works (Kusama and others in Art Square) under the winter illumination. **Last chance:** the museum closes for a refit from 1 Apr 2027 to 31 Mar 2028. Fri 5 Feb is open (the 2027 maintenance closure was 12–15 Jan, own site). Google 4.4 (3,866) | Free outside; ¥1,800 galleries | Galleries 9:00–17:00 (last entry 16:30); lights 16:30–21:00 | 8: winter lot 75 spaces, 2 min walk (own site) | 9 |
+| **17:00** | Leave for Takaku | ~75 min dry, ~90 min in snow, via Noheji and the Route 4 coast | | | | |
+| ~18:15 | [Takaku](https://www.google.com/maps?cid=13742538135935885215) dinner, Aomori | Seated before the 19:00 show | | | | |
+
+**Snack stop (three options, one of them):**
+
+| Option | Place | What | ¥ pp | Adds | Fri 5 Feb | Access | Tourist |
+|---|---|---|---|---|---|---|---|
+| 1 | [Mayerling](https://www.google.com/maps?cid=12681112910347381012), Takizawa | Cake café, before the expressway. Google 4.4 (159), Tabelog 3.14 | ~¥500–700 | +2 min | 10:00–17:30 (closed Mon–Tue) | 5: 4–5 spaces (Tabelog) | 4: no cards, no photos inside |
+| 2 | [Cheesecake no Tirol, Yamagishi](https://www.google.com/maps?cid=2951953606538224530), Morioka | Branch of the cheesecake specialist, before the expressway. Google 4.1 (70) | ¥570 a slice | +7 min | 10:15–18:15 daily | 7: parking (sweep, unconfirmed) | 7 |
+| 3 | [Fusetsu-ka](https://www.google.com/maps?cid=4579470893245858167), Ashiro | Tofu maker: tofu doughnuts, soy-milk gelato. Tabelog 3.41, Google 4.2 (532). ~20 min after the SA | ~¥300–800 | +1 min (OSRM route via Ashiro) | 10:00–18:00 | 5: 25 spaces, ~5 seats in winter (Tabelog) | 5 |
+
+Each option adds ~10 min for the stop itself. Options 1 and 2 come before the SA. Option 3
+comes after it. **If Tirol is the café in Morioka at lunchtime, option 2 is a repeat**, so
+take 1 or 3. Next to the museum (5 min walk) is [Sōma Kashiho](https://www.google.com/maps?cid=14718692967840419035)
+(apple pie ~¥240, Google 4.7, until 18:00), if we want to buy something there instead.
+
+**Route caveat:** OSRM goes from the SA via Route 282, Ashiro and Ninohe to Route 4. In snow
+we may stay on the expressway (Tōhoku → Hachinohe Expressway); OSRM can't time that.
+From Towada onward it must go via Noheji, because the direct road over Hakkōda (Route 103) is
+closed in winter.
+
 ## Draft shape of the day (not yet approved)
 
 | Time | What |
@@ -67,11 +119,14 @@ end of the visit, on the way to the expressway.
 | ~11:00–11:30 | Drive to Morioka (about 30 min) |
 | ~11:30–12:30 | Wanko soba: Hatsukoma or Azumaya |
 | ~12:45–13:45 | Café: one of the five (Tirol, Fukakusa or Clam Bon if we're in the centre) |
-| ~13:45–14:45 | Shopping (to be chosen) and/or a second café on the way out (Kōgensha or NAGASAWA) |
-| **15:00** | Leave for Aomori, about 2.5–3 h, for Takaku by 18:00–18:30 |
+| **~14:00** | Leave Morioka (13:30 in snow). Iwate-san SA, one snack stop, Towada Art Center ~16:30–17:00 |
+| **17:00** | Leave Towada for Takaku, seated ~18:15–18:30, show 19:00 |
 
-**Low-end estimate ≈ ¥4,700 pp** (Hatsukoma ¥3,900 + one café ¥800). It would be ¥5,300 with
-Azumaya. Parking fees and shopping are not counted.
+The old 13:45–14:45 shopping / second-café slot is gone.
+
+**Low-end estimate ≈ ¥5,500 pp** (Hatsukoma ¥3,900 + one café ¥800 + SA soft-serve ¥500 +
+snack ~¥300; Towada outdoors is free). It would be ¥6,100 with Azumaya, and ¥1,800 more each
+for the galleries. Parking fees and shopping are not counted.
 
 ## To check before Friday
 

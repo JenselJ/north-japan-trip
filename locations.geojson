@@ -547,7 +547,7 @@
         "stars": 1,
         "dates": "Fri 5 Feb dinner",
         "notes": "Live Tsugaru shamisen and Nebuta festival music every night, 19:00 for ~40 min, with an Aomori menu (ginger-miso oden, kaiyaki, local fish). An activity as much as a meal. Tabelog 3.46 — the food is solid, not the draw. Private rooms; Mon–Sat 17:00–22:00 (closed Sun per listings).",
-        "url": "https://tabelog.com/en/aomori/A0201/A020101/2000321/",
+        "url": "https://www.google.com/maps?cid=13742538135935885215",
         "added": "2026-12-30"
       }
     },
@@ -849,6 +849,56 @@
         "notes": "Old carriages heated by pot-bellied coal stoves; staff grill dried squid on the stove and you eat it on board. Runs daily 1 Dec 2026 – 31 Mar 2027. Out of Goshogawara 9:35 / 12:00 / 14:40 (~44 min); back from Tsugaru-Nakasato 10:46 / 13:37 / 15:54. Weather can cancel it. Pin = Tsugaru-Goshogawara station.",
         "url": "https://tsutetsu.com/lp",
         "added": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.046361,
+          39.913871
+        ]
+      },
+      "properties": {
+        "id": "hachimantai-iwate-san-sa-north",
+        "name": "Iwate-san SA (northbound)",
+        "name_ja": "岩手山サービスエリア (下り)",
+        "category": "Food & drink",
+        "city": "Hachimantai",
+        "cost": "~¥500–800 (Yakebashiri soft-serve ¥500, Iwate-san melon pan ¥285)",
+        "access": "Tōhoku Expressway northbound, ~29 min from central Morioka. Big free SA car park",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Fri 5 Feb ~14:30, first stop on the drive Morioka → Towada → Aomori",
+        "notes": "Expressway rest stop with two treats: the Yakebashiri 'lava-flow' soft-serve (snack corner 8:00–20:00) and Iwate-san melon pan (bakery until 17:00). SA open 7:00–21:00. Google 3.7 (3,424); snack corner Tabelog 3.39. Access 10, Tourist 7 (est.).",
+        "url": "https://www.google.com/maps?cid=10631241506186367879",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.021888,
+          40.078617
+        ]
+      },
+      "properties": {
+        "id": "hachimantai-fusetsuka",
+        "name": "Fusetsu-ka (tofu maker: tofu doughnuts, soy gelato)",
+        "name_ja": "ふうせつ花",
+        "category": "Food & drink",
+        "city": "Hachimantai",
+        "cost": "~¥300–800",
+        "access": "八幡平市保戸坂236 (Ashiro); ~20 min past Iwate-san SA, adds ~1 min on the OSRM route to Towada",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Fri 5 Feb: snack-stop option 3 of 3 on the drive north",
+        "notes": "Well-known tofu and yuba maker with tofu doughnuts and soy-milk gelato. Tabelog 3.41, Google 4.2 (532). Fri 10:00–18:00, open year-round (own site per sweep). 25 car spaces but only ~5 seats in winter, so effectively takeaway (Tabelog). Access 5, Tourist 5 (est.).",
+        "url": "https://www.google.com/maps?cid=4579470893245858167",
+        "added": "2027-01-02"
       }
     },
     {
@@ -2873,6 +2923,31 @@
         "dates": "Fri 5 Feb: café option (Morioka)",
         "notes": "Small owner-run kissaten roasting its own coffee, with sweets. Evidence: Google 4.6 (208), the highest-rated café in our Morioka sweep; Tabelog 3.38. Fri 11:00–16:00. Opens only about two days a week (Google: Tue and Fri; Tabelog: Mon, Fri, Sat); Friday appears in both. 17 seats (3 tables of 4), so six at two tables. E-money and QR. Tourist-friendliness 4/10 (est.): tiny owner-run shop.",
         "url": "https://www.google.com/maps?cid=15443874693654326305",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.16541,
+          39.729564
+        ]
+      },
+      "properties": {
+        "id": "morioka-tirol-yamagishi",
+        "name": "Cheesecake no Tirol, Yamagishi branch",
+        "name_ja": "チーズケーキのチロル 山岸店",
+        "category": "Food & drink",
+        "city": "Morioka",
+        "cost": "¥570 a slice (Ōdōri price)",
+        "access": "盛岡市山岸6-34-15; adds ~7 min on the way to the Tōhoku Expressway",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Fri 5 Feb: snack-stop option 2 of 3 on the drive north",
+        "notes": "Branch of Morioka's cheesecake specialist (the Ōdōri kissaten is a café option the same day). Google 4.1 (70). Open daily 10:15–18:15. Parking reported by the sweep, not yet confirmed. Access 7, Tourist 7 (est.).",
+        "url": "https://www.google.com/maps?cid=2951953606538224530",
         "added": "2027-01-02"
       }
     },
@@ -5231,6 +5306,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          141.104187,
+          39.747219
+        ]
+      },
+      "properties": {
+        "id": "takizawa-mayerling",
+        "name": "Mayerling (cake shop)",
+        "name_ja": "マイヤーリング",
+        "category": "Food & drink",
+        "city": "Takizawa",
+        "cost": "~¥500–700 a cake",
+        "access": "滝沢市土沢525; 11 min from central Morioka, adds ~2 min on the way to the Tōhoku Expressway",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Fri 5 Feb: snack-stop option 1 of 3 on the drive north",
+        "notes": "Cake café. Google 4.4 (159), Tabelog 3.14. Fri 10:00–17:30, closed Mon–Tue. No cards; no photos inside. 4–5 car spaces (Tabelog). Access 5, Tourist 4 (est.).",
+        "url": "https://www.google.com/maps?cid=12681112910347381012",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.8930761,
           40.4261279
         ]
@@ -5316,13 +5416,13 @@
         "name_ja": "十和田市現代美術館",
         "category": "Unique / rare",
         "city": "Towada",
-        "cost": "~¥1,800 special + permanent (confirm)",
-        "access": "十和田市西二番町10-9; 9:00–17:00 (last entry 16:30), closed Mondays",
+        "cost": "¥1,800 incl. permanent collection (own site); outdoor works and illumination free",
+        "access": "十和田市西二番町10-9; 9:00–17:00 (last entry 16:30), closed Mondays. Winter parking: Nishi-Nibanchō lot, 75 spaces, 2 min walk (own site)",
         "booking": "Walk-in",
         "stars": 1,
-        "dates": "FLAG — took a maintenance closure Feb 2–6 in 2026; verify the 2027 Feb calendar before a Feb 5 visit",
-        "notes": "Standout contemporary museum — Kusama, flower-horse, Ron Mueck + outdoor art street. [SOUTH], clusters with Daishōen and the Oirase icefall loop on Feb 6.",
-        "url": "",
+        "dates": "Fri 5 Feb ~16:30–17:00 on the drive Morioka → Aomori, for the winter illumination",
+        "notes": "Contemporary art museum: Ron Mueck's 4 m Standing Woman inside; Kusama and other works outdoors in Art Square. Arts Towada Winter Illumination (blue LEDs in Art Square) 16:30–21:00, 18 Dec 2026 – 21 Feb 2027. Fri 5 Feb is open: the 2027 maintenance closure was 12–15 Jan (own site). The museum closes for a refit 1 Apr 2027 – 31 Mar 2028. Google 4.4 (3,866). Access 8, Tourist 9 (est.).",
+        "url": "https://www.google.com/maps?cid=16933665965340438156",
         "added": "2026-08-20"
       }
     },
