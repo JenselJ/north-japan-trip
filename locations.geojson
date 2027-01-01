@@ -5206,6 +5206,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.3378024,
+          38.2546605
+        ]
+      },
+      "properties": {
+        "id": "yamagata-eigyokudo",
+        "name": "Eigyokudō (main shop)",
+        "name_ja": "榮玉堂",
+        "category": "Food & drink",
+        "city": "Yamagata",
+        "cost": "¥300–800 (dorayaki from ~¥200)",
+        "access": "旅篭町2-1-45, Hatagomachi. 3 min / 2 km drive from the Kenmin Hall car park (Yamagata Stn), and on the way north: adds under 1 min to the drive to Taishō Romankan. Parking unknown",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Wed 3 Feb · optional, quick grab ~15:00–15:15 right after lunch",
+        "notes": "Wagashi watch-list: Edo-period confectioner known for fluffy dorayaki in many flavours (red bean, matcha, fresh cream, Camembert, Mont Blanc); the café does anmitsu and zenzai. Some flavours sell out in the morning. Evidence: Tabelog 和菓子 EAST 百名店 2023 and 2026, Sweets EAST 百名店 2023; Google 4.4 (678). Hours 9:00–18:00, café 10:00–17:00 (LO 16:30); closed Mon and Tue. Café seat count unknown. Its cheesecake café, eigyokudo Cafe Yamagata, is ~100 m away, so park once for both. Keep it to ~10 min: the 16:40 Ginzan shuttle is booked. Tourist-friendliness 5/10: display case you can point at; café menu Japanese only.",
+        "url": "https://www.google.com/maps?cid=9398774691919374481",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.4373997,
           38.3125626
         ]
