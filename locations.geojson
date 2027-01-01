@@ -4156,6 +4156,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.8873246,
+          38.2580897
+        ]
+      },
+      "properties": {
+        "id": "sendai-gyoza-tantanmen-gin",
+        "name": "Gyōza & Tantanmen Gin",
+        "name_ja": "餃子と担々麺 吟",
+        "category": "Food & drink",
+        "city": "Sendai",
+        "cost": "~¥1,000 pp",
+        "access": "Tsutsujigaoka 4-8-6, 1F. 5 min walk from Sendai Station's east side (2 min from Miyagino-dōri subway stn). 3.5 km from the Hachiman house, 1.8 km from the lights. No parking",
+        "booking": "No bookings. 10 counter seats only and queues form, so 6 of us eat in shifts or split up",
+        "stars": 0,
+        "dates": "Tue 2 Feb dinner option (Sendai arrival)",
+        "notes": "Gyōza and tantanmen (Sichuan-style sesame-chilli noodles). Tabelog 3.59. Mon–Sat 11:00–22:00, Sun/holidays 11:00–15:00, irregular closures. Cash only. Tourist 4/10: small counter, cash only.",
+        "url": "https://www.google.com/maps?cid=10145279349318157511",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.8767011,
           38.353128
         ]
