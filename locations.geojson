@@ -5306,6 +5306,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.3365314,
+          38.234603
+        ]
+      },
+      "properties": {
+        "id": "yamagata-bakery-nakamuraya-kotobukicho",
+        "name": "Bakery Nakamuraya, Kotobuki-chō branch",
+        "name_ja": "ベーカリー中村屋 山形寿町店",
+        "category": "Food & drink",
+        "city": "Yamagata",
+        "cost": "~¥500–800 pp (official site prices: wafū hot dog ¥450, salmon tartare burger ¥340, danishes ~¥270)",
+        "access": "山形市荒楯町1-3-19. By car: 51 min / 59 km from the Hachiman house, then 15 min / 14.5 km up to Zaō Ropeway, so about +2 min on the 64-min drive (OSRM, dry roads; allow more in snow). Parking is listed by a directory site but not confirmed on the official page",
+        "booking": "Not required — walk in, takeaway",
+        "stars": 0,
+        "dates": "Wed 3 Feb breakfast option (Zaō day trip from Sendai): on the drive, ~8:20 if we leave at 7:30, ~8:50 if we leave at 8:00",
+        "notes": "One of the three breakfast options the organiser chose on 1 Jan 2027 for the Zaō day, with Le Manger and Sukiya Oritate (both Sendai). Ground-floor bakery open 7:30–18:30, closed Mondays (official shop page, checked 1 Jan 2027). The upstairs Sandwich House café only opens at 10:00 on weekdays, so at breakfast time this is takeaway to eat in the cars. Long-running local bakery based in Yonezawa; solid rather than a destination. Evidence: Google 4.0 (242). Tourist-friendliness 5/10: self-service bakery counter; a directory listing says no cards, so bring cash.",
+        "url": "https://www.google.com/maps?cid=15266438938346324120",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.4373997,
           38.3125626
         ]
