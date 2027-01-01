@@ -49,7 +49,7 @@ food and sweet stops add about ¥150–600 each.
 
 ### To check before Wednesday
 - [x] **Kawaraya day bath dropped** (organiser, 1 Jan 2027: we don't want to go).
-- [x] **TAKAYU Onsen Parlor dropped** (organiser, 1 Jan 2027): its website lists Wednesday as a closed day. The morning now starts an hour later (leave 9:00) and we park in Yamagata ~12:30.
+- [x] **TAKAYU Onsen Parlor dropped** (organiser, 1 Jan 2027): its website lists Wednesday as a closed day. We now leave at 8:45 (bakery stop included) and park in Yamagata ~12:30.
 - [x] **Breakfast decided** (organiser, 1 Jan 2027): **takeaway from Ishiiya or Etoffe** as we leave (pick on the day), eaten in the cars. Optional food stop on the drive: **Yamadaya + Mochi no Hoshinoya** (next to each other) or **Okome Café Mori no Tanbo**. Dropped: Le Manger, Sukiya, Bakery Nakamuraya, and sitting down for breakfast in Sendai.
 - [ ] **Recheck hours after ~10 Jan** (Google showed New Year notes on 1 Jan) for Ishiiya, Etoffe, Yamadaya (calendar on its site is an image), Hoshinoya, Okome Café (Instagram @morino.tanbo).
 - [x] **Iga-mochi Sanbe opening time** no longer matters: we pass ~10:00.
