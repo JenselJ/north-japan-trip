@@ -20,6 +20,57 @@ drives are where roadside "on the way" finds go.
 Leaflet map. **Never hardcode a place into the HTML** — the map reads the GeoJSON at runtime,
 so adding a place means editing only `locations.geojson`.
 
+## Keeping cost down without losing quality
+
+Asked for by the organiser on 1 Jan 2027. The aim is the same model, the same breadth and
+the same care as before, with the savings coming only from work that was being repeated.
+Never save cost by searching less, checking less, or switching a sweep to a weaker model.
+
+**Use the scripts in `tools/`, and batch them.** Every tool call re-reads the whole chat, so
+one call that handles twenty places costs a fraction of twenty calls. Each script has `--help`.
+
+| Script | Use it for |
+|---|---|
+| `tools/place.py` | Maps listing facts for many places at once: `?cid=` link, coordinates, rating, hours on a given date, closed flag. `--file` takes `name_ja\|lat\|lon` lines, `--pin` takes pin ids. |
+| `tools/drive.py` | Drive times: a route, one place to many (`--from`), or the minutes a stop adds to a drive (`--detour`). Takes `lat,lon` or pin ids. |
+| `tools/tabelog.py` | Tabelog ranking for an area and genre, and a shop's score, awards, hours, seats, parking. Evidence in words only, never a link. |
+| `tools/pins.py` | `list`, `near`, `show`, `stays`, `validate` and `add` for `locations.geojson`, so nobody reads or hand-edits the 200 KB file. |
+| `tools/geocode.py` | Coordinates from Japanese addresses or names, with distance from a stay. |
+| `tools/maps_cid.py` | Older CID-only lookup. Still the fallback when `place.py` finds no single listing. |
+
+Don't write a throwaway scraper in `/tmp` for a lookup you will need again. Add it to
+`tools/` (or extend a script there) and commit it.
+
+`place.py` reads normal weekly hours and Google's closed flag. It cannot see seasonal or
+winter road closures, last orders, sold-out early closing or holiday hours. Check those on
+the venue's own site for anything recommended strongly, and always for rural or mountain
+places in winter.
+
+**Sweeps.** A sweep stays as broad as it needs to be. What changes is the order:
+
+1. Spawn subagents as `sweep-researcher` (defined in `.claude/agents/`), not
+   `general-purpose`. It is pinned to Opus 5.5, the model the earlier sweeps ran on, so a
+   sweep doesn't silently inherit a more expensive session model. Subagents never use Chrome.
+2. **Shortlist first.** Every candidate gets the script-checked facts (listing link, rating,
+   hours that day, closed flag, drive time), its evidence, and a tourist-friendliness score
+   marked "est.". Show the organiser the shortlist in chat.
+3. **Full checks only for what the organiser picks:** parking, whether that leg's headcount
+   fits, booking method, the venue's own site for seasonal closures, and the confirmed
+   tourist score. Say which facts are confirmed and which are estimates.
+
+**Write decisions into files as they are made.** When the organiser decides something (a
+stop, a time, a swap, a skip and why), put it in `guides/<city>-itinerary.md` in the same
+turn. A new chat then starts from the files. Digging the plan out of old chat transcripts
+is slow and costly; if a plan is not in a file, say so and ask.
+
+**Long chats.** When a chat is already long and the organiser moves to an unrelated topic,
+say once, in a line, that a fresh chat would be cheaper. Don't repeat it.
+
+**Deck.** Update it when asked, from the itinerary file, in one pass per city or per day
+of changes. Look at changed slides with `build.py --audit --shot <slide address> ...`, and
+choose photos with `contact_sheet.py`, both of which save a small picture to read instead
+of opening a browser tab. The browser is still needed to collect photo URLs from a listing.
+
 ## What the group likes — use this to pick places
 
 Stated by the group (27 Dec 2026). Apply it to every suggestion, sweep and guide.
@@ -113,6 +164,8 @@ booking treated as compromised.
 | `index.html` | Leaflet map, Leaflet via CDN, no build step. Reads `locations.geojson`. |
 | `.gitignore` | Keeps `bookings.private.md` untracked. |
 | `README.md` | Human-facing overview + live map URL. |
+| `tools/*.py` | Lookup scripts (listings, drive times, Tabelog, pins, geocoding). See "Keeping cost down". |
+| `.claude/agents/sweep-researcher.md` | The research subagent every sweep uses. |
 | `guides/*.md` | Per-area written lists (e.g. `guides/niigata.md`): what we found, why, and a link for every item. Pins in a guide must match `locations.geojson`. |
 | `drafts/deck/` | The trip presentation deck. **Local only, not in git** (see "The trip deck" below). |
 
@@ -130,7 +183,8 @@ design**. Never start a new deck or a per-city file, and never restyle it unaske
 - Content goes in `drafts/deck/itinerary/<city>.json` only. Nothing about a place is
   written into the deck's HTML, CSS or JS.
 - Finish every change with `python3 drafts/deck/build.py --audit`. It must report no
-  problems and `0 flagged`. Then look at the changed slides before saying it's done.
+  problems and `0 flagged`. Then look at the changed slides before saying it's done:
+  add `--shot <slide address> ...` and read the pictures it saves in `/tmp/deck-shots/`.
 - The deck presents the plan as written. Don't invent facts to fill a slide: leave the
   field empty and say what's missing.
 - `drafts/` is excluded from git on this Mac and holds third-party photos. Never commit
@@ -210,9 +264,11 @@ come with a link** — in `locations.geojson`, in the `guides/` lists, and in ch
      **second** hex number in decimal: `python3 -c "print(int('<HEX>',16))"`.
   3. Open the `?cid=` link and confirm the card's name **and** its `!3d<lat>!4d<lon>`
      match the venue and city. Same chain trap as coordinates.
-  **Try the no-browser helper first:** `python3 tools/maps_cid.py "<name_ja>" <lat> <lon>`
-  prints nearby listings (nearest first) with their `?cid=` link and their own coordinates.
-  Take a row tagged `NAME OK` whose name and position match the venue; that covers
+  **Try the no-browser helpers first:** `python3 tools/place.py "<name_ja>" <lat> <lon>`
+  (or `--file` for a batch) prints the listing's `?cid=` link, its own coordinates, rating
+  and hours. If it finds no single listing, `python3 tools/maps_cid.py "<name_ja>" <lat> <lon>`
+  prints nearby listings (nearest first) with their `?cid=` link and coordinates.
+  Take a result tagged `NAME OK` whose name and position match the venue; that covers
   steps 1–3. Use the full branch name for chains (`ぽんしゅ館 新潟驛店`). If it finds
   nothing, fall back to the browser steps above.
   A `query_place_id` link (`https://www.google.com/maps/search/?api=1&query=<name>&query_place_id=ChIJ…`)
@@ -254,11 +310,12 @@ Note `sentō` and `Unique / rare` carry non-ASCII and spaced-slash spellings —
    result falls in the right city before saving. Reverse-check the returned address.
    Chains and multi-branch venues are the trap: "Ponshukan" resolves to a branch in
    Yuzawa as readily as the Niigata Station one. Bound the search to the intended city.
-2. **Unique slug ids.** Check the id does not already exist before adding:
-   `python3 -c "import json;d=json.load(open('locations.geojson'));print([f['properties']['id'] for f in d['features']])"`
-   Never add a feature whose `id` is already present.
+2. **Add with `python3 tools/pins.py add <file.json>`** (format in its `--help`; try
+   `--dry-run` first). It refuses an `id` that already exists, inserts the place in sorted
+   position and validates the whole file before writing. Never add a feature whose `id` is
+   already present.
 3. **Keep features sorted by `city`, then `category`**, so diffs stay readable.
-4. **Validate before committing:** the file must be valid JSON, ids unique, every `category`
+4. **Validate before committing** with `python3 tools/pins.py validate`: the file must be valid JSON, ids unique, every `category`
    in the fixed list, every coordinate inside Japan's bounding box
    (lon 122–154, lat 24–46), and every new feature has an `http(s)` `url`, which is a
    `https://www.google.com/maps?cid=` listing link unless it's one of the documented
