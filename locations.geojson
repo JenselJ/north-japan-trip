@@ -4456,6 +4456,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.919658,
+          38.253113
+        ]
+      },
+      "properties": {
+        "id": "sendai-boulangerie-giraffe",
+        "name": "Boulangerie Giraffe + KEYAKI COFFEE upstairs (Oroshimachi)",
+        "name_ja": "ブーランジェリー・ジラフ",
+        "category": "Food & drink",
+        "city": "Sendai",
+        "cost": "¥800–1,300",
+        "access": "12 min from the Hachiman house, on the way to MURATA (adds ~2 min), then 11 min on to MURATA. 6 parking spaces behind the bakery (Tabelog); KEYAKI also reports parking.",
+        "booking": "No bookings (Tabelog). Walk in.",
+        "stars": 0,
+        "dates": "Thu 4 Feb · BACKUP breakfast #1 (if Okome no Toriko doesn't work)",
+        "notes": "Bakery, Tabelog bread 3.49, Google 4.1 (521). 7:00–17:00, closes early when sold out, closed Mon (Tue if Mon is a holiday). Cards, e-money and PayPay. Upstairs, KEYAKI COFFEE Oroshimachi (Google 4.5 (563), Thu 8:00–16:30 per Google, closed Mon; https://www.google.com/maps?cid=14250923778020740318) lets you bring Giraffe bread up, per reviews. KEYAKI's seat count not found and reviews call it 'not very large', so 6 may split. Takeaway on the way costs ~2 min; sitting at KEYAKI means leaving the house ~9:00. Access 6/10. Tourist 6/10: cards, self-serve bread, no bookings.",
+        "url": "https://www.google.com/maps?cid=14749201930544621713",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.8767011,
           38.353128
         ]
