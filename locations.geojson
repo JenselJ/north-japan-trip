@@ -4806,6 +4806,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          141.021371,
+          38.318578
+        ]
+      },
+      "properties": {
+        "id": "shiogama-chez-nous",
+        "name": "Restaurant Chez Nous (French, 百名店)",
+        "name_ja": "レストラン シェヌー",
+        "category": "Food & drink",
+        "city": "Shiogama",
+        "cost": "Weekday lunch 'Déjeuner' ¥4,300 + 10% service ≈ ¥4,730; 'Midi' ¥6,000 + 10% ≈ ¥6,600 (adds 3 cakes from the trolley)",
+        "access": "2 min walk from Hon-Shiogama Station; adds ~0 min to the MURATA → Matsushima drive. Own parking per Tabelog (spaces not confirmed).",
+        "booking": "Web booking on its own site (cheznous.co.jp, 'WEB予約'). Cancel by the day before; same-day cancellation can be charged 100%.",
+        "stars": 0,
+        "dates": "Thu 4 Feb · lunch OPTION (11:45 sitting), instead of or alongside the conveyor sushi",
+        "notes": "French set lunches since 1980. Tabelog French EAST 百名店 2023 and 2025, 3.65; Google 4.6 (412). Own site: lunch 11:45–13:30 LO, closed Mon and Thursday DINNER only, so Thu 4 Feb lunch is open; Google wrongly shows all of Thursday closed. Also irregular days off on a monthly calendar (check February's). Déjeuner: amuse, starter, fish OR meat main, dessert plate, coffee. Midi: choose starter, soup, fish or meat (e.g. wagyu cheek in beer, Sendai beef rump), sherbet, 3 trolley cakes. Main room ~25–30 seats; 1 private room for up to 8 in the next building. All cards, Suica, PayPay and other QR. Access 8/10. Tourist 7/10: web booking, every payment type, set courses.",
+        "url": "https://www.google.com/maps?cid=17478986938857380974",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.5303001,
           38.040804
         ]
