@@ -4481,6 +4481,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.880365,
+          38.321347
+        ]
+      },
+      "properties": {
+        "id": "sendai-ademain",
+        "name": "Ademain (bakery café, Bread 百名店)",
+        "name_ja": "パン屋カフェ A demain（ア ドゥマン）",
+        "category": "Food & drink",
+        "city": "Sendai",
+        "cost": "¥600–1,000 takeaway",
+        "access": "Izumi-Chūō, 10 min north of the Hachiman house (the wrong way): adds ~3 min to the drive to MURATA, or ~21 min as a run before check-out. Paid parking nearby with ¥100 off (Tabelog).",
+        "booking": "Walk in; items can be reserved through its app (sweep note)",
+        "stars": 0,
+        "dates": "Thu 4 Feb · BACKUP breakfast #2 (takeaway)",
+        "notes": "Tabelog Bread EAST 百名店 2020, 2022 and 2026, 3.64; Google 4.2 (372). Croissants, sausage croissant. 8:00–19:00, closes early when sold out; closed Mon (the sweep also found 2nd/4th Tue off). Only ~9 seats indoors, so takeaway. Access 4/10: paid parking, takeaway. Tourist 7/10 (est.): cards, app ordering.",
+        "url": "https://www.google.com/maps?cid=10828515208393205857",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.8767011,
           38.353128
         ]
