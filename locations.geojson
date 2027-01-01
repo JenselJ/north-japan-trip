@@ -4656,6 +4656,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          141.009909,
+          38.288412
+        ]
+      },
+      "properties": {
+        "id": "tagajo-murata",
+        "name": "MURATA (pâtisserie, Sweets 百名店)",
+        "name_ja": "MURATA（叢田 ムラタ）",
+        "category": "Food & drink",
+        "city": "Tagajō",
+        "cost": "Under ¥1,000 (cakes)",
+        "access": "多賀城市町前3-2-25; own car park (the shop asks people not to park on the street or at other shops; wait for a space). 22 min from the Hachiman house, +10 min off the drive to Matsushima",
+        "booking": "Walk in for cakes; only about 4 groups are let inside at once. Whole decorated cakes can be booked online",
+        "stars": 1,
+        "dates": "Thu 4 Feb (Sendai → Hanamaki drive) — cakes on the way in",
+        "notes": "The best cake shop in the area: Tabelog Sweets EAST 百名店 2018, 2019, 2020, 2022, 2023 and 2026; Tabelog 3.62 (351), Google 4.3 (788). Mille-feuille and chocolat mélange are the ones people name; also macarons and bean-to-bar chocolate. Own site: 10:00–18:30, closed Tuesdays and Wednesdays, plus extra closed days posted monthly (January 2027 includes Thu 21 Jan), so check the February calendar in late January. Busiest just after opening and in the afternoon; quieter an hour after opening and at midday. Takeaway (no eat-in). Cards and QR accepted. Tourist-friendliness 6/10: cards OK, Japanese counter service, queue at busy times.",
+        "url": "https://www.google.com/maps?cid=2451594357413705982",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.8930761,
           40.4261279
         ]
