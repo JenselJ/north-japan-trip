@@ -79,8 +79,20 @@ Check-out is 10:00.
 | **7:30–8:30** | Breakfast | [COBO BAKERY SHOP](https://www.google.com/maps?cid=10545174447247331482) | Upscale bakery in a log-house building by the sea, **600 m from the house** (walkable). Run by a chef who trained at a well-known Matsudo bakery. **7:00–17:00, closed Mondays**, which is why it's on Tuesday. It's inside the grounds of Niigata Gokoku Shrine. Buying bread there doesn't use one of our two shrine slots. Tourist 5: small shop, pick from the case. |
 | **8:30–10:00** | Pack up, check out | [Futaba-chō house](https://www.airbnb.com.au/rooms/1753233391889228695) | Check-out 10:00. |
 
-The rest of the day isn't planned yet. On the way: the Hyōko swan feeding (9:00 / 11:00),
+The drive isn't planned yet. On the way: the Hyōko swan feeding (9:00 / 11:00),
 GALVO and Hikoya purin, the Agano River boat. All are in [niigata.md](niigata.md).
+
+**Evening in Sendai.** We sleep at the [Hachiman house](https://www.airbnb.com.au/rooms/1733695699852167158)
+(check-in from 16:00, parking for 2 cars). It's about 3 km from Sendai Station (10–15 min by car
+or taxi). Dinner is near the station, before the walk to the lights.
+
+| Time | What | Where | Notes |
+|---|---|---|---|
+| **16:00** | Check in | [Hachiman house](https://www.airbnb.com.au/rooms/1733695699852167158) | Check-in from 16:00. |
+| **Evening** | Dinner near Sendai Station: pick one | | None of these has parking, so use a coin car park or a taxi. |
+| | → Gyūtan | [Gyūtan Tsukasa, East Exit](https://www.google.com/maps?cid=11283921374409239606) | Grilled beef tongue. **Tabelog 3.65**, the top-rated gyūtan near the station. Reviewers spend ¥2,000–3,000 at dinner. 17:00–23:00 (LO 22:30), irregular closing days. **55 seats, bookable**, so book for 6. 1F of the Daiwa Roynet Hotel, 3 min from the east exit. 1.6 km from the lights. Tourist 7: big, cards OK. |
+| | → Mābo yakisoba | [Taiyōrō, Higashi-san branch](https://www.google.com/maps?cid=12083778549983785468) | Sendai's local dish: crisp fried noodles under mapo tofu. Tabelog 3.49. **Under ¥1,000.** 11:00–22:00 (LO 21:30), closed Sun. **100 seats with private rooms, bookable.** West side, 6 min walk, 1.0 km from the lights (the closest of the three). No cards, PayPay OK. Tourist 5. |
+| | → Gyōza and tantanmen | [Gyōza & Tantanmen Gin](https://www.google.com/maps?cid=10145279349318157511) | Gyōza and sesame-chilli noodles. **Tabelog 3.59**, about ¥1,000. Mon–Sat 11:00–22:00, irregular closures. **Only 10 counter seats, no bookings, queues**, so 6 of us would eat in shifts. East side, 5 min walk, 1.8 km from the lights. Cash only. Tourist 4. |
 
 ---
 
@@ -88,6 +100,8 @@ GALVO and Hikoya purin, the Agano River boat. All are in [niigata.md](niigata.md
 
 - [ ] **Sunday dinner**: Masachan is walk-in, nothing to book. Only if the group prefers Nerima Torichō: phone to book a **17:00 Sunday** seating for 6 and push the evening about an hour later.
 - [ ] **Monday dinner at 17:00**: choose one of Sekitori, Sado Benkei, Gorou or FIREPIT. If it's Gorou Bandai, book the private room. Is "Fireplace" FIREPIT?
+- [ ] **Tuesday dinner in Sendai**: choose Tsukasa, Taiyōrō or Gin. Tsukasa and Taiyōrō take
+      bookings for 6; Gin doesn't.
 - [ ] Car hire pick-up at Niigata Airport, 12:00 Sun. Keep the confirmation number in
       `bookings.private.md`, not here.
 
