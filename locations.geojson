@@ -5231,6 +5231,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.3385236,
+          38.2548548
+        ]
+      },
+      "properties": {
+        "id": "yamagata-eigyokudo-cafe",
+        "name": "eigyokudo Cafe Yamagata",
+        "name_ja": "eigyokudo Cafe Yamagata",
+        "category": "Food & drink",
+        "city": "Yamagata",
+        "cost": "¥450–1,000 (salt cheesecake ¥450)",
+        "access": "Inside 'gura' (converted stone and earthen storehouses), Hatagomachi 2-chōme, ~100 m from Eigyokudō's main shop; 3 min drive from the Kenmin Hall car park and on the way north. Parking unknown",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Wed 3 Feb · optional, quick grab ~15:00–15:15 right after lunch",
+        "notes": "Cheesecake watch-list: run by Eigyokudō, opened 2023. Salt cheesecake ¥450, plus 'an-cheese' (cheese terrine with red bean), chocolate and matcha versions. Take-home cheesecakes are sold frozen and thaw in ~5–6 h in a fridge, so a box bought at 15:00 is ready that evening at the house. Evidence: Google 4.3 (115); from a 百名店 wagashi house. Hours 9:00–18:00, café 10:00–17:00; closed Mon and Tue. Seat count unknown. Tourist-friendliness 7/10: modern café, order at the display case.",
+        "url": "https://www.google.com/maps?cid=7374745031332103946",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.4373997,
           38.3125626
         ]
