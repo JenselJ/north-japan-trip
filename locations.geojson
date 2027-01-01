@@ -2306,6 +2306,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          141.061127,
+          38.370227
+        ]
+      },
+      "properties": {
+        "id": "matsushima-purin-tei",
+        "name": "Matsushima Purin-tei (purin specialist)",
+        "name_ja": "松島プリン亭",
+        "category": "Food & drink",
+        "city": "Matsushima",
+        "cost": "~¥400–600 per purin (est., prices not published)",
+        "access": "松島町松島字町内75-20, 5 min walk from Matsushima-Kaigan Station; no own parking, use the public car parks",
+        "booking": "Walk in",
+        "stars": 1,
+        "dates": "Thu 4 Feb (Sendai → Hanamaki drive) — dessert",
+        "notes": "Purin specialist opened April 2025, everything made in-shop daily: smooth (Madagascar vanilla), firm, three-layer zunda, stretchy 'zunda-mochi' purin, Date Masamune cocoa-orange, and purin soft-serve. Google 4.5 (67), Tabelog 3.24 (37); new, so little track record. Own site: 10:00–17:00, irregular closing days (Google shows Wednesdays closed). Eat-in seating not confirmed. Tabelog reports no cards or QR. Tourist-friendliness 6/10: simple menu, easy pointing, cash.",
+        "url": "https://www.google.com/maps?cid=17814176944067857915",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           141.0589956,
           38.3678491
         ]
