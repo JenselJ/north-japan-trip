@@ -2181,23 +2181,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          141.057587,
-          38.367977
+          141.0624219,
+          38.3699328
         ]
       },
       "properties": {
         "id": "matsushima-oyster-sake-festival",
-        "name": "Matsushima Oyster × Warm-Sake Festival",
-        "name_ja": "松島 牡蠣×燗酒フェスティバル",
+        "name": "Matsushima Oyster × Warm-Sake Festival (at Kakinoya)",
+        "name_ja": "松島 牡蠣×燗酒フェスティバル（牡蠣ノ屋）",
         "category": "Festivals & events",
         "city": "Matsushima",
-        "cost": "Free entry; oyster dishes pay-per; sake ¥300/glass",
-        "access": "Matsushima Rikyū, 1 min from Matsushima-Kaigan Stn; ~30 min E of Sendai by van",
-        "booking": "Walk-in",
+        "cost": "Free entry; oyster dishes pay-per (grilled oyster ~¥600, set meal ~¥2,000–3,000); sake ¥300/cup",
+        "access": "牡蠣ノ屋, 松島町松島字町内75-14, opposite the sightseeing-boat pier and by the Zuiganji entrance; park in the prefectural Matsushima car parks (no own parking)",
+        "booking": "Walk-in (no reservations for the festival); 2F dining bookable on HotPepper",
         "stars": 1,
-        "dates": "2026 ran from ~Feb 1 into March — confirm your-year dates",
-        "notes": "10+ oyster dishes + ~20 Miyagi sakes at Matsushima Rikyū. Long run = reliably on your dates, unlike the one-day Kaki Matsuri (first Sun of Feb).",
-        "url": "",
+        "dates": "3rd edition 19 Dec 2026 – 28 Mar 2027, 10:00–17:00 — open Thu 4 Feb (Sendai → Hanamaki day)",
+        "notes": "Moved from Matsushima Rikyū (where the 2026 edition ran) to the new waterfront oyster venue Kakinoya. 20+ oyster dishes and 15 Miyagi sakes, 100+ heated seats; Kakinoya has 144 seats, so 6 is easy. Card on 2F only; Suica/PayPay OK. Sources: kakinoya.net/oyster-sake-festival. The one-day Kaki Matsuri is Sun 7 Feb 2027, after we've left. Tourist-friendliness 7/10: big, casual, used to visitors.",
+        "url": "https://www.google.com/maps?cid=11484324771262308613",
         "added": "2026-08-19"
       }
     },
@@ -2217,7 +2217,7 @@
         "category": "Food & drink",
         "city": "Matsushima",
         "cost": "¥1,000–2,000",
-        "access": "松島町松島字犬田10-174, in Saigyō-modoshi-no-Matsu park; ~40 min drive from the Hachiman house. Park car park (entrance hard to spot)",
+        "access": "松島町松島字犬田10-174, in Saigyō-modoshi-no-Matsu park; ~40 min drive from the Hachiman house. ⚠ WINTER: the road up (町道 松島パノラマ線) is closed 4 Dec 2026 – ~9 Apr 2027, so the park car park can't be reached — park in Matsushima-Kaigan and walk ~20 min uphill (town notice: town.miyagi-matsushima.lg.jp/page/1496.html)",
         "booking": "Not required — walk in",
         "stars": 1,
         "dates": "Wed 3 Feb (Sendai) — closed Tue",

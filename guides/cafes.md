@@ -62,7 +62,7 @@ both**. It should be independent, with good food rather than just a pretty room,
 
 | | Café | Why | Our day | From the Hachiman house | Tourist score |
 |---|---|---|---|---|---|
-| ★ | [Café le Roman](https://www.google.com/maps?cid=43322924724448575), Matsushima | **View:** two-floor glass café on a hill over the whole of Matsushima Bay. The closest match to Belk. Croque monsieur, winter tarte tatin, ¥1–2k. Google 4.4 (1,054) | **Wed 3 Feb** (closed Tue). Park car park | About 40 min | 6/10: foreign-language menu, cash only |
+| ★ | [Café le Roman](https://www.google.com/maps?cid=43322924724448575), Matsushima | **View:** two-floor glass café on a hill over the whole of Matsushima Bay. The closest match to Belk. Croque monsieur, winter tarte tatin, ¥1–2k. Google 4.4 (1,054) | **Wed 3 Feb** (closed Tue). ⚠ Road to the park car park closed until ~9 Apr 2027: park in Matsushima-Kaigan and walk ~20 min uphill | About 40 min | 6/10: foreign-language menu, cash only |
 | | [Cafe Mozart Atelier](https://www.google.com/maps?cid=11354258142975410388) | **Hidden:** basement full of retro furniture, with a terrace on the Hirose River. Bagels, curry, cheesecake, ¥1–2k. Google 4.1 (598) | Open daily to 17:30. Use coin parking | About 10 min | 6/10 |
 | | [Akiu-sha](https://www.google.com/maps?cid=14158870103227207300), Akiu | **Hidden:** farmhouse over 160 years old. Lunch about ¥1,300, 🧀 **Basque cheesecake ¥500**. Google 3.9 (609) | Wed or Thu (closed Tue). Free parking | 25–30 min | 5/10 |
 
