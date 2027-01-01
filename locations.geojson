@@ -4256,6 +4256,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.8103423,
+          38.2664567
+        ]
+      },
+      "properties": {
+        "id": "sendai-sukiya-oritate",
+        "name": "Sukiya, Route 48 Sendai-Oritate",
+        "name_ja": "すき家 48号仙台折立店",
+        "category": "Food & drink",
+        "city": "Sendai",
+        "cost": "~¥400–600 pp (estimate: chain breakfast sets and gyūdon)",
+        "access": "仙台市青葉区折立1-21-20, on Route 48 by the Sendai-Miyagi IC. 3.8 km straight-line from the Hachiman house (~5 km by road) and right on the route to Zaō. Roadside branch; parking and seating for six not checked",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Wed 3 Feb breakfast option (Zaō day trip): hot sit-down breakfast ~10 min into the drive",
+        "notes": "One of the three breakfast options the organiser chose on 1 Jan 2027 for the Zaō day, with Le Manger and Bakery Nakamuraya (Yamagata). Open from 4:00 on Wednesdays (Google listing, checked 1 Jan 2027), so it works with a 7:30 or an 8:00 departure. National beef-bowl chain: the quick, hot option, not a standout shop. Evidence: Google 3.4 (728). Tourist-friendliness 8/10: national chain with a picture menu; English menu at this branch not confirmed.",
+        "url": "https://www.google.com/maps?cid=4485833964838196344",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.8767011,
           38.353128
         ]
