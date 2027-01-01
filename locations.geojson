@@ -4131,6 +4131,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.877555,
+          38.2589877
+        ]
+      },
+      "properties": {
+        "id": "sendai-taiyoro-higashisan",
+        "name": "Taiyōrō, Higashi-san branch (mābo yakisoba)",
+        "name_ja": "泰陽楼 東三店",
+        "category": "Food & drink",
+        "city": "Sendai",
+        "cost": "Under ¥1,000 pp",
+        "access": "Chūō 3-8-24, Aoba-ku, west side of Sendai Station (~6 min walk). 2.8 km from the Hachiman house, 1.0 km from the lights. No parking",
+        "booking": "Bookable. 100 seats with private rooms and tatami, so 6 is easy",
+        "stars": 0,
+        "dates": "Tue 2 Feb dinner option (Sendai arrival)",
+        "notes": "Sendai's local dish mābo yakisoba: crisp fried noodles under mapo tofu. Tabelog 3.49. 11:00–22:00 (LO 21:30) Mon–Fri, closed Sun. Guides usually name the smaller Ekimae Taiyōrō branch (16 seats, no bookings) for this dish; this branch is picked because it seats a group. No cards; PayPay OK. Tourist 5/10: big casual Chinese restaurant, cash or PayPay.",
+        "url": "https://www.google.com/maps?cid=12083778549983785468",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.8767011,
           38.353128
         ]
