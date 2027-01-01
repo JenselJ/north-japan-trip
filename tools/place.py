@@ -135,6 +135,10 @@ def lookup(name, lat, lon, date):
     if not cards:
         return (f"## {name}: NO SINGLE LISTING. Google did not resolve this name to one place. "
                 "Use the full branch name, or try tools/maps_cid.py, then the browser steps.")
+    # Some results (areas, routes) come back without coordinates: skip those.
+    cards = [e for e in cards if at(e, 9, 2) is not None and at(e, 9, 3) is not None] or cards[:1]
+    if at(cards[0], 9, 2) is None:
+        return f"## {name}: a result came back with no coordinates. Try tools/maps_cid.py."
     cards.sort(key=lambda e: km(lat, lon, at(e, 9, 2), at(e, 9, 3)))
     return "\n".join(describe(e, lat, lon, key, date) for e in cards[:3])
 
