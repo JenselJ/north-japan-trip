@@ -4531,6 +4531,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          141.009298,
+          38.307013
+        ]
+      },
+      "properties": {
+        "id": "shiogama-kaisen-zushi-shiogamako",
+        "name": "Kaisen Zushi Shiogama-kō (conveyor sushi)",
+        "name_ja": "廻鮮寿司 塩釜港",
+        "category": "Food & drink",
+        "city": "Shiogama",
+        "cost": "¥1,500–3,000",
+        "access": "塩竈市野田18-1; own car park. 27 min from the Hachiman house, 5 min from MURATA, 14 min on to Matsushima",
+        "booking": "Tabelog says bookings are taken; method not confirmed (its own site is script-only). Two raised tatami rooms seat 6 each",
+        "stars": 1,
+        "dates": "Thu 4 Feb (Sendai → Hanamaki drive) — main meal",
+        "notes": "Main meal of the Matsushima day (organiser's pick, 1 Jan 2027). A conveyor-belt shop with a Tabelog Sushi EAST 百名店 award (2021), rare for kaiten-zushi; Tabelog 3.61 (1,196 reviews), Google 4.3 (3,480). 10:00–20:00 every day. Cards, Suica and PayPay accepted. Tourist-friendliness 8/10: conveyor format (point and take), cards/IC OK, used to visitors; English menu not confirmed.",
+        "url": "https://www.google.com/maps?cid=6056959766859012419",
+        "added": "2027-01-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.5303001,
           38.040804
         ]
