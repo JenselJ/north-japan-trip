@@ -142,15 +142,15 @@ Onsen in Hanawa: [Hanawa Onsen Yutarō](https://www.google.com/maps?cid=10819323
 (plain super-sentō, ¥500, until 21:00, 2027 closed days 12 Jan and 8 Feb, not 5 Feb; +4).
 
 **C. Kuroishi / Hirosaki, or on arrival in Aomori (added by the organiser, 2 Jan 2027).** If we
-leave Round1 at 16:15 and stop 20 min at the SA, we reach Kuroishi or Hirosaki at **~18:40**
-and Aomori at **~19:05**.
+leave Round1 at 16:30 (Spo-Cha to ~16:15 after the 13:00 wanko) and stop 20 min at the SA, we reach
+Kuroishi or Hirosaki at **~18:55** and Aomori at **~19:20**.
 
-| Place | What | ¥ pp | Evidence | Fri 5 Feb | Works with a 16:15 start? | Seats / parking | Tourist |
+| Place | What | ¥ pp | Evidence | Fri 5 Feb | Works with a 16:30 start? | Seats / parking | Tourist |
 |---|---|---|---|---|---|---|---|
-| ★ [Kura Yoshi 蔵よし](https://www.google.com/maps?cid=8025651198514835368), Kuroishi | Tsuyu-yakisoba set, tempura zaru soba, unagi-jū; omakase from ¥3,300 (seafood-leaning). In an 1845 storehouse | ¥1,500–3,300 | Tabelog 3.44, Google 4.2 (616), since 1980 | 17:00–20:30, **L.O. 20:00** (closed Wed, Sat) | **Yes**: ~18:40, then 31 min to the house | 10-seat horigotatsu room, 25 cars (own site) | 7: English pages, cards |
-| ⭐ [Yakiniku Nakamichi 中道 本町店](https://www.google.com/maps?cid=6637770699764230007), Hirosaki | **Yakiniku watch-list**: galbi, Maesawa beef, reimen | ¥3,000–5,000 | Tabelog 3.62 (top yakiniku around Hirosaki), Google 4.3 (346) | 11:30–22:00, **L.O. 21:30** | **Yes**: ~18:40, then 36 min to the house | 78 seats incl. 3 horigotatsu; partner coin parking, 2 h voucher | 8: cards, IC, QR |
+| ★ [Kura Yoshi 蔵よし](https://www.google.com/maps?cid=8025651198514835368), Kuroishi | Tsuyu-yakisoba set, tempura zaru soba, unagi-jū; omakase from ¥3,300 (seafood-leaning). In an 1845 storehouse | ¥1,500–3,300 | Tabelog 3.44, Google 4.2 (616), since 1980 | 17:00–20:30, **L.O. 20:00** (closed Wed, Sat) | **Yes**: ~18:55, then 31 min to the house | 10-seat horigotatsu room, 25 cars (own site) | 7: English pages, cards |
+| ⭐ [Yakiniku Nakamichi 中道 本町店](https://www.google.com/maps?cid=6637770699764230007), Hirosaki | **Yakiniku watch-list**: galbi, Maesawa beef, reimen | ¥3,000–5,000 | Tabelog 3.62 (top yakiniku around Hirosaki), Google 4.3 (346) | 11:30–22:00, **L.O. 21:30** | **Yes**: ~18:55, then 36 min to the house | 78 seats incl. 3 horigotatsu; partner coin parking, 2 h voucher | 8: cards, IC, QR |
 | [Myōkō 妙光](https://www.google.com/maps?cid=4360889952031196434), Kuroishi | **Originator of tsuyu-yakisoba** (1978) | ~¥800 | Tabelog 3.48, Google 3.9 (437) | 11:00–**18:00** | **No**: needs leaving Round1 by ~15:15 (or ~15:35 skipping the SA) | parking on site | 4: cash |
-| ⭐ [Kawa Yoshi 川よし](https://www.google.com/maps?cid=3401096475756812697), Aomori | **Unagi watch-list** | ~¥3,000–5,000 | Tabelog 3.60, **Unagi 百名店 2018–19**, Google 4.5 (1,044) | 16:00–20:00, **L.O. 19:00** (closed Mon, 2nd/4th Sun) | **Not quite**: ~19:05 with the SA stop. Leave Round1 by ~15:45, or skip the SA (~18:45, tight in snow) | 58 seats, parking | 5: cash only |
+| ⭐ [Kawa Yoshi 川よし](https://www.google.com/maps?cid=3401096475756812697), Aomori | **Unagi watch-list** | ~¥3,000–5,000 | Tabelog 3.60, **Unagi 百名店 2018–19**, Google 4.5 (1,044) | 16:00–20:00, **L.O. 19:00** (closed Mon, 2nd/4th Sun) | **No**: ~19:20 with the SA stop. Needs leaving Round1 by ~15:45 (a shorter Spo-Cha) | 58 seats, parking | 5: cash only |
 
 Other Aomori fallbacks: Daijun, Yakiniku King and Menya Zetton (table further down).
 [Aomori Machinaka Onsen](https://www.google.com/maps?cid=6860015407036389360) is 1.5 km from the
@@ -254,17 +254,17 @@ Drive times are OSRM, dry roads. In snow allow about 30 min more across the day.
 | **13:00–14:00** | **Wanko soba at [Hatsukoma honten](https://www.google.com/maps?cid=11023138336541984135)** (2 min drive). **13:00 for 6 (organiser, 2 Jan 2027)**. Book by phone; the web form is switched off. (Azumaya only books 11:00, so a later slot there would mean queuing for tickets) |
 | **14:15–~16:15** | **Spo-Cha at [Round1 Stadium Morioka](https://www.google.com/maps?cid=408319285427636074)** (6 min drive). 350 free parking spaces. 90 min is from ¥2,340; the price of a longer pack hasn't been checked |
 | *optional* | [animate Morioka](https://www.google.com/maps?cid=11680400885757483808), 7 min walk from Round1 (until 19:30) |
-| **~16:15** | **Dinner, chosen on the day (organiser, 2 Jan 2027).** Five options, below this table |
-| ~16:15–17:00 | If we don't eat at Seirokaku: leave Round1, one snack stop (Mayerling +4 min, until 17:30 · Tirol Yamagishi +11, until 18:15 · Fusetsu-ka +1, until 18:00), Iwate-san SA ~16:40–17:00 (bakery until 17:00) |
-| **~20:00–20:30** | Arrive at the Aomori Chūō house. Optional soak at Aomori Machinaka Onsen (until 24:00) |
+| **~16:30** | **Dinner, chosen on the day (organiser, 2 Jan 2027).** Five options, below this table |
+| ~16:30–17:15 | If we don't eat at Seirokaku: leave Round1, one snack stop (Mayerling +4 min, until 17:30 · Tirol Yamagishi +11, until 18:15 · Fusetsu-ka +1, until 18:00), Iwate-san SA ~16:55–17:15 (bakery until 17:00, so only just) |
+| **~20:15–20:45** | Arrive at the Aomori Chūō house. Optional soak at Aomori Machinaka Onsen (until 24:00) |
 
 **Dinner options (pick on the day):**
 
 | Where | Place | When we'd eat | Then |
 |---|---|---|---|
-| Right after Round1 | [Seirokaku](https://www.google.com/maps?cid=5189878543292770283), yakiniku and reimen | ~16:15–17:15, walk from Round1 | Leave ~17:30, house ~20:00 (SA soft-serve on the way; the bakery will have shut) |
-| On the drive, Kuroishi | [Kura Yoshi](https://www.google.com/maps?cid=8025651198514835368) | ~18:40 (~18:55 with a snack stop), L.O. 20:00 | House ~20:20 (31 min) |
-| On the drive, Hirosaki | [Yakiniku Nakamichi](https://www.google.com/maps?cid=6637770699764230007) | ~18:40, L.O. 21:30 | House ~20:25 (36 min) |
+| Right after Round1 | [Seirokaku](https://www.google.com/maps?cid=5189878543292770283), yakiniku and reimen | ~16:30–17:30, walk from Round1 | Leave ~17:45, house ~20:15 (SA soft-serve on the way; the bakery will have shut) |
+| On the drive, Kuroishi | [Kura Yoshi](https://www.google.com/maps?cid=8025651198514835368) | ~18:55 (~19:10 with a snack stop), L.O. 20:00 | House ~20:35 (31 min) |
+| On the drive, Hirosaki | [Yakiniku Nakamichi](https://www.google.com/maps?cid=6637770699764230007) | ~18:55, L.O. 21:30 | House ~20:40 (36 min) |
 | On the drive, Kuroishi | [Myōkō](https://www.google.com/maps?cid=4360889952031196434), tsuyu-yakisoba | **Closes 18:00**, so only if we leave Round1 by ~15:15 | House ~18:45 |
 | Near the house | [Kawa Yoshi](https://www.google.com/maps?cid=3401096475756812697), unagi | **L.O. 19:00**, so leave Round1 by ~15:45 with the SA stop (arrive ~18:35) | 3 min to the house |
 
