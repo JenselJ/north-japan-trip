@@ -4,9 +4,9 @@
 in Hanamaki Onsen (check-out 11:00) and sleep at the Aomori Chūō house (check-in from 15:00,
 see [aomori.md](aomori.md)). **Takaku is dropped for Friday (organiser, 2 Jan 2027)**, so
 there is no fixed dinner time and we can reach Aomori late. Dinner will be late, either on the
-way or in Aomori (sweep under way). Possibly Round1 Morioka in the afternoon. We drive north via
-**Iwate-san SA and Towada Art Center** (see "Drive north" below). Direct, Morioka → Aomori is
-about 2.5 h on dry roads (OSRM); via Towada it's about 3 h 20 min.
+way or near Round1. Round1 Morioka (Spo-Cha) until ~16:00. We drive **direct** on the Tōhoku
+Expressway via Iwate-san SA, Kazuno and Kosaka: 2 h 29 min from Round1 to the house on dry
+roads (OSRM). The Towada Art Center detour (~1 h 15 min more) is dropped.
 
 Timings:
 - Kashoen → central Morioka: about 30 min.
@@ -51,6 +51,13 @@ reference only.
 to Morioka, **café first, then a short walk round the city, then wanko soba, then Spo-Cha**
 at Round1 (now in, not a maybe), then the drive north. That drops Saryo Kadan. Timings are in
 "Shape of the day" below.
+
+**Direct route, later Round1 (organiser, 2 Jan 2027):** the Towada detour added ~1 h 15 min
+(Round1 → Aomori house direct is 2 h 29 min on the Tōhoku Expressway via Kazuno and Kosaka;
+via Towada and Noheji it's ~3 h 15 min plus the stop), so we **drive direct**. **Towada Art
+Center and Tsukasa barayaki are dropped.** We spend the time at **Round1 instead, finishing
+around 16:00**. Dinner is either **near Round1** (before driving) or in **Kazuno / Kosaka**
+(~17:50–18:10). Options are in "Dinner on the direct route" below. Still to choose.
   [Round1 Morioka](https://www.google.com/maps?cid=408319285427636074) is open 10:00–0:00 on
   Fridays, with Spo-Cha from ¥2,340 for 90 min (Walkerplus) and 350 free parking spaces.
 
@@ -81,13 +88,85 @@ Clam Bon, Fukakusa and Azumaya are within a few minutes' walk of each other in K
 Tirol is 8 min west on foot. Kōgensha and NAGASAWA are short drives north, so they suit the
 end of the visit, on the way to the expressway.
 
-## Drive north: Morioka → Iwate-san SA → Towada Art Center → Aomori
+## Dinner on the direct route (options, 2 Jan 2027; not yet chosen)
+
+From two sweeps (food, and activities/onsen) along the Tōhoku Expressway. "+min" is what the
+stop adds to the Round1 → house drive (OSRM, dry roads). Hours are Google's for Fri 5 Feb
+unless marked. Every Tourist score is an estimate. Whether 6 fit and how to book are
+**not yet checked** except where a seat layout is given.
+
+**A. Near Round1, ~16:00–17:00, then drive straight to Aomori (~19:45).** The walk is through
+the station's east–west passage. After the 12:30 wanko, appetites may be small.
+
+| Place | What | ¥ pp | Evidence | Fri 5 Feb | From Round1 | Seats / parking | Tourist |
+|---|---|---|---|---|---|---|---|
+| ★ [Seirokaku 盛楼閣](https://www.google.com/maps?cid=5189878543292770283) | **Yakiniku + Morioka reimen.** Yakiniku watch-list: top-tier and cheap | ¥1,000–2,000 | Tabelog 3.70, 百名店 every year 2019–26 (Yakiniku, then Grill); Google 4.1 (3,855) | 11:00–24:00 | walk ~5–10 min | 144 seats incl. 8 tables for 6 and private rooms for 6 (Tabelog); coin parking only | 8: cards, PayPay, IC; big and used to visitors |
+| [Pyonpyon-sha, Ekimae](https://www.google.com/maps?cid=766919678503061900) | Morioka reimen, yakiniku | ¥1,000–2,000 | Tabelog 3.49, Yakiniku 百名店 2020; Google 4.1 (3,865) | 11:00–23:00 (L.O. 22:00) | walk ~6–10 min | 250 seats; no parking | 8: cards |
+| [Daidō-en, main shop 大同苑 盛岡総本店](https://www.google.com/maps?cid=11061964584034139643) | Yakiniku, reimen | ¥1,000–2,000 lunch menu; dinner ~¥8,000 | Tabelog 3.69, Grill 百名店 2026; Google 4.1 (729) | 11:00–22:00 (L.O. 21:30) | 3 min drive | 102 seats; coin parking | 7: cards |
+| [Shokudōen 食道園](https://www.google.com/maps?cid=8966575553094706168) | **Originator of Morioka reimen** (Pyongyang-style, 1954), yakiniku | ¥3,000–4,000 | Tabelog 3.66, 百名店 2020–26; Google 3.9 (1,385) | 11:30–14:00, **17:00**–21:00 | 3 min drive | 40 seats (8 tatami); no parking | 4: cash only |
+| [Yanagiya, Fezan 柳家](https://www.google.com/maps?cid=6861019429056509362) | Ramen (station basement) | ¥1,000 | Tabelog 3.54; Google 3.9 | 11:00–21:30 | walk ~5 min | 25 seats; Fezan car park | 6: cashless OK |
+
+Snacks by Round1: [Ginga-dō 1890](https://www.google.com/maps?cid=10062360527360862415) (station cakes
+and bakery, Tabelog 3.53, 8:00–21:30, 30 seats, cards), [Cappuccino Shiki](https://www.google.com/maps?cid=1519749252139493249)
+(kissaten, Tabelog 3.55, Google 4.4, 9:00–18:30, 22 seats, cash), [Fukuda Pan](https://www.google.com/maps?cid=12300138615910709930)
+(koppepan, Bread 百名店 2026, Google 4.4, **until 17:00**, 2 min drive, 6 spaces, cash).
+
+**B. Kazuno / Kosaka, ~17:50–18:15.** Leave Round1 ~16:15, Iwate-san SA ~16:40–17:00 (bakery
+until 17:00), Hanawa (Kazuno) ~17:50, Kosaka ~18:10, then ~65 min to the house.
+
+| Place | What | ¥ pp | Evidence | Fri 5 Feb | +min | Seats / parking | Tourist |
+|---|---|---|---|---|---|---|---|
+| ★ [Bifuji 美ふじ](https://www.google.com/maps?cid=7620551973069284025), Hanawa | **Kiritanpo hotpot course with make-your-own tanpo** (an activity too). Also an "omakase" course (price not stated) | from ¥3,000 | Kazuno is where kiritanpo started; the okami is a certified kiritanpo coordinator. Google 4.2 (46) | dinner **from 18:00** (own site) | +1 | not checked | 3: phone booking in Japanese |
+| [Heiwa Ken 平和軒](https://www.google.com/maps?cid=17273407154817105767), Hanawa | Wonton-men with hand-made wontons; kiritanpo or horumon hotpot for groups | ¥850–1,500 | **Founded 1935**, own noodles. Tabelog 3.44, Google 4.1 (296) | 17:30–21:00 (closed Tue, 1st Sun) | +1 | 16-seat tatami with chairs (own site); car park opposite | 5: cards, IC, QR; Japanese menu |
+| [Horumon Kōraku 花輪本店](https://www.google.com/maps?cid=5309429543400071283) | Kazuno horumon grilled with cabbage | ¥1,000–2,000 | Tabelog 3.51 (top in Kazuno), since 1951; Google 4.2 (631) | 9:30–22:00 | +1 | tables, tatami, banquet hall; **3 cars** | 4: PayPay/cash, smoking allowed |
+| [Hana Chidori 花千鳥](https://www.google.com/maps?cid=10423900329302306345), Hanawa | Kaku or salt horumon, liver | ¥1,500–3,500 | Tabelog 3.46, Google 4.2 (273); service reviews mixed | 17:00–23:00 (closed Mon) | +0 | counter, tatami, upstairs; parking | 3: cash/e-money, smoking allowed |
+| [Naraoka-ya 奈良岡屋](https://www.google.com/maps?cid=604275253494191430), Kosaka | **Katsu-ramen, where it began (c.1970)**, tendon | ¥1,000–2,000 | Tabelog 3.44, Google 3.9 (279) | 11:00–21:00 (closed Tue) | +0 | banquet-sized; ~20 cars | 4: QR/cash, smoking allowed |
+| ⭐ [Ganso Murasaki 元祖 むらさき](https://www.google.com/maps?cid=11215207896163114176), Ōdate | Kiritanpo hotpot, Hinai-jidori | ¥2,000–3,000 | **Tabelog 3.72**, the best kiritanpo score in Ōdate-Kazuno, Bronze 2018–19; Google 4.4 (387) | 17:00–21:00 (L.O. 20:30) | **+21** | 30 seats, private room for 8 (phone for 5–8); parking | 6: cards |
+
+Also in Ōdate (+20–22): [Mukashi no Kiritanpo-ya](https://www.google.com/maps?cid=16862578934851967354)
+(Tabelog 3.63, Fri–Sun Oct–May, 17:00–20:00, 16 seats, no parking, cash) and
+[Entotsu](https://www.google.com/maps?cid=17666397248622471159) (hamburg steak, 17:00–20:30).
+Weaker: [Tonki](https://www.google.com/maps?cid=17389238320061622392), Hanawa tonkatsu (Tabelog 3.25).
+Onsen in Hanawa: [Hanawa Onsen Yutarō](https://www.google.com/maps?cid=10819323346336670538)
+(plain super-sentō, ¥500, until 21:00, 2027 closed days 12 Jan and 8 Feb, not 5 Feb; +4).
+
+**C. Kuroishi / Hirosaki, or on arrival in Aomori (added by the organiser, 2 Jan 2027).** If we
+leave Round1 at 16:15 and stop 20 min at the SA, we reach Kuroishi or Hirosaki at **~18:40**
+and Aomori at **~19:05**.
+
+| Place | What | ¥ pp | Evidence | Fri 5 Feb | Works with a 16:15 start? | Seats / parking | Tourist |
+|---|---|---|---|---|---|---|---|
+| ★ [Kura Yoshi 蔵よし](https://www.google.com/maps?cid=8025651198514835368), Kuroishi | Tsuyu-yakisoba set, tempura zaru soba, unagi-jū; omakase from ¥3,300 (seafood-leaning). In an 1845 storehouse | ¥1,500–3,300 | Tabelog 3.44, Google 4.2 (616), since 1980 | 17:00–20:30, **L.O. 20:00** (closed Wed, Sat) | **Yes**: ~18:40, then 31 min to the house | 10-seat horigotatsu room, 25 cars (own site) | 7: English pages, cards |
+| ⭐ [Yakiniku Nakamichi 中道 本町店](https://www.google.com/maps?cid=6637770699764230007), Hirosaki | **Yakiniku watch-list**: galbi, Maesawa beef, reimen | ¥3,000–5,000 | Tabelog 3.62 (top yakiniku around Hirosaki), Google 4.3 (346) | 11:30–22:00, **L.O. 21:30** | **Yes**: ~18:40, then 36 min to the house | 78 seats incl. 3 horigotatsu; partner coin parking, 2 h voucher | 8: cards, IC, QR |
+| [Myōkō 妙光](https://www.google.com/maps?cid=4360889952031196434), Kuroishi | **Originator of tsuyu-yakisoba** (1978) | ~¥800 | Tabelog 3.48, Google 3.9 (437) | 11:00–**18:00** | **No**: needs leaving Round1 by ~15:15 (or ~15:35 skipping the SA) | parking on site | 4: cash |
+| ⭐ [Kawa Yoshi 川よし](https://www.google.com/maps?cid=3401096475756812697), Aomori | **Unagi watch-list** | ~¥3,000–5,000 | Tabelog 3.60, **Unagi 百名店 2018–19**, Google 4.5 (1,044) | 16:00–20:00, **L.O. 19:00** (closed Mon, 2nd/4th Sun) | **Not quite**: ~19:05 with the SA stop. Leave Round1 by ~15:45, or skip the SA (~18:45, tight in snow) | 58 seats, parking | 5: cash only |
+
+Other Aomori fallbacks: Daijun, Yakiniku King and Menya Zetton (table further down).
+[Aomori Machinaka Onsen](https://www.google.com/maps?cid=6860015407036389360) is 1.5 km from the
+house, open until 24:00, ¥530, 3 h free parking: an easy soak after dinner.
+
+**Further along the route (~17:15–17:45 if we left at 15:30; later now):**
+- Onsen: [Ikarigaseki private hiba bath](https://www.google.com/maps?cid=5083444620986231679)
+  for up to 6 (¥1,500/h, last entry 19:30), [Wanicome](https://www.google.com/maps?cid=18446065906041675668), Ōwani (to 22:00).
+- Sweets: [Grand Merci](https://www.google.com/maps?cid=232737004051975254)
+  (Sweets 百名店 2026, until 18:00).
+
+**Nothing found on this route for 5 Feb:** no illuminations or events, no anime spots. Hanawa
+and Tsugaru SAs aren't worth stopping at.
+
+## Drive north via Towada (dropped 2 Jan 2027, kept for reference)
+
+> **Dropped:** we take the direct route instead (see "Direct route, later Round1" above). The
+> three snack options below (Mayerling, Tirol Yamagishi, Fusetsu-ka) still work on the direct
+> route: Mayerling adds 4 min, Tirol Yamagishi 11, Fusetsu-ka 1.
+
+### Original plan
 
 > **Takaku is dropped (2 Jan 2027), so the timing below is out of date.** The illumination runs
 > until **21:00**, so Towada still works later, but only outdoors, because the galleries close at
 > 17:00. Going later also means later closing times matter: the SA bakery shuts at 17:00,
 > Mayerling at 17:30, Fusetsu-ka at 18:00 and Tirol Yamagishi at 18:15. The current times are in
-> "Shape of the day" below: leave Morioka 15:30, Towada ~18:10.
+> "Shape of the day" below.
 
 Added by the organiser on 2 Jan 2027. It's the east route to Aomori: about 2 h to Towada, then
 1 h 15 min on to Takaku, about **3 h 20 min of driving on dry roads** (OSRM), against 2.5 h
@@ -131,7 +210,7 @@ we may stay on the expressway (Tōhoku → Hachinohe Expressway); OSRM can't tim
 From Towada onward it must go via Noheji, because the direct road over Hakkōda (Route 103) is
 closed in winter.
 
-## Dinner: four options (organiser, 2 Jan 2027)
+## Dinner: four options (Towada plan, superseded 2 Jan 2027; the three Aomori ones still apply)
 
 Takaku is dropped, so dinner is one of these four. Pick on the day, depending on when we reach
 Towada. "Access" is a /10 score for parking for our van or 2 cars and room for 6. Every Tourist
@@ -162,18 +241,18 @@ Drive times are OSRM, dry roads. In snow allow about 30 min more across the day.
 | 11:15–11:25 | Drive to Konyachō (4 min) and park once at a coin park |
 | **11:30–12:30** | **Walk round Konyachō** (everything within 6 min on foot of Clam Bon): [Iwate Bank Red Brick Building](https://www.google.com/maps?cid=16788623180431949345) (10:00–16:30), [Konyachō Banya](https://www.google.com/maps?cid=775221674547108116) (10:00–16:30), [Ishiwari-zakura](https://www.google.com/maps?cid=9932831572126713069), the Nakatsu River past Fukakusa. **Café 2 (optional):** [Clam Bon](https://www.google.com/maps?cid=15443874693654326305) (11:00–16:00) or [Fukakusa](https://www.google.com/maps?cid=14318941618721147907) (from 11:30). Keep it to coffee, with wanko next |
 | **12:30–13:30** | **Wanko soba at [Hatsukoma honten](https://www.google.com/maps?cid=11023138336541984135)** (2 min drive). Book 12:30 on the online form. (Azumaya only books 11:00, so at 12:30 it would mean queuing for tickets at peak time) |
-| **13:45–15:15** | **Spo-Cha at [Round1 Stadium Morioka](https://www.google.com/maps?cid=408319285427636074)**, 90 min (6 min drive). 350 free parking spaces |
-| **15:30** | Leave Morioka |
-| ~15:45 | Snack stop, one of three (Mayerling, Tirol Yamagishi, or Fusetsu-ka after the SA, ~16:50) |
-| ~16:15–16:35 | Iwate-san SA (the bakery shuts at 17:00) |
-| **~18:10–18:40** | Towada Art Center, outdoors under the illumination (galleries closed by then) |
-| ~18:45 | Dinner, one of four: Tsukasa barayaki in Towada (~18:45–20:00, then ~75 min to the house), or in Aomori from ~20:00 (Daijun, Yakiniku King, Menya Zetton) |
-| ~21:15 | Arrive at the Aomori Chūō house |
+| **13:45–~16:00** | **Spo-Cha at [Round1 Stadium Morioka](https://www.google.com/maps?cid=408319285427636074)** (6 min drive). 350 free parking spaces. 90 min is from ¥2,340; the price of a longer pack hasn't been checked |
+| *Dinner A* ~16:15–17:15 | Early dinner near Round1 (Seirokaku and others), leave ~17:30, house ~20:00 (the SA bakery will have shut) |
+| *Dinner B* ~16:15 | Leave Round1. Iwate-san SA ~16:40–17:00. Dinner in Kazuno / Kosaka ~17:50–19:00, house ~20:15 |
+| *Dinner C* ~16:15 | Leave Round1. Iwate-san SA. Dinner in Kuroishi (Kura Yoshi) or Hirosaki (Nakamichi) ~18:40–19:45, house ~20:20. Myōkō and Kawa Yoshi need an earlier start (see table C) |
+| ~20:00–20:15 | Arrive at the Aomori Chūō house. Optional soak at Aomori Machinaka Onsen (until 24:00) |
 
-**Low-end estimate ≈ ¥9,300 pp:** Kōgensha ¥800 + Hatsukoma ¥3,900 + Spo-Cha ¥2,340 + SA
-soft-serve ¥500 + snack ¥300 + Tsukasa ¥1,500. It's ¥8,800 with Zetton, ¥13,800 with Daijun,
-and plus ~¥800 for a second café. The walk is free (the Red Brick Building's entry price hasn't
-been checked). Fuel, tolls, parking and shopping are not counted.
+Direct route throughout (Tōhoku Expressway via Kazuno and Kosaka). Snack stop options as before.
+
+**Low-end estimate ≈ ¥9,300 pp:** Kōgensha ¥800 + Hatsukoma ¥3,900 + Spo-Cha ¥2,340 (more
+for a longer pack) + SA soft-serve ¥500 + snack ¥300 + dinner ~¥1,000–1,500 (Seirokaku, Heiwa
+Ken, Naraoka-ya). Bifuji's kiritanpo course would be ~¥3,000. Plus ~¥800 for a second café.
+Fuel, tolls, parking and shopping are not counted.
 
 ## To check before Friday
 

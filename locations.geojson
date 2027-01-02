@@ -656,6 +656,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.746573,
+          40.82862
+        ]
+      },
+      "properties": {
+        "id": "aomori-kawa-yoshi",
+        "name": "Kawa Yoshi (unagi)",
+        "name_ja": "川よし",
+        "category": "Food & drink",
+        "city": "Aomori",
+        "cost": "~¥3,000–5,000",
+        "access": "3 min drive (1.6 km) from the Aomori Chūō house",
+        "booking": "Reservations taken (Tabelog); banquet courses for 2+",
+        "stars": 0,
+        "dates": "Fri 5 Feb dinner option on arrival in Aomori — L.O. 19:00",
+        "notes": "Unagi watch-list pick. Evidence: Tabelog 3.60, Unagi 百名店 2018 and 2019, Google 4.5 (1,044). Tue–Sun 11:00–14:00 and 16:00–20:00, L.O. 19:00; closed Mon and 2nd/4th Sun (Tabelog). 58 seats, parking. Tourist-friendliness 5/10 (est.): cash only, Japanese menu, big and relaxed.",
+        "url": "https://www.google.com/maps?cid=3401096475756812697",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.7418707,
           40.7974468
         ]
@@ -1956,6 +1981,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.469044,
+          40.600895
+        ]
+      },
+      "properties": {
+        "id": "hirosaki-yakiniku-nakamichi",
+        "name": "Yakiniku & Reimen Nakamichi, Honchō",
+        "name_ja": "焼肉･冷麺 中道 本町店",
+        "category": "Food & drink",
+        "city": "Hirosaki",
+        "cost": "¥3,000–5,000 dinner (lunch sets ~¥1,000–3,000)",
+        "access": "~13 min off the Tōhoku Expressway (Ōwani-Hirosaki IC); ~2 h 5 min from Round1 Morioka, ~36 min on to the Aomori Chūō house",
+        "booking": "Reservations taken (Tabelog)",
+        "stars": 0,
+        "dates": "Fri 5 Feb dinner option on the direct drive Morioka → Aomori (11:30–22:00, L.O. 21:30)",
+        "notes": "Yakiniku watch-list: the top-scoring yakiniku in the Hirosaki area. Galbi, Maesawa beef, homemade reimen; reviews mention free apple juice and apple sorbet. Evidence: Tabelog 3.62, Google 4.3 (346). Open year-round except 31 Dec. 78 seats incl. tables, raised tatami and 3 horigotatsu tables; partner coin parking with a 2 h voucher (Tabelog). Tourist-friendliness 8/10 (est.): cards, IC, PayPay, Alipay, WeChat Pay. Hirosaki is also Saturday's day out.",
+        "url": "https://www.google.com/maps?cid=6637770699764230007",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.4698776,
           40.6113338
         ]
@@ -2299,6 +2349,56 @@
         "notes": "Fat yakisoba noodles served in hot soba broth — 1912 \"hundred-year diner\" by the Komise arcade.",
         "url": "",
         "added": "2026-08-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.595453,
+          40.64382
+        ]
+      },
+      "properties": {
+        "id": "kuroishi-kura-yoshi",
+        "name": "Kura Yoshi (creative Japanese in an 1845 storehouse)",
+        "name_ja": "創作料理の店 蔵よし",
+        "category": "Food & drink",
+        "city": "Kuroishi",
+        "cost": "¥1,500–3,300 (tsuyu-yakisoba set to omakase from ¥3,300)",
+        "access": "~8 min off the Tōhoku Expressway (Kuroishi IC); ~2 h 5 min from Round1 Morioka, ~31 min on to the Aomori Chūō house",
+        "booking": "Phone only (Japanese). A booked table needs the menu chosen in advance (own site)",
+        "stars": 0,
+        "dates": "Fri 5 Feb dinner option on the direct drive Morioka → Aomori (17:00–20:30, L.O. 20:00)",
+        "notes": "Kuroishi tsuyu-yakisoba set, tempura zaru soba, domestic unagi-jū; omakase from ¥3,300 leans on seafood. In a sake-brewer's storehouse from 1845, open since 1980. Evidence: Tabelog 3.44, Google 4.2 (616). Fri 11:00–15:00 and 17:00–20:30 (closed Wed and Sat per Google). 35 seats downstairs incl. a 10-seat horigotatsu room, storehouse room for 32; 25 cars (own site). Tourist-friendliness 7/10 (est.): English pages, self-order system, cards OK, used to groups.",
+        "url": "https://www.google.com/maps?cid=8025651198514835368",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.583298,
+          40.646125
+        ]
+      },
+      "properties": {
+        "id": "kuroishi-myoko",
+        "name": "Myōkō (originator of tsuyu-yakisoba)",
+        "name_ja": "妙光",
+        "category": "Food & drink",
+        "city": "Kuroishi",
+        "cost": "~¥800",
+        "access": "~6 min off the Tōhoku Expressway (Kuroishi IC); ~2 h 6 min from Round1 Morioka",
+        "booking": "Not required — walk in",
+        "stars": 0,
+        "dates": "Fri 5 Feb option on the direct drive Morioka → Aomori — closes 18:00",
+        "notes": "Where Kuroishi tsuyu-yakisoba (yakisoba in dashi soup) started, 1978. Evidence: Tabelog 3.48, Google 3.9 (437). Open 11:00–18:00 daily (Google). Parking on site, overflow at the shrine opposite. Tourist-friendliness 4/10 (est.): cash only, Japanese menu, simple set-meal shop.",
+        "url": "https://www.google.com/maps?cid=4360889952031196434",
+        "added": "2027-01-02"
       }
     },
     {
@@ -3020,7 +3120,7 @@
         "access": "~5 min walk west of Morioka Station (盛岡駅西通)",
         "booking": "Not required — walk in",
         "stars": 0,
-        "dates": "Fri 5 Feb 13:45–15:15 · Spo-Cha 90 min",
+        "dates": "Fri 5 Feb 13:45–~16:00 · Spo-Cha",
         "notes": "Spocha, bowling, arcade, giga crane games. Listed as 24h, no closing days — reconfirm nearer the date. Good rainy/late-night fallback for a group of 7.",
         "url": "https://www.google.com/maps?cid=408319285427636074",
         "added": "2026-08-19"
@@ -5445,7 +5545,7 @@
         "access": "十和田市稲生町15-41; 4-min walk (313 m) from Towada Art Center, so park once for the illumination and dinner",
         "booking": "Bookable (phone); book for 6",
         "stars": 0,
-        "dates": "Fri 5 Feb dinner: option 1 of 4 (in Towada, after the illumination)",
+        "dates": "",
         "notes": "Towada barayaki 'tower-yaki' (beef + onion grilled at the table), finish with udon. Shop of the Towada Barayaki Seminar, gold at the B-1 Grand Prix (Hoshino Resorts guide). Tabelog 3.49 (454), Google 4.1 (1,046). Dinner Tue–Sat 17:30–22:30, last order 22:00 (own site + Tabelog; Google shows 22:00 close). Closed Mon, Sun lunch only. 40 seats (30 inside + 10 in a front tent), ~30 shared parking spaces free 3 h with a meal (Tabelog). PayPay, no cards. Non-smoking. Access 7, Tourist 7 (est.).",
         "url": "https://www.google.com/maps?cid=15237666140435159323",
         "added": "2027-01-02"
@@ -5495,7 +5595,7 @@
         "access": "十和田市西二番町10-9; 9:00–17:00 (last entry 16:30), closed Mondays. Winter parking: Nishi-Nibanchō lot, 75 spaces, 2 min walk (own site)",
         "booking": "Walk-in",
         "stars": 1,
-        "dates": "Fri 5 Feb ~16:30–17:00 on the drive Morioka → Aomori, for the winter illumination",
+        "dates": "",
         "notes": "Contemporary art museum: Ron Mueck's 4 m Standing Woman inside; Kusama and other works outdoors in Art Square. Arts Towada Winter Illumination (blue LEDs in Art Square) 16:30–21:00, 18 Dec 2026 – 21 Feb 2027. Fri 5 Feb is open: the 2027 maintenance closure was 12–15 Jan (own site). The museum closes for a refit 1 Apr 2027 – 31 Mar 2028. Google 4.4 (3,866). Access 8, Tourist 9 (est.).",
         "url": "https://www.google.com/maps?cid=16933665965340438156",
         "added": "2026-08-20"
