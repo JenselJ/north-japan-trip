@@ -126,6 +126,26 @@ we may stay on the expressway (Tōhoku → Hachinohe Expressway); OSRM can't tim
 From Towada onward it must go via Noheji, because the direct road over Hakkōda (Route 103) is
 closed in winter.
 
+## Dinner: four options (organiser, 2 Jan 2027)
+
+Takaku is dropped, so dinner is one of these four. Pick on the day, depending on when we reach
+Towada. "Access" is a /10 score for parking for our van or 2 cars and room for 6. Every Tourist
+and Access score is an estimate. Hours are for Fri 5 Feb.
+
+| | Place | What | ¥ pp | Fri 5 Feb | Where | Access | Tourist |
+|---|---|---|---|---|---|---|---|
+| 1 | [Tsukasa 司 十和田バラ焼き大衆食堂](https://www.google.com/maps?cid=15237666140435159323), **Towada** | **Towada barayaki** "tower-yaki" (beef and onion grilled at the table), udon to finish. The barayaki group that won B-1 Grand Prix gold. Tabelog 3.49, Google 4.1 (1,046) | ~¥1,500–2,500 | 17:30–22:30, **last order 22:00** (own site, Tabelog) | 4 min walk from the illumination, so park once at the museum lot. Then ~75 min to the house | 7: 40 seats, ~30 shared spaces free 3 h with a meal (Tabelog) | 7: bookable, PayPay, no cards |
+| 2 | [Sumibi Yakiniku Daijun 炭火焼肉 だいじゅん](https://www.google.com/maps?cid=3527609023597155094), Aomori | **The best food of the four.** Charcoal yakiniku, thick tongue. Yakiniku 百名店 2024–26, Tabelog 3.72 | ~¥6,000 | 17:00–23:00, **last order 22:30**, so be seated by ~21:15 | 1.4 km from the house | 7: own lot for 8 cars, 30 seats incl. tatami | 6: online booking |
+| 3 | [Yakiniku King 焼肉きんぐ 青森観光通り店](https://www.google.com/maps?cid=12484889153368882029), Aomori | All-you-can-eat yakiniku chain, tablet ordering. Easy and cheap, not a food highlight. Google 3.6 (456) | ~¥3,000–4,000 (est.) | 17:00–23:00 | 1.0 km from the house | 9 (est.): roadside chain, parking not confirmed | 9: tablet, picture menu |
+| 4 | [Menya Zetton 麺や ゼットン](https://www.google.com/maps?cid=14746021920196809956), Aomori | Niboshi (sardine) ramen and tsukemen. Tabelog 3.58, Google 4.1 (1,102) | ~¥1,000 | **until 24:00** | 2.1 km from the house | 6: 10 spaces, 25 seats, no booking, so 6 may sit split | 5: cash only |
+
+**Catches:**
+- **Daijun is also pencilled in for Sat 6 Feb dinner** (aomori.md). Use it one night only, and
+  book it either way, because reviews say it's always full.
+- **Tsukasa means eating in Towada** and driving the last ~75 min (about 90 in snow) after dinner.
+  The other three mean going straight to the house after the lights.
+- Yakiniku King and Zetton are the late safety nets.
+
 ## Draft shape of the day (not yet approved)
 
 | Time | What |
@@ -136,7 +156,7 @@ closed in winter.
 | ~12:45–13:45 | Café: one of the five (Tirol, Fukakusa or Clam Bon if we're in the centre) |
 | *to set* | *Maybe* Round1 Morioka (Spo-Cha) |
 | *to set* | Leave Morioka. Iwate-san SA, one snack stop, Towada Art Center (illumination until 21:00) |
-| *to set* | Dinner on the way or late in Aomori (Takaku dropped, 2 Jan 2027) |
+| *to set* | Dinner, one of four: Tsukasa barayaki (Towada), Daijun, Yakiniku King or Menya Zetton (Aomori) |
 
 With Takaku dropped, the afternoon in Morioka is open again (shopping, Round1).
 

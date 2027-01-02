@@ -392,12 +392,12 @@
         "category": "Food & drink",
         "city": "Aomori",
         "cost": "~¥6,000–8,000 pp (Tabelog budget); reviews say more if you go big",
-        "access": "堤町2-22-32; 1.0 km from the house (~13 min walk)",
-        "booking": "Phone to book — reviews say essential. Cancellation fee per person if numbers drop",
+        "access": "堤町2-22-32; 1.4 km from the house (~3 min drive, ~19 min walk). Own car park for 8 cars (Tabelog)",
+        "booking": "Book ahead, reviews say essential: Tabelog online booking or phone. Per-person fee if numbers drop",
         "stars": 1,
-        "dates": "Sat 6 Feb dinner",
-        "notes": "Best-rated restaurant we found that isn't seafood. Evidence: Tabelog 3.72, 百名店 Yakiniku/Grill EAST 2024, 2025, 2026. Thick-cut tongue, skirt, offal over charcoal. 17:00–23:00, closed Mon (and 3rd Mon–Tue). No set course listed — ask for おまかせ when booking. 30 seats incl. tatami, fits 6.",
-        "url": "https://tabelog.com/en/aomori/A0201/A020101/2007966/",
+        "dates": "Fri 5 Feb dinner: option 2 of 4 (late, last order 22:30). Also pencilled for Sat 6 Feb dinner: use it one night only",
+        "notes": "Best-rated restaurant we found that isn't seafood. Evidence: Tabelog 3.72, 百名店 Yakiniku/Grill EAST 2024, 2025, 2026. Thick-cut tongue, skirt, offal over charcoal. 17:00–23:00, last order 22:30, closed Mon (and 3rd Mon–Tue). No set course listed — ask for おまかせ when booking. 30 seats incl. tatami, fits 6.",
+        "url": "https://www.google.com/maps?cid=3527609023597155094",
         "added": "2026-12-30"
       }
     },
@@ -599,6 +599,56 @@
         "notes": "Purin watch-list: famous retro kissaten; a reviewer praises its pumpkin purin, sold only Sep–Mar (in season for us). No view. Evidence: Google 4.5 (1,211). 7:00–17:00, closed Wed. Tourist-friendliness 5/10 (estimate, not checked in detail): busy local kissaten, likely Japanese menu.",
         "url": "https://www.google.com/maps?cid=8747218791629229095",
         "added": "2026-12-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.754382,
+          40.809245
+        ]
+      },
+      "properties": {
+        "id": "aomori-yakiniku-king-kankodori",
+        "name": "Yakiniku King, Kankō-dōri (all-you-can-eat yakiniku)",
+        "name_ja": "焼肉きんぐ 青森観光通り店",
+        "category": "Food & drink",
+        "city": "Aomori",
+        "cost": "~¥3,000–4,000 pp (est., all-you-can-eat course)",
+        "access": "青森市浦町奥野611; 1.0 km from the house (~1–2 min drive)",
+        "booking": "Walk in; whether they reserve tables for 6 is still to check",
+        "stars": 0,
+        "dates": "Fri 5 Feb dinner: option 3 of 4 (late, in Aomori)",
+        "notes": "All-you-can-eat yakiniku chain: tablet ordering, grill it yourself. Easy and cheap for 6 rather than a food highlight. Google 3.6 (456). Fri 17:00–23:00 (Google; last order not checked). Parking and booths for 6 assumed for a roadside chain, not confirmed. Access 9, Tourist 9 (est.).",
+        "url": "https://www.google.com/maps?cid=12484889153368882029",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.748229,
+          40.805821
+        ]
+      },
+      "properties": {
+        "id": "aomori-menya-zetton",
+        "name": "Menya Zetton (niboshi ramen, open late)",
+        "name_ja": "麺や ゼットン",
+        "category": "Food & drink",
+        "city": "Aomori",
+        "cost": "~¥1,000 pp",
+        "access": "青森市緑2-7-19; 2.1 km south of the house (~2 min drive)",
+        "booking": "Not taken — walk in; 6 may sit split",
+        "stars": 0,
+        "dates": "Fri 5 Feb dinner: option 4 of 4 (late, in Aomori)",
+        "notes": "Niboshi (sardine) ramen and tsukemen. Tabelog 3.58, Google 4.1 (1,102). Fri 11:00–24:00 (Friday and Saturday are its late nights). 25 seats, 10 parking spaces, cash only, non-smoking (Tabelog). Access 6, Tourist 5 (est.).",
+        "url": "https://www.google.com/maps?cid=14746021920196809956",
+        "added": "2027-01-02"
       }
     },
     {
@@ -5374,6 +5424,31 @@
         "notes": "Self-grilled sweet-soy beef + onion, Towada's B-gourmet. Old-style yakiniku shop (pin says 1963, unchecked). Tabelog 3.49, Google 3.9 (461). Cash only. 4 spaces in a monthly lot: park at the museum's Nishi-Nibanchō lot. Alternative: 司 Tsukasa (tower-yaki), which does serve dinner Tue–Sat 17:30–22:30, last order 22:00.",
         "url": "https://www.google.com/maps?cid=12170515491669872506",
         "added": "2026-08-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.212614,
+          40.614494
+        ]
+      },
+      "properties": {
+        "id": "towada-tsukasa-barayaki",
+        "name": "Tsukasa (Towada barayaki)",
+        "name_ja": "司 十和田バラ焼き大衆食堂",
+        "category": "Food & drink",
+        "city": "Towada",
+        "cost": "~¥1,500–2,500 pp (Tabelog average ¥1,000–2,000)",
+        "access": "十和田市稲生町15-41; 4-min walk (313 m) from Towada Art Center, so park once for the illumination and dinner",
+        "booking": "Bookable (phone); book for 6",
+        "stars": 0,
+        "dates": "Fri 5 Feb dinner: option 1 of 4 (in Towada, after the illumination)",
+        "notes": "Towada barayaki 'tower-yaki' (beef + onion grilled at the table), finish with udon. Shop of the Towada Barayaki Seminar, gold at the B-1 Grand Prix (Hoshino Resorts guide). Tabelog 3.49 (454), Google 4.1 (1,046). Dinner Tue–Sat 17:30–22:30, last order 22:00 (own site + Tabelog; Google shows 22:00 close). Closed Mon, Sun lunch only. 40 seats (30 inside + 10 in a front tent), ~30 shared parking spaces free 3 h with a meal (Tabelog). PayPay, no cards. Non-smoking. Access 7, Tourist 7 (est.).",
+        "url": "https://www.google.com/maps?cid=15237666140435159323",
+        "added": "2027-01-02"
       }
     },
     {
