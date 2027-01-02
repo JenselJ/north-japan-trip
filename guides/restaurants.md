@@ -173,7 +173,11 @@ are closed in winter. Leaving at 11:00 puts us in Ōdate about 13:15–13:30.
 (garlic-specialist diner, Sannohe); [Sōma Kashiho](https://www.google.com/maps?cid=14718692967840419035)
 (Towada cake shop, G 4.7).
 
-**Skipped:** Akita Hinai-ya Ōdate (closed Wed–Fri), Ikeda Farm in Takko (weekends only),
+**Correction (2 Jan 2027):** [Akita Hinai-ya, Ōdate main shop](https://www.google.com/maps?cid=5338484633500435786)
+was skipped as "closed Wed–Fri" from Tabelog, but the shop's own site says closed Wednesdays
+only. It is now a Fri 5 Feb dinner option (see `morioka-itinerary.md`, option B).
+
+**Skipped:** Ikeda Farm in Takko (weekends only),
 Kamikōchi Shokudō (irregular), Daifuku in Ōwani (evenings only).
 
 ---

@@ -6431,6 +6431,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          140.556144,
+          40.284142
+        ]
+      },
+      "properties": {
+        "id": "odate-akita-hinaiya-honten",
+        "name": "Akita Hinai-ya, Ōdate main shop (Hinai-jidori oyakodon)",
+        "name_ja": "秋田比内や 大館本店",
+        "category": "Food & drink",
+        "city": "Ōdate",
+        "cost": "~¥3,000–4,000 dinner (Tabelog's dinner band); VIP private room from ¥8,000",
+        "access": "~10 min off the Tōhoku Expressway via Kazuno; adds ~21 min to the Iwate-san SA → Aomori drive (77 min from the SA, 70 min on to the Aomori Chūō house, OSRM dry roads). 450 m from Ōdate Station",
+        "booking": "Phone only, in Japanese (own site: no other way to book). VIP room: book 2 days ahead",
+        "stars": 0,
+        "dates": "Fri 5 Feb dinner option on the drive Morioka → Aomori (~18:30 with a 16:30 start from Round1; 17:00–22:00, L.O. 21:00)",
+        "notes": "The Hinai-jidori oyakodon, from the Hinai-jidori producer's only directly run restaurant; kiritanpo hotpot and yakitori too. Evidence: Tabelog 鳥料理 百名店 2025 (shown on the shop's own page), Tabelog 3.47 on the new page after the 2026 move; Google 4.3 (1,476). Hours (own site): 11:00–14:00 and 17:00–22:00, L.O. 21:00, Sun dinner to 21:00, closed Wednesdays only. Tabelog still says closed Wed–Fri, which is out of date. Parking in front of the shop. Seats for 6 in the main room not confirmed; the VIP private room takes up to 10 (from ¥8,000 pp). Cards and e-money OK. Tourist-friendliness 6/10 (est.): cards OK, busy and used to visitors, but phone booking in Japanese only.",
+        "url": "https://www.google.com/maps?cid=5338484633500435786",
+        "added": "2027-01-02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           140.6745636,
           41.9808256
         ]
