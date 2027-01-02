@@ -230,7 +230,7 @@ and Access score is an estimate. Hours are for Fri 5 Feb.
   The other three mean going straight to the house after the lights.
 - Yakiniku King and Zetton are the late safety nets.
 
-## Shape of the day (order approved 2 Jan 2027; timings awaiting the organiser's OK)
+## Shape of the day (order approved 2 Jan 2027; final check with the organiser pending)
 
 Drive times are OSRM, dry roads. In snow allow about 30 min more across the day.
 
@@ -242,16 +242,30 @@ Drive times are OSRM, dry roads. In snow allow about 30 min more across the day.
 | **11:30–12:30** | **Walk round Konyachō** (everything within 6 min on foot of Clam Bon): [Iwate Bank Red Brick Building](https://www.google.com/maps?cid=16788623180431949345) (10:00–16:30), [Konyachō Banya](https://www.google.com/maps?cid=775221674547108116) (10:00–16:30), [Ishiwari-zakura](https://www.google.com/maps?cid=9932831572126713069), the Nakatsu River past Fukakusa. **Café 2 (optional):** [Clam Bon](https://www.google.com/maps?cid=15443874693654326305) (11:00–16:00) or [Fukakusa](https://www.google.com/maps?cid=14318941618721147907) (from 11:30). Keep it to coffee, with wanko next |
 | **12:30–13:30** | **Wanko soba at [Hatsukoma honten](https://www.google.com/maps?cid=11023138336541984135)** (2 min drive). Book 12:30 on the online form. (Azumaya only books 11:00, so at 12:30 it would mean queuing for tickets at peak time) |
 | **13:45–~16:00** | **Spo-Cha at [Round1 Stadium Morioka](https://www.google.com/maps?cid=408319285427636074)** (6 min drive). 350 free parking spaces. 90 min is from ¥2,340; the price of a longer pack hasn't been checked |
-| *Dinner A* ~16:15–17:15 | Early dinner near Round1 (Seirokaku and others), leave ~17:30, house ~20:00 (the SA bakery will have shut) |
-| *Dinner B* ~16:15 | Leave Round1. Iwate-san SA ~16:40–17:00. Dinner in Kazuno / Kosaka ~17:50–19:00, house ~20:15 |
-| *Dinner C* ~16:15 | Leave Round1. Iwate-san SA. Dinner in Kuroishi (Kura Yoshi) or Hirosaki (Nakamichi) ~18:40–19:45, house ~20:20. Myōkō and Kawa Yoshi need an earlier start (see table C) |
-| ~20:00–20:15 | Arrive at the Aomori Chūō house. Optional soak at Aomori Machinaka Onsen (until 24:00) |
+| *optional* | [animate Morioka](https://www.google.com/maps?cid=11680400885757483808), 7 min walk from Round1 (until 19:30) |
+| **~16:15** | **Dinner, chosen on the day (organiser, 2 Jan 2027).** Five options, below this table |
+| ~16:15–17:00 | If we don't eat at Seirokaku: leave Round1, one snack stop (Mayerling +4 min, until 17:30 · Tirol Yamagishi +11, until 18:15 · Fusetsu-ka +1, until 18:00), Iwate-san SA ~16:40–17:00 (bakery until 17:00) |
+| **~20:00–20:30** | Arrive at the Aomori Chūō house. Optional soak at Aomori Machinaka Onsen (until 24:00) |
 
-Direct route throughout (Tōhoku Expressway via Kazuno and Kosaka). Snack stop options as before.
+**Dinner options (pick on the day):**
 
-**Low-end estimate ≈ ¥9,300 pp:** Kōgensha ¥800 + Hatsukoma ¥3,900 + Spo-Cha ¥2,340 (more
-for a longer pack) + SA soft-serve ¥500 + snack ¥300 + dinner ~¥1,000–1,500 (Seirokaku, Heiwa
-Ken, Naraoka-ya). Bifuji's kiritanpo course would be ~¥3,000. Plus ~¥800 for a second café.
+| Where | Place | When we'd eat | Then |
+|---|---|---|---|
+| Right after Round1 | [Seirokaku](https://www.google.com/maps?cid=5189878543292770283), yakiniku and reimen | ~16:15–17:15, walk from Round1 | Leave ~17:30, house ~20:00 (SA soft-serve on the way; the bakery will have shut) |
+| On the drive, Kuroishi | [Kura Yoshi](https://www.google.com/maps?cid=8025651198514835368) | ~18:40 (~18:55 with a snack stop), L.O. 20:00 | House ~20:20 (31 min) |
+| On the drive, Hirosaki | [Yakiniku Nakamichi](https://www.google.com/maps?cid=6637770699764230007) | ~18:40, L.O. 21:30 | House ~20:25 (36 min) |
+| On the drive, Kuroishi | [Myōkō](https://www.google.com/maps?cid=4360889952031196434), tsuyu-yakisoba | **Closes 18:00**, so only if we leave Round1 by ~15:15 | House ~18:45 |
+| Near the house | [Kawa Yoshi](https://www.google.com/maps?cid=3401096475756812697), unagi | **L.O. 19:00**, so leave Round1 by ~15:45 with the SA stop (arrive ~18:35) | 3 min to the house |
+
+Backups kept in "Dinner on the direct route" above: Kazuno / Kosaka (Bifuji, Heiwa Ken, Kōraku,
+Naraoka-ya, Ganso Murasaki in Ōdate) and the late Aomori ones (Daijun, Yakiniku King, Zetton).
+
+Direct route throughout (Tōhoku Expressway via Kazuno and Kosaka). **Towada Art Center is
+scratched (organiser, 2 Jan 2027): too long a detour.**
+
+**Low-end estimate ≈ ¥8,800–10,800 pp:** Kōgensha ¥800 + Hatsukoma ¥3,900 + Spo-Cha ¥2,340
+(more for a longer pack) + SA soft-serve ¥500 + snack ¥300 + dinner (Myōkō ~¥800, Seirokaku
+~¥1,000, Kura Yoshi ~¥1,500, Nakamichi or Kawa Yoshi ~¥3,000). Plus ~¥800 for a second café.
 Fuel, tolls, parking and shopping are not counted.
 
 ## To check before Friday
