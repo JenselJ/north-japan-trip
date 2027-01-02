@@ -27,8 +27,8 @@ reference only.
 - **Lunch: wanko soba, the real served challenge.** A server flips a mouthful into your bowl
   each time you finish, until you get the lid on. Two options are shortlisted. **Pick one and
   book it**, because weekday group slots fill up.
-- **Cafés and kissaten: five options are saved.** We'll pick one or two on the day, depending
-  on time and how full they are.
+- **Cafés and kissaten: seven options are saved, split into modern and traditional.** We'll
+  pick one or two on the day, depending on time and how full they are.
 - **Traditional craft shops are out.** Ironware, lacquer, homespun and folk-craft select shops
   don't appeal to the group unless the store itself is really cool. A search for shopping that
   suits the group (anime and hobby, vintage clothing, fun shops) is under way.
@@ -63,8 +63,9 @@ around 16:00**. Dinner is either **near Round1** (before driving) or in **Kazuno
 
 **Approved 2 Jan 2027 (organiser), day plan final:**
 - **Wanko: Hatsukoma** (the cheaper one, ¥3,900). Book **13:00** for six (moved from 12:30 by the organiser, 2 Jan 2027). Phone only: the shop's web form is switched off.
-- **Cafés:** four to choose from on the day: Kōgensha Kahikan, Clam Bon, Fukakusa, Cheesecake no
-  Tirol. NAGASAWA is left off.
+- **Cafés:** six to choose from on the day. **Modern:** 4th Coffee Shop and SAIEN COFFEE (both
+  added by the organiser, 2 Jan 2027, after a sweep for modern cafés). **Traditional:** Kōgensha
+  Kahikan, Clam Bon, Fukakusa, Cheesecake no Tirol. NAGASAWA is left off.
 - **Konyachō sights, all optional:** Iwate Bank Red Brick Building, Konyachō Banya,
   Ishiwari-zakura, the Nakatsu River.
 - **Dinner in three stages, chosen on the day:** (1) right after Round1: Seirokaku; (2) on the
@@ -85,19 +86,41 @@ Allow 45–60 min. Anyone not doing the challenge can order ordinary soba.
 10:00 Saryo Kadan stop. Without a booking, one person takes a ticket when we arrive and we
 wait.
 
-## Cafés and kissaten (five saved; choose on the day)
+## Cafés and kissaten (seven saved; choose on the day)
 
-| Café | Why | Price pp | Fri 5 Feb | Fits six? | Parking | Tourist |
+Split into **modern** and **traditional** at the organiser's request (2 Jan 2027). Opening times
+are for Fri 5 Feb. **Open by 10:30** (café 1, straight from Kashoen): 4th Coffee Shop and
+Kōgensha only. Everything else opens at 11:00 or 11:30, so it suits café 2 during the
+Konyachō walk.
+
+### Modern
+
+| Opens (Fri) | Café | Why | Price pp | Fits six? | Parking | Tourist |
 |---|---|---|---|---|---|---|
-| ★ [Cheesecake no Tirol, Ōdōri](https://www.google.com/maps?cid=12082292399461288194) | **Cheesecake watch-list pick.** Kissaten since 1967, now Morioka's cheesecake specialist. Tabelog 3.50 | ¥570 a slice, set ~¥800–1,000 | 11:30–18:00 (closed Mon) | 15 seats, tight at peak. [Takeaway branch at the station](https://www.google.com/maps?cid=2321879819354010900) as backup | Coin parking | 7 |
-| [Fukakusa](https://www.google.com/maps?cid=14318941618721147907) | Ivy-covered house on the Nakatsu River that reviewers call "Ghibli-like". Google 4.2 | Cake set ~¥800 | from 11:30 | Small, OK off-peak | Coin parking | 4 |
-| [Kōgensha Kahikan](https://www.google.com/maps?cid=3872747003422480337) | Courtyard coffee behind the shop that first published Kenji Miyazawa. Tabelog 3.62, Kissaten 百名店 | < ¥1,000 | 10:00–16:30 | 10 seats, tight | Paid, 20 m away | 5 |
-| [NAGASAWA COFFEE](https://www.google.com/maps?cid=17758908745920810715) | Morioka's headline roaster. Buy beans here. Google 4.5 (530) | ¥1,000–2,000 | 11:00–20:00 (closed Thu) | 12 seats | 2 own spaces | 6 |
-| [Clam Bon](https://www.google.com/maps?cid=15443874693654326305) | Tiny owner-run roaster kissaten. Google 4.6 (208), the best rated in our sweep | ~¥700–1,000 | 11:00–16:00 (opens about 2 days a week; Friday is one) | 17 seats, two tables | Coin parking | 4 |
+| **10:00** (until 19:00, L.O. 18:30; open every day) | ★ [4th Coffee Shop 4番目の珈琲店](https://www.google.com/maps?cid=15770272849273233050), Cross Terrace Morioka, Ōdōri | **Added by the organiser, 2 Jan 2027.** The fourth shop of Hataya, a Morioka specialty roaster (café since 1985, roasting its own since 1994). Roomy modern café on the ground floor of the Cross Terrace building. Google 4.0 (115), Tabelog 3.27 | ~¥900–1,300 | **Yes**: 46 seats, 38 of them at tables (Tabelog); Hataya's site calls it "lots of seats" | [Cross Terrace car park](https://www.google.com/maps?cid=14290182201233361360), 60 m, paid (fee not published) | 7: cards and PayPay, big walk-in shop. Japanese menu (no English menu found) |
+| **11:00** (café until 16:30; izakaya from 17:00) | [SAIEN COFFEE](https://www.google.com/maps?cid=12755955601672526524), Saien | **Added by the organiser, 2 Jan 2027.** Modern café-dining room with sofa seats, round tables and semi-private booths. Lunch and coffee by day. Google 4.2 (155), Tabelog 3.19 | ~¥1,000 (lunch under ¥1,000, Tabelog) | **Likely**: 50 seats at tables of 2 and 4 plus semi-private booths. Book a table online to sit together | None; coin parking nearby. 7 min walk (550 m) from the Red Brick Building | 8: every card, IC and PayPay; online booking (Hot Pepper, seats only, until 22:00 the day before) |
+| 11:00 (until 20:00; closed Thu) | [NAGASAWA COFFEE](https://www.google.com/maps?cid=17758908745920810715) *(left off, 2 Jan 2027)* | Morioka's headline specialty roaster. Buy beans here. Google 4.5 (530) | ¥1,000–2,000 | 12 seats | 2 own spaces | 6 |
+
+SAIEN: smoking is only at an outside ashtray during café hours (11:00–16:30). Heated tobacco is
+allowed indoors only from 17:00 (Hot Pepper listing).
+
+### Traditional (kissaten)
+
+| Opens (Fri) | Café | Why | Price pp | Fits six? | Parking | Tourist |
+|---|---|---|---|---|---|---|
+| **10:00** (until 16:30) | [Kōgensha Kahikan](https://www.google.com/maps?cid=3872747003422480337) | Courtyard coffee behind the shop that first published Kenji Miyazawa. Tabelog 3.62, Kissaten 百名店 | < ¥1,000 | 10 seats, tight | Paid, 20 m away | 5 |
+| **11:00** (until 16:00; opens about 2 days a week, Friday is one) | [Clam Bon](https://www.google.com/maps?cid=15443874693654326305) | Tiny owner-run roaster kissaten. Google 4.6 (208), the best rated in our sweep | ~¥700–1,000 | 17 seats, two tables | Coin parking | 4 |
+| **11:30** | [Fukakusa](https://www.google.com/maps?cid=14318941618721147907) | Ivy-covered house on the Nakatsu River that reviewers call "Ghibli-like". Google 4.2 | Cake set ~¥800 | Small, OK off-peak | Coin parking | 4 |
+| **11:30** (until 18:00; closed Mon) | ★ [Cheesecake no Tirol, Ōdōri](https://www.google.com/maps?cid=12082292399461288194) | **Cheesecake watch-list pick.** Kissaten since 1967, now Morioka's cheesecake specialist. Tabelog 3.50 | ¥570 a slice, set ~¥800–1,000 | 15 seats, tight at peak. [Takeaway branch at the station](https://www.google.com/maps?cid=2321879819354010900) as backup | Coin parking | 7 |
 
 Clam Bon, Fukakusa and Azumaya are within a few minutes' walk of each other in Konyachō.
-Tirol is 8 min west on foot. Kōgensha and NAGASAWA are short drives north, so they suit the
-end of the visit, on the way to the expressway.
+Tirol is 8 min west on foot, and SAIEN is 7 min south-west. The 4th Coffee Shop is in Ōdōri,
+3 min by car (1.2 km) from the Red Brick Building. Kōgensha and NAGASAWA are short drives
+north, so they suit the end of the visit, on the way to the expressway.
+
+Confirmed for the two new ones (2 Jan 2027): hours (Google and Hataya's own site for the 4th
+Coffee Shop, Hot Pepper for SAIEN), seats, payment and booking. Neither posts a winter break.
+Still estimates: prices, and whether SAIEN can seat six at one table without a booking.
 
 ## Dinner on the direct route (options, 2 Jan 2027; not yet chosen)
 
@@ -249,9 +272,9 @@ Drive times are OSRM, dry roads. In snow allow about 30 min more across the day.
 | Time | What |
 |---|---|
 | **10:00** | Check out of Kashoen, drive to Morioka (30 min) |
-| **10:30–11:15** | **Café 1: [Kōgensha Kahikan](https://www.google.com/maps?cid=3872747003422480337)**, Zaimokuchō. The only saved café open by 10:30 (10:00–16:30). Paid parking 20 m away. If it's on its winter break, do the walk first and have Clam Bon at 11:00 instead |
+| **10:30–11:15** | **Café 1, one of the two open by 10:30:** modern [4th Coffee Shop](https://www.google.com/maps?cid=15770272849273233050), Ōdōri (10:00–19:00, Cross Terrace car park 60 m, 29 min from Kashoen), or traditional [Kōgensha Kahikan](https://www.google.com/maps?cid=3872747003422480337), Zaimokuchō (10:00–16:30, paid parking 20 m away). If Kōgensha is on its winter break, the 4th Coffee Shop is the fallback. SAIEN COFFEE opens at 11:00, so it works as café 2 |
 | 11:15–11:25 | Drive to Konyachō (4 min) and park once at a coin park |
-| **11:30–12:55** | **Walk round Konyachō** (everything within 6 min on foot of Clam Bon): [Iwate Bank Red Brick Building](https://www.google.com/maps?cid=16788623180431949345) (10:00–16:30), [Konyachō Banya](https://www.google.com/maps?cid=775221674547108116) (10:00–16:30), [Ishiwari-zakura](https://www.google.com/maps?cid=9932831572126713069), the Nakatsu River past Fukakusa. **Café 2 (optional):** [Clam Bon](https://www.google.com/maps?cid=15443874693654326305) (11:00–16:00) or [Fukakusa](https://www.google.com/maps?cid=14318941618721147907) (from 11:30). Keep it to coffee, with wanko next |
+| **11:30–12:55** | **Walk round Konyachō** (everything within 6 min on foot of Clam Bon): [Iwate Bank Red Brick Building](https://www.google.com/maps?cid=16788623180431949345) (10:00–16:30), [Konyachō Banya](https://www.google.com/maps?cid=775221674547108116) (10:00–16:30), [Ishiwari-zakura](https://www.google.com/maps?cid=9932831572126713069), the Nakatsu River past Fukakusa. **Café 2 (optional):** traditional [Clam Bon](https://www.google.com/maps?cid=15443874693654326305) (11:00–16:00) or [Fukakusa](https://www.google.com/maps?cid=14318941618721147907) (from 11:30), or modern [SAIEN COFFEE](https://www.google.com/maps?cid=12755955601672526524) (from 11:00, 7 min walk). Keep it to coffee, with wanko next |
 | **13:00–14:00** | **Wanko soba at [Hatsukoma honten](https://www.google.com/maps?cid=11023138336541984135)** (2 min drive). **13:00 for 6 (organiser, 2 Jan 2027)**. Book by phone; the web form is switched off. (Azumaya only books 11:00, so a later slot there would mean queuing for tickets) |
 | **14:15–~16:15** | **Spo-Cha at [Round1 Stadium Morioka](https://www.google.com/maps?cid=408319285427636074)** (6 min drive). 350 free parking spaces. 90 min is from ¥2,340; the price of a longer pack hasn't been checked |
 | *optional* | [animate Morioka](https://www.google.com/maps?cid=11680400885757483808), 7 min walk from Round1 (until 19:30) |
@@ -285,6 +308,7 @@ Fuel, tolls, parking and shopping are not counted.
 - [ ] Kōgensha Kahikan: its Jan–Mar break dates for 2027 aren't published. Check the week before.
 - [ ] Clam Bon: confirm Friday opening on its Instagram the week before, because it opens only about 2 days a week.
 - [ ] Fukakusa: older sources mention irregular holidays.
+- [ ] SAIEN COFFEE: if it's the pick, book a table for six on Hot Pepper (seats only, by 22:00 the night before).
 - [x] Saryo Kadan: dropped (10:00 check-out, straight to Morioka).
 - [ ] Book Hatsukoma by phone for **13:00, 6 people** (time set by the organiser, 2 Jan 2027). The later start pushes Spo-Cha to ~14:15–16:15, so Myōkō (leave Round1 by ~15:15) and Kawa Yoshi (by ~15:45) would mean a shorter Spo-Cha.
 
