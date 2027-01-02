@@ -32,7 +32,7 @@ reference only.
 - **Traditional craft shops are out.** Ironware, lacquer, homespun and folk-craft select shops
   don't appeal to the group unless the store itself is really cool. A search for shopping that
   suits the group (anime and hobby, vintage clothing, fun shops) is under way.
-- **Still open:** whether to keep Saryo Kadan in the morning. Also the shopping stop.
+- **Still open:** the shopping stop. (Saryo Kadan is out: see the order of the day below.)
 
 **Added 2 Jan 2027 (organiser), after the route sweep:**
 - **Iwate-san SA (northbound)** is the first stop on the drive north.
@@ -46,6 +46,11 @@ reference only.
   either on the way or late in Aomori.
 - **Maybe Round1 Stadium Morioka** (Spo-Cha) in the afternoon, which pushes the drive north later.
 - So the 14:00 departure and the 16:30 Towada timing below no longer apply.
+
+**Order of the day (organiser, 2 Jan 2027):** check out of Kashoen at **10:00**, drive straight
+to Morioka, **café first, then a short walk round the city, then wanko soba, then Spo-Cha**
+at Round1 (now in, not a maybe), then the drive north. That drops Saryo Kadan. Timings are in
+"Shape of the day" below.
   [Round1 Morioka](https://www.google.com/maps?cid=408319285427636074) is open 10:00–0:00 on
   Fridays, with Spo-Cha from ¥2,340 for 90 min (Walkerplus) and 350 free parking spaces.
 
@@ -81,8 +86,8 @@ end of the visit, on the way to the expressway.
 > **Takaku is dropped (2 Jan 2027), so the timing below is out of date.** The illumination runs
 > until **21:00**, so Towada still works later, but only outdoors, because the galleries close at
 > 17:00. Going later also means later closing times matter: the SA bakery shuts at 17:00,
-> Mayerling at 17:30, Fusetsu-ka at 18:00 and Tirol Yamagishi at 18:15. The new times will be set
-> once dinner is chosen.
+> Mayerling at 17:30, Fusetsu-ka at 18:00 and Tirol Yamagishi at 18:15. The current times are in
+> "Shape of the day" below: leave Morioka 15:30, Towada ~18:10.
 
 Added by the organiser on 2 Jan 2027. It's the east route to Aomori: about 2 h to Towada, then
 1 h 15 min on to Takaku, about **3 h 20 min of driving on dry roads** (OSRM), against 2.5 h
@@ -146,23 +151,29 @@ and Access score is an estimate. Hours are for Fri 5 Feb.
   The other three mean going straight to the house after the lights.
 - Yakiniku King and Zetton are the late safety nets.
 
-## Draft shape of the day (not yet approved)
+## Shape of the day (order approved 2 Jan 2027; timings awaiting the organiser's OK)
+
+Drive times are OSRM, dry roads. In snow allow about 30 min more across the day.
 
 | Time | What |
 |---|---|
-| 10:00–10:45 | *Optional:* Saryo Kadan coffee, Hanamaki (still to decide) |
-| ~11:00–11:30 | Drive to Morioka (about 30 min) |
-| ~11:30–12:30 | Wanko soba: Hatsukoma or Azumaya |
-| ~12:45–13:45 | Café: one of the five (Tirol, Fukakusa or Clam Bon if we're in the centre) |
-| *to set* | *Maybe* Round1 Morioka (Spo-Cha) |
-| *to set* | Leave Morioka. Iwate-san SA, one snack stop, Towada Art Center (illumination until 21:00) |
-| *to set* | Dinner, one of four: Tsukasa barayaki (Towada), Daijun, Yakiniku King or Menya Zetton (Aomori) |
+| **10:00** | Check out of Kashoen, drive to Morioka (30 min) |
+| **10:30–11:15** | **Café 1: [Kōgensha Kahikan](https://www.google.com/maps?cid=3872747003422480337)**, Zaimokuchō. The only saved café open by 10:30 (10:00–16:30). Paid parking 20 m away. If it's on its winter break, do the walk first and have Clam Bon at 11:00 instead |
+| 11:15–11:25 | Drive to Konyachō (4 min) and park once at a coin park |
+| **11:30–12:30** | **Walk round Konyachō** (everything within 6 min on foot of Clam Bon): [Iwate Bank Red Brick Building](https://www.google.com/maps?cid=16788623180431949345) (10:00–16:30), [Konyachō Banya](https://www.google.com/maps?cid=775221674547108116) (10:00–16:30), [Ishiwari-zakura](https://www.google.com/maps?cid=9932831572126713069), the Nakatsu River past Fukakusa. **Café 2 (optional):** [Clam Bon](https://www.google.com/maps?cid=15443874693654326305) (11:00–16:00) or [Fukakusa](https://www.google.com/maps?cid=14318941618721147907) (from 11:30). Keep it to coffee, with wanko next |
+| **12:30–13:30** | **Wanko soba at [Hatsukoma honten](https://www.google.com/maps?cid=11023138336541984135)** (2 min drive). Book 12:30 on the online form. (Azumaya only books 11:00, so at 12:30 it would mean queuing for tickets at peak time) |
+| **13:45–15:15** | **Spo-Cha at [Round1 Stadium Morioka](https://www.google.com/maps?cid=408319285427636074)**, 90 min (6 min drive). 350 free parking spaces |
+| **15:30** | Leave Morioka |
+| ~15:45 | Snack stop, one of three (Mayerling, Tirol Yamagishi, or Fusetsu-ka after the SA, ~16:50) |
+| ~16:15–16:35 | Iwate-san SA (the bakery shuts at 17:00) |
+| **~18:10–18:40** | Towada Art Center, outdoors under the illumination (galleries closed by then) |
+| ~18:45 | Dinner, one of four: Tsukasa barayaki in Towada (~18:45–20:00, then ~75 min to the house), or in Aomori from ~20:00 (Daijun, Yakiniku King, Menya Zetton) |
+| ~21:15 | Arrive at the Aomori Chūō house |
 
-With Takaku dropped, the afternoon in Morioka is open again (shopping, Round1).
-
-**Low-end estimate ≈ ¥5,500 pp** (Hatsukoma ¥3,900 + one café ¥800 + SA soft-serve ¥500 +
-snack ~¥300; Towada outdoors is free). It would be ¥6,100 with Azumaya, and ¥1,800 more each
-for the galleries. Parking fees and shopping are not counted.
+**Low-end estimate ≈ ¥9,300 pp:** Kōgensha ¥800 + Hatsukoma ¥3,900 + Spo-Cha ¥2,340 + SA
+soft-serve ¥500 + snack ¥300 + Tsukasa ¥1,500. It's ¥8,800 with Zetton, ¥13,800 with Daijun,
+and plus ~¥800 for a second café. The walk is free (the Red Brick Building's entry price hasn't
+been checked). Fuel, tolls, parking and shopping are not counted.
 
 ## To check before Friday
 
@@ -170,7 +181,8 @@ for the galleries. Parking fees and shopping are not counted.
 - [ ] Kōgensha Kahikan: its Jan–Mar break dates for 2027 aren't published. Check the week before.
 - [ ] Clam Bon: confirm Friday opening on its Instagram the week before, because it opens only about 2 days a week.
 - [ ] Fukakusa: older sources mention irregular holidays.
-- [ ] Decide on Saryo Kadan.
+- [x] Saryo Kadan: dropped (10:00 check-out, straight to Morioka).
+- [ ] Book Hatsukoma for 12:30 (if it's the wanko pick).
 
 **Full checks already done for the picks:** parking and seat counts come from the shops'
 own sites or Tabelog, as stated above. Wanko prices are from the shops' own sites. Hours are
