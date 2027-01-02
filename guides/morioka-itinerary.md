@@ -61,11 +61,22 @@ around 16:00**. Dinner is either **near Round1** (before driving) or in **Kazuno
   [Round1 Morioka](https://www.google.com/maps?cid=408319285427636074) is open 10:00–0:00 on
   Fridays, with Spo-Cha from ¥2,340 for 90 min (Walkerplus) and 350 free parking spaces.
 
-## Lunch: wanko soba (pick one)
+**Approved 2 Jan 2027 (organiser), day plan final:**
+- **Wanko: Hatsukoma** (the cheaper one, ¥3,900). Book **13:00** for six (moved from 12:30 by the organiser, 2 Jan 2027). Phone only: the shop's web form is switched off.
+- **Cafés:** four to choose from on the day: Kōgensha Kahikan, Clam Bon, Fukakusa, Cheesecake no
+  Tirol. NAGASAWA is left off.
+- **Konyachō sights, all optional:** Iwate Bank Red Brick Building, Konyachō Banya,
+  Ishiwari-zakura, the Nakatsu River.
+- **Dinner in three stages, chosen on the day:** (1) right after Round1: Seirokaku; (2) on the
+  drive: Kura Yoshi, Yakiniku Nakamichi or Myōkō; (3) in Aomori: Kawa Yoshi, or the late ones
+  (Daijun, Yakiniku King, Menya Zetton).
+- animate Morioka stays as an optional add-on at Round1.
+
+## Lunch: wanko soba (Hatsukoma chosen)
 
 | | Shop | Price pp | Why | Fri 5 Feb | Six together? | Parking | Booking | Tourist |
 |---|---|---|---|---|---|---|---|---|
-| Option 1 | [Hatsukoma honten 初駒 本店](https://www.google.com/maps?cid=11023138336541984135) | **¥3,900** with stacked bowls (¥3,400 without) | Best value. Founded 1960. Google 4.0 (538), Tabelog 3.48. No time limit on weekdays. Plaque for 100+ bowls | 11:00–15:00, closed Thu | **Yes**: rooms for 6–8 (own site) | Own car park | **Required**: online form (Japanese) or phone | 6 |
+| Option 1 | [Hatsukoma honten 初駒 本店](https://www.google.com/maps?cid=11023138336541984135) | **¥3,900** with stacked bowls (¥3,400 without) | Best value. Founded 1960. Google 4.0 (538), Tabelog 3.48. No time limit on weekdays. Plaque for 100+ bowls | 11:00–15:00, closed Thu | **Yes**: rooms for 6–8 (own site) | Own car park | **Required, by phone (Japanese)**. The web forms are switched off ("WEBからの問い合わせを休止", checked 2 Jan 2027); fax also listed | 6 |
 | Option 2 | [Azumaya honten 東家 本店](https://www.google.com/maps?cid=2351770530681640355) | **¥4,500** | The classic and most theatrical. Founded 1907. Google 4.2 (2,379). Certificate for everyone, 11 toppings and dessert. Cards OK, English site | 11:00–15:00, closed 1st Wed | **No**: tables of 4–5 on ticket days, so we'd split 4 + 2 | Designated car parks, 1 h free over ¥2,200 | Weekday phone bookings for some seats, **11:00 start only**. Otherwise a ticket at the door from ~10:30 | 8 |
 
 Allow 45–60 min. Anyone not doing the challenge can order ordinary soba.
@@ -96,7 +107,7 @@ unless marked. Every Tourist score is an estimate. Whether 6 fit and how to book
 **not yet checked** except where a seat layout is given.
 
 **A. Near Round1, ~16:00–17:00, then drive straight to Aomori (~19:45).** The walk is through
-the station's east–west passage. After the 12:30 wanko, appetites may be small.
+the station's east–west passage. After the 13:00 wanko, appetites may be small.
 
 | Place | What | ¥ pp | Evidence | Fri 5 Feb | From Round1 | Seats / parking | Tourist |
 |---|---|---|---|---|---|---|---|
@@ -239,9 +250,9 @@ Drive times are OSRM, dry roads. In snow allow about 30 min more across the day.
 | **10:00** | Check out of Kashoen, drive to Morioka (30 min) |
 | **10:30–11:15** | **Café 1: [Kōgensha Kahikan](https://www.google.com/maps?cid=3872747003422480337)**, Zaimokuchō. The only saved café open by 10:30 (10:00–16:30). Paid parking 20 m away. If it's on its winter break, do the walk first and have Clam Bon at 11:00 instead |
 | 11:15–11:25 | Drive to Konyachō (4 min) and park once at a coin park |
-| **11:30–12:30** | **Walk round Konyachō** (everything within 6 min on foot of Clam Bon): [Iwate Bank Red Brick Building](https://www.google.com/maps?cid=16788623180431949345) (10:00–16:30), [Konyachō Banya](https://www.google.com/maps?cid=775221674547108116) (10:00–16:30), [Ishiwari-zakura](https://www.google.com/maps?cid=9932831572126713069), the Nakatsu River past Fukakusa. **Café 2 (optional):** [Clam Bon](https://www.google.com/maps?cid=15443874693654326305) (11:00–16:00) or [Fukakusa](https://www.google.com/maps?cid=14318941618721147907) (from 11:30). Keep it to coffee, with wanko next |
-| **12:30–13:30** | **Wanko soba at [Hatsukoma honten](https://www.google.com/maps?cid=11023138336541984135)** (2 min drive). Book 12:30 on the online form. (Azumaya only books 11:00, so at 12:30 it would mean queuing for tickets at peak time) |
-| **13:45–~16:00** | **Spo-Cha at [Round1 Stadium Morioka](https://www.google.com/maps?cid=408319285427636074)** (6 min drive). 350 free parking spaces. 90 min is from ¥2,340; the price of a longer pack hasn't been checked |
+| **11:30–12:55** | **Walk round Konyachō** (everything within 6 min on foot of Clam Bon): [Iwate Bank Red Brick Building](https://www.google.com/maps?cid=16788623180431949345) (10:00–16:30), [Konyachō Banya](https://www.google.com/maps?cid=775221674547108116) (10:00–16:30), [Ishiwari-zakura](https://www.google.com/maps?cid=9932831572126713069), the Nakatsu River past Fukakusa. **Café 2 (optional):** [Clam Bon](https://www.google.com/maps?cid=15443874693654326305) (11:00–16:00) or [Fukakusa](https://www.google.com/maps?cid=14318941618721147907) (from 11:30). Keep it to coffee, with wanko next |
+| **13:00–14:00** | **Wanko soba at [Hatsukoma honten](https://www.google.com/maps?cid=11023138336541984135)** (2 min drive). **13:00 for 6 (organiser, 2 Jan 2027)**. Book by phone; the web form is switched off. (Azumaya only books 11:00, so a later slot there would mean queuing for tickets) |
+| **14:15–~16:15** | **Spo-Cha at [Round1 Stadium Morioka](https://www.google.com/maps?cid=408319285427636074)** (6 min drive). 350 free parking spaces. 90 min is from ¥2,340; the price of a longer pack hasn't been checked |
 | *optional* | [animate Morioka](https://www.google.com/maps?cid=11680400885757483808), 7 min walk from Round1 (until 19:30) |
 | **~16:15** | **Dinner, chosen on the day (organiser, 2 Jan 2027).** Five options, below this table |
 | ~16:15–17:00 | If we don't eat at Seirokaku: leave Round1, one snack stop (Mayerling +4 min, until 17:30 · Tirol Yamagishi +11, until 18:15 · Fusetsu-ka +1, until 18:00), Iwate-san SA ~16:40–17:00 (bakery until 17:00) |
@@ -270,12 +281,11 @@ Fuel, tolls, parking and shopping are not counted.
 
 ## To check before Friday
 
-- [ ] Book the wanko shop once chosen. Hatsukoma's is an online form; Azumaya's is by phone.
 - [ ] Kōgensha Kahikan: its Jan–Mar break dates for 2027 aren't published. Check the week before.
 - [ ] Clam Bon: confirm Friday opening on its Instagram the week before, because it opens only about 2 days a week.
 - [ ] Fukakusa: older sources mention irregular holidays.
 - [x] Saryo Kadan: dropped (10:00 check-out, straight to Morioka).
-- [ ] Book Hatsukoma for 12:30 (if it's the wanko pick).
+- [ ] Book Hatsukoma by phone for **13:00, 6 people** (time set by the organiser, 2 Jan 2027). The later start pushes Spo-Cha to ~14:15–16:15, so Myōkō (leave Round1 by ~15:15) and Kawa Yoshi (by ~15:45) would mean a shorter Spo-Cha.
 
 **Full checks already done for the picks:** parking and seat counts come from the shops'
 own sites or Tabelog, as stated above. Wanko prices are from the shops' own sites. Hours are
