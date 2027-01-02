@@ -30,7 +30,7 @@ closed Tuesdays, which doesn't affect us either.
 
 | Day | Suggestion |
 |---|---|
-| **Fri 5 Feb** (arrive from Hanamaki) | Check in → **Takaku shamisen dinner** (sit down by 18:00–18:30, show 19:00) → **Round1** or a late soak at **Gokuraku-yu** (open until 01:00). |
+| **Fri 5 Feb** (arrive from Hanamaki) | **Takaku dropped for Friday (organiser, 2 Jan 2027).** We arrive late via Towada; dinner is on the way or late in Aomori, to be chosen (see [morioka-itinerary.md](morioka-itinerary.md)). Then a late soak at **Gokuraku-yu** (until 01:00) if wanted. |
 | **Sat 6 Feb**, option A: **Tsugaru day** (recommended) | **Hirakoya** ramen at 8:00 (on the way west) → **Stove Train** 9:35 from Goshogawara, back on the 10:46 → **Restaurant Yamazaki lunch course** in Hirosaki → **Neputa Mura** shamisen and painting + **Flying Witch café** → Hirosaki **light-up** at dusk → drive back → **Daijun yakiniku** dinner. |
 | **Sat 6 Feb**, option B: **Aomori City day** | Nokke-don → **Wa Rasse haneto session** (11:10) → **Ōnishi** miso-curry-milk ramen → Hakkōda-maru → Strauss cake → animate → Gokuraku-yu → **Daijun** → Round1. |
 | **Sun 7 Feb** (leave 10:00) | **Nokke-don** from 7:00, or a 6:00 soak at Gokuraku-yu → pack → Wa Rasse (opens 9:00) or **Osanai** scallops (from 10:30) depending on when we need to leave for Hakodate. |

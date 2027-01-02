@@ -2,10 +2,11 @@
 
 **Six of us**, driving. We wake up at [Kashoen](https://www.google.com/maps?cid=18281723170530478892)
 in Hanamaki Onsen (check-out 11:00) and sleep at the Aomori Chūō house (check-in from 15:00,
-see [aomori.md](aomori.md)). **The fixed point is dinner at Takaku in Aomori, seated by
-18:00–18:30** (the show starts at 19:00). We drive north via **Iwate-san SA and Towada Art
-Center** (decided 2 Jan 2027, see "Drive north" below), so we now leave Morioka at about
-**14:00**, not 15:00. Direct, Morioka → Aomori would be about 2.5 h on dry roads (OSRM).
+see [aomori.md](aomori.md)). **Takaku is dropped for Friday (organiser, 2 Jan 2027)**, so
+there is no fixed dinner time and we can reach Aomori late. Dinner will be late, either on the
+way or in Aomori (sweep under way). Possibly Round1 Morioka in the afternoon. We drive north via
+**Iwate-san SA and Towada Art Center** (see "Drive north" below). Direct, Morioka → Aomori is
+about 2.5 h on dry roads (OSRM); via Towada it's about 3 h 20 min.
 
 Timings:
 - Kashoen → central Morioka: about 30 min.
@@ -40,6 +41,14 @@ reference only.
   second-café slot.
 - **One snack stop, three options:** Mayerling, Tirol Yamagishi or Fusetsu-ka. Pick on the day.
 
+**Changed 2 Jan 2027 (organiser):**
+- **Takaku is dropped for Friday.** We arrive in Aomori late instead. Dinner is to be chosen,
+  either on the way or late in Aomori.
+- **Maybe Round1 Stadium Morioka** (Spo-Cha) in the afternoon, which pushes the drive north later.
+- So the 14:00 departure and the 16:30 Towada timing below no longer apply.
+  [Round1 Morioka](https://www.google.com/maps?cid=408319285427636074) is open 10:00–0:00 on
+  Fridays, with Spo-Cha from ¥2,340 for 90 min (Walkerplus) and 350 free parking spaces.
+
 ## Lunch: wanko soba (pick one)
 
 | | Shop | Price pp | Why | Fri 5 Feb | Six together? | Parking | Booking | Tourist |
@@ -68,6 +77,12 @@ Tirol is 8 min west on foot. Kōgensha and NAGASAWA are short drives north, so t
 end of the visit, on the way to the expressway.
 
 ## Drive north: Morioka → Iwate-san SA → Towada Art Center → Aomori
+
+> **Takaku is dropped (2 Jan 2027), so the timing below is out of date.** The illumination runs
+> until **21:00**, so Towada still works later, but only outdoors, because the galleries close at
+> 17:00. Going later also means later closing times matter: the SA bakery shuts at 17:00,
+> Mayerling at 17:30, Fusetsu-ka at 18:00 and Tirol Yamagishi at 18:15. The new times will be set
+> once dinner is chosen.
 
 Added by the organiser on 2 Jan 2027. It's the east route to Aomori: about 2 h to Towada, then
 1 h 15 min on to Takaku, about **3 h 20 min of driving on dry roads** (OSRM), against 2.5 h
@@ -119,10 +134,11 @@ closed in winter.
 | ~11:00–11:30 | Drive to Morioka (about 30 min) |
 | ~11:30–12:30 | Wanko soba: Hatsukoma or Azumaya |
 | ~12:45–13:45 | Café: one of the five (Tirol, Fukakusa or Clam Bon if we're in the centre) |
-| **~14:00** | Leave Morioka (13:30 in snow). Iwate-san SA, one snack stop, Towada Art Center ~16:30–17:00 |
-| **17:00** | Leave Towada for Takaku, seated ~18:15–18:30, show 19:00 |
+| *to set* | *Maybe* Round1 Morioka (Spo-Cha) |
+| *to set* | Leave Morioka. Iwate-san SA, one snack stop, Towada Art Center (illumination until 21:00) |
+| *to set* | Dinner on the way or late in Aomori (Takaku dropped, 2 Jan 2027) |
 
-The old 13:45–14:45 shopping / second-café slot is gone.
+With Takaku dropped, the afternoon in Morioka is open again (shopping, Round1).
 
 **Low-end estimate ≈ ¥5,500 pp** (Hatsukoma ¥3,900 + one café ¥800 + SA soft-serve ¥500 +
 snack ~¥300; Towada outdoors is free). It would be ¥6,100 with Azumaya, and ¥1,800 more each
